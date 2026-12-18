@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập cuối kỳ I Toán 12 – Phú Thọ</title>
+<meta name="claude:search" content="Trang web ôn tập cuối học kỳ I môn Toán lớp 12 với 10 đề luyện tập có tính giờ cùng phần lý thuyết ôn tập 60 phút, theo cấu trúc trắc nghiệm nhiều lựa chọn, đúng sai và trả lời ngắn. Học sinh nhập họ tên, trường, lớp, làm bài, nộp bài và nhận điểm, nhận xét theo từng chủ đề, gợi ý ôn tập và lời giải. Giống một phòng thi trắc nghiệm trực tuyến.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fb,#0f1720);--card:light-dark(#ffffff,#17212d);--ink:light-dark(#14202e,#e6edf5);--mute:light-dark(#566577,#9fb0c2);--line:light-dark(#d9e1ea,#2a3746);--main:light-dark(#0b4f8a,#5aa9ea);--deep:light-dark(#0a3a66,#0b2540);--acc:light-dark(#d62828,#ff6b6b);--ok:light-dark(#1b7f3b,#4cc47a);--warn:light-dark(#b86e00,#f2b24c);--soft:light-dark(#e7f0fa,#1c2b3b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}
+button,input,select{font:inherit}
+button{cursor:pointer;border:0;border-radius:10px;min-height:44px;padding:0 18px;font-weight:600}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+@media print{.bar,.acts,.modal,header.top,footer,.navw{display:none!important}body{background:#fff;color:#000}.q,.card{break-inside:avoid}}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{background:var(--deep);color:#fff;padding:28px 0 26px}
+header.top .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}
+header.top h1{font-size:clamp(28px,5vw,46px);font-weight:800}
+header.top p{margin:10px 0 0;color:#c9dcef;max-width:60ch}
+.teacher{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 18px}
+.teacher b{display:block;font-size:20px}
+.teacher span{display:block;color:#c9dcef;font-size:15px}
+.teacher a{color:#ffd166;font-weight:700;text-decoration:none;font-size:18px}
+@media(max-width:760px){header.top .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top" id="hdr">
+ <div class="wrap">
+  <div>
+   <h1>Ôn tập cuối kỳ I – Toán 12</h1>
+   <p>Lý thuyết trọng tâm và 10 đề luyện tập bám sát cấu trúc, ma trận và đề tham khảo kiểm tra cuối kỳ I năm học 2026–2027 của Sở GD&amp;ĐT Phú Thọ: 28 câu nhiều lựa chọn, 2 câu Đúng – Sai, 2 câu trả lời ngắn, 60 phút.</p>
+  </div>
+  <div class="teacher">
+   <span>Giáo viên biên soạn</span>
+   <b>Thầy Nguyễn Hữu Trung</b>
+   <span>Trường THPT Trần Phú</span>
+   <a href="tel:0964848989">☎ 0964 848 989</a>
+  </div>
+ </div>
+</header>
+
+<style>
+main{padding:28px 0 60px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h2{font-size:22px;margin-bottom:14px}
+label.f{display:block;font-weight:600;margin:12px 0 6px}
+label.f input{display:block;width:100%;margin-top:6px;font-weight:400;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.err{color:var(--acc);font-size:14px;min-height:22px;margin-top:6px}
+.exams{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.ex{background:var(--soft);border:2px solid transparent;border-radius:14px;padding:16px;text-align:left;color:var(--ink);display:block;min-height:110px}
+.ex b{display:block;font-size:20px;color:var(--main)}
+.ex small{display:block;color:var(--mute);font-weight:400;margin-top:4px}
+.ex .best{display:block;margin-top:8px;font-size:14px;color:var(--ok)}
+.ex:hover{border-color:var(--main)}
+.struct{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.struct li{background:var(--soft);border-radius:999px;padding:6px 12px;font-size:14px}
+.hist{margin-top:18px;font-size:14px}
+.hist table{width:100%;border-collapse:collapse}
+.hist td,.hist th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.note{color:var(--mute);font-size:14px}
+.thbtn{display:block;width:100%;text-align:left;background:var(--main);color:#fff;border-radius:14px;padding:16px 18px;margin-bottom:22px}
+.thbtn b{display:block;font-size:20px}.thbtn small{display:block;font-weight:400;opacity:.9;margin-top:4px}
+</style>
+<main class="wrap" id="home">
+ <div class="grid2">
+  <section class="card">
+   <h2>Thông tin học sinh</h2>
+   <form id="info" autocomplete="on">
+    <label class="f">Họ và tên<input id="fName" required placeholder="VD: Nguyễn Văn An"></label>
+    <label class="f">Trường<input id="fSchool" required placeholder="VD: THPT Trần Phú"></label>
+    <label class="f">Lớp<input id="fClass" required placeholder="VD: 12A1"></label>
+    <div class="err" id="fErr"></div>
+   </form>
+   <ul class="struct">
+    <li>Phần I: 28 câu × 0,25 đ</li><li>Phần II: 2 câu × 4 ý × 0,25 đ</li><li>Phần III: 2 câu × 0,5 đ</li><li>⏱ 60 phút</li>
+   </ul>
+   <div class="hist" id="hist"></div>
+  </section>
+  <section class="card">
+   <button class="thbtn" id="openTh"><b>📘 Lý thuyết ôn tập</b><small>Tóm tắt kiến thức, công thức và mẹo làm bài của 10 bài học trong đề kiểm tra</small></button>
+   <h2>Chọn đề ôn tập</h2>
+   <div class="exams" id="exList"></div>
+   <p class="note">Mỗi đề gồm 32 câu (38 lệnh hỏi) theo đúng ma trận: Chương I – Ứng dụng đạo hàm (45%), Chương II – Vectơ và hệ trục tọa độ trong không gian (40%), Chương III – Các số đặc trưng đo mức độ phân tán (15%). Hết giờ, bài được nộp tự động.</p>
+  </section>
+ </div>
+</main>
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding-top:10px;padding-bottom:10px}
+.bar .who{flex:1 1 200px;font-size:14px;color:var(--mute)}
+.bar .who b{color:var(--ink);font-size:16px}
+.timer{font-variant-numeric:tabular-nums;font-size:28px;font-weight:800;color:var(--main);letter-spacing:.5px}
+.timer.low{color:var(--acc)}
+.prog{font-size:14px;color:var(--mute)}
+.btn{background:var(--main);color:#fff}
+.btn.red{background:var(--acc)}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:22px;padding:22px 16px 80px;max-width:1100px;margin:0 auto}
+@media(max-width:900px){.exam{grid-template-columns:minmax(0,1fr)}.navw{order:-1}}
+.part{font-size:19px;font-weight:700;margin:26px 0 10px;padding:10px 14px;background:var(--main);color:#fff;border-radius:10px}
+.part:first-child{margin-top:0}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px;scroll-margin-top:90px}
+.q .qt b{color:var(--main)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;min-height:46px;cursor:pointer;background:var(--bg)}
+.opt input{width:20px;height:20px;accent-color:var(--main);flex:none}
+.opt .L{font-weight:700;color:var(--main)}
+.opt:has(input:checked){border-color:var(--main);background:var(--soft)}
+.tf{width:100%;border-collapse:collapse;margin-top:10px}
+.tf td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:middle}
+.tf td.c{width:72px;text-align:center}
+.tf label{display:inline-flex;align-items:center;gap:4px;cursor:pointer;min-height:40px}
+.tf input{width:20px;height:20px;accent-color:var(--main)}
+.sa{margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sa input{font-size:18px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;width:180px;background:var(--bg);color:var(--ink)}
+.fig{margin:12px 0 0;display:flex;justify-content:center;overflow-x:auto}
+.fig svg{max-width:100%;height:auto}
+.dt{border-collapse:collapse;margin:10px 0 0;font-size:15px}
+.dt td,.dt th{border:1px solid var(--line);padding:5px 9px;text-align:center}
+.dt th{background:var(--soft);font-weight:600}
+.navw{position:sticky;top:84px;align-self:start}
+.nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.nav button{min-height:38px;padding:0;font-size:13px;background:var(--soft);color:var(--ink);border-radius:8px}
+.nav button.w{grid-column:span 3}
+.nav button.done{background:var(--main);color:#fff}
+.nav h4{grid-column:1/-1;margin:8px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.navw{position:static}.nav{grid-template-columns:repeat(8,minmax(0,1fr))}}
+</style>
+<div id="examView" class="hide">
+ <div class="bar"><div class="wrap">
+  <div class="who" id="who"></div>
+  <div class="prog" id="prog"></div>
+  <div class="timer" id="timer">60:00</div>
+  <button class="btn red" id="submitBtn">Nộp bài</button>
+ </div></div>
+ <div class="exam">
+  <div id="qs"></div>
+  <aside class="navw card"><div class="nav" id="nav"></div></aside>
+ </div>
+</div>
+
+<style>
+.res{padding:26px 16px 60px;max-width:1100px;margin:0 auto}
+.score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:22px;align-items:stretch}
+@media(max-width:800px){.score{grid-template-columns:minmax(0,1fr)}}
+.big{background:var(--deep);color:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;justify-content:center}
+.big .n{font-size:clamp(64px,12vw,96px);font-weight:800;line-height:1}
+.big .n small{font-size:30px;color:#c9dcef}
+.big .rank{font-size:22px;font-weight:700;color:#ffd166;margin-top:8px}
+.big .meta{color:#c9dcef;font-size:15px;margin-top:10px}
+.parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.parts div{background:var(--soft);border-radius:12px;padding:12px}
+.parts b{display:block;font-size:24px;color:var(--main)}
+.parts span{font-size:13px;color:var(--mute)}
+.tp{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.tp .tr{height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
+.tp .tr i{display:block;height:100%;border-radius:6px}
+.cmt{margin-top:22px}
+.cmt h3{font-size:20px;margin:0 0 10px}
+.cmt ul{margin:0;padding-left:20px}
+.cmt li{margin:6px 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.rv .q.okq{border-left:6px solid var(--ok)}
+.rv .q.bad{border-left:6px solid var(--acc)}
+.rv .q.part{border-left:6px solid var(--warn)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;margin-left:6px}
+.tag.g{background:var(--ok);color:#fff}.tag.r{background:var(--acc);color:#fff}.tag.y{background:var(--warn);color:#fff}
+.sol{margin-top:10px;background:var(--soft);border-radius:10px;padding:10px 12px;font-size:15px}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opt.wrong{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.credit{margin-top:30px;text-align:center;color:var(--mute);font-size:14px}
+</style>
+<div id="resView" class="hide res"></div>
+<style>
+.thv{padding:26px 16px 60px;max-width:1100px;margin:0 auto}
+.thv .toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.thv .toc a{background:var(--soft);color:var(--ink);text-decoration:none;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
+.thv h2.chap{font-size:22px;margin:28px 0 12px;padding:10px 14px;background:var(--main);color:#fff;border-radius:10px}
+.thv .card{margin-bottom:14px;scroll-margin-top:16px}
+.thv .card h3{font-size:20px;color:var(--main);margin-bottom:8px}
+.thv h4{font-size:17px;margin:14px 0 6px}
+.thv ul,.thv ol{padding-left:22px;margin:6px 0}.thv li{margin:5px 0}
+.tip{background:var(--soft);border-left:4px solid var(--acc);border-radius:8px;padding:10px 12px;margin:12px 0 0}
+.thv .dt{font-size:15px}
+</style>
+<div id="thView" class="hide thv"></div>
+
+
+<style>
+.modal{position:fixed;inset:0;background:rgba(5,15,25,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
+.modal .card{max-width:440px;width:100%}
+.modal p{margin:0 0 16px}
+.modal .acts{margin:0;justify-content:flex-end}
+</style>
+<div class="modal hide" id="modal"><div class="card"><h2 id="mT"></h2><p id="mB"></p><div class="acts"><button class="btn ghost" id="mNo">Làm tiếp</button><button class="btn red" id="mYes">Nộp bài</button></div></div></div>
+
+<footer class="credit wrap" style="padding-bottom:30px">Biên soạn: Thầy Nguyễn Hữu Trung – THPT Trần Phú – ĐT 0964 848 989 · Theo cấu trúc đề tham khảo cuối kỳ I Toán 12 năm học 2026–2027 của Sở GD&amp;ĐT Phú Thọ</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+{
+/* ================= CHỦ ĐỀ & GỢI Ý ================= */
+const TOP={
+ b1:['Đơn điệu & cực trị','Ôn quy tắc xét dấu y\': y\'>0 thì đồng biến, y\'<0 thì nghịch biến; cực trị là nơi y\' đổi dấu. Luyện đọc bảng biến thiên/đồ thị và phân biệt "điểm cực trị" (giá trị x) với "giá trị cực trị" (giá trị y).'],
+ b2:['GTLN – GTNN','Nhớ quy trình trên đoạn [a;b]: tính y\', tìm nghiệm thuộc [a;b], tính f tại các nghiệm và hai đầu mút rồi so sánh. Đọc kỹ đề hỏi GTLN, GTNN hay tổng/hiệu M, m.'],
+ b3:['Đường tiệm cận','Tiệm cận đứng: x = x₀ làm mẫu bằng 0 mà tử khác 0 (nhớ rút gọn nhân tử chung). Tiệm cận ngang: giới hạn khi x→±∞. Tiệm cận xiên của y = ax+b+k/(cx+d) là y = ax+b.'],
+ b4:['Khảo sát & đồ thị','Nhận dạng đồ thị bậc ba qua dấu hệ số a (nhánh cuối đi lên hay đi xuống), giao với Oy (hệ số d), vị trí cực trị (dấu của b, c). Với y=(ax+b)/(cx+d): đọc TCĐ, TCN và giao điểm với các trục. Với hàm phân thức bậc hai/bậc nhất: tâm đối xứng là giao hai tiệm cận.'],
+ b5:['Bài toán thực tiễn','Luyện lập hàm số một biến từ đề (đặt ẩn, điều kiện), rồi tìm GTLN/GTNN bằng đạo hàm. Đọc kỹ đơn vị và yêu cầu làm tròn.'],
+ b6:['Vectơ trong không gian','Ôn quy tắc ba điểm, quy tắc hình bình hành, quy tắc hình hộp, trung điểm và trọng tâm; tích vô hướng a·b = |a||b|cos(a,b), góc giữa hai vectơ.'],
+ b7:['Hệ trục tọa độ','Nắm chắc: hình chiếu lên trục giữ lại 1 tọa độ, lên mặt phẳng tọa độ thì tọa độ còn lại bằng 0; đối xứng qua mặt phẳng đổi dấu 1 tọa độ, qua trục đổi dấu 2 tọa độ, qua gốc đổi dấu cả 3.'],
+ b8:['Biểu thức tọa độ vectơ','Ôn công thức tọa độ vectơ AB, tổng – hiệu – tích với số, tích vô hướng, độ dài, góc, trung điểm, trọng tâm; luyện gắn hệ trục cho căn phòng/hình hộp và bài toán đường đi ngắn nhất (trải phẳng, lấy đối xứng).'],
+ b9:['Khoảng biến thiên & tứ phân vị','Khoảng biến thiên = đầu mút phải nhóm cuối − đầu mút trái nhóm đầu. Tìm nhóm chứa Q₁, Q₂, Q₃ bằng tần số tích lũy với n/4, n/2, 3n/4. ΔQ = Q₃ − Q₁.'],
+ b10:['Phương sai & độ lệch chuẩn','Giá trị đại diện = trung điểm nhóm; số trung bình = Σ(nᵢxᵢ)/n; độ lệch chuẩn s = √(phương sai). Bấm máy tính cẩn thận, kiểm tra tổng tần số.']
+};
+
+/* ================= HÌNH VẼ ================= */
+const NS='http://www.w3.org/2000/svg';let gid=0;
+function fmt(v){return String(v).replace('.',',').replace('-','−')}
+function graph(g){
+ const W=330,H=280,pad=22,[x0,x1]=g.x,[y0,y1]=g.y;
+ const sx=(W-2*pad)/(x1-x0),sy=(H-2*pad)/(y1-y0);
+ const X=x=>pad+(x-x0)*sx,Y=y=>H-pad-(y-y0)*sy;
+ const col='currentColor';
+ let s=`<svg xmlns="${NS}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="color:var(--ink)"><defs><marker id="ar${g.id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${col}"/></marker><clipPath id="cp${g.id}"><rect x="${pad-2}" y="${pad-6}" width="${W-2*pad+4}" height="${H-2*pad+12}"/></clipPath></defs>`;
+ s+=`<line x1="${X(x0)}" y1="${Y(0)}" x2="${X(x1)+12}" y2="${Y(0)}" stroke="${col}" stroke-width="1.2" marker-end="url(#ar${g.id})"/><line x1="${X(0)}" y1="${Y(y0)}" x2="${X(0)}" y2="${Y(y1)-12}" stroke="${col}" stroke-width="1.2" marker-end="url(#ar${g.id})"/>`;
+ s+=`<text x="${X(x1)+8}" y="${Y(0)+16}" font-size="14" font-style="italic" fill="${col}">x</text><text x="${X(0)+8}" y="${Y(y1)-4}" font-size="14" font-style="italic" fill="${col}">y</text><text x="${X(0)-13}" y="${Y(0)+15}" font-size="13" fill="${col}">O</text>`;
+ const dash=(a,b,c,d)=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="var(--mute)" stroke-dasharray="4 3" stroke-width="1"/>`;
+ (g.va||[]).forEach(v=>{s+=dash(X(v),Y(y0),X(v),Y(y1))});
+ (g.ha||[]).forEach(v=>{s+=dash(X(x0),Y(v),X(x1),Y(v))});
+ if(g.sa){const[m,b]=g.sa;s+=`<g clip-path="url(#cp${g.id})">`+dash(X(x0),Y(m*x0+b),X(x1),Y(m*x1+b))+'</g>'}
+ const xl=new Set(g.lx||[]),yl=new Set(g.ly||[]);
+ (g.pts||[]).forEach(([a,b])=>{if(a!==0)s+=dash(X(a),Y(b),X(a),Y(0));if(b!==0)s+=dash(X(a),Y(b),X(0),Y(b));if(a!==0)xl.add(a);if(b!==0)yl.add(b)});
+ (g.va||[]).forEach(v=>xl.add(v));(g.ha||[]).forEach(v=>yl.add(v));
+ xl.forEach(a=>{s+=`<text x="${X(a)}" y="${Y(0)+(g.lxUp&&g.lxUp.includes(a)?-6:16)}" font-size="13" text-anchor="middle" fill="${col}">${fmt(a)}</text>`});
+ yl.forEach(b=>{s+=`<text x="${X(0)-5}" y="${Y(b)+4}" font-size="13" text-anchor="end" fill="${col}">${fmt(b)}</text>`});
+ const[d0,d1]=g.dom||[x0,x1],N=700;let p='',pen=false,prev=null;
+ for(let i=0;i<=N;i++){const x=d0+(d1-d0)*i/N,y=g.f(x);
+  const cross=prev!==null&&(g.va||[]).some(v=>(prev-v)*(x-v)<=0);
+  if(!isFinite(y)||y>y1+3||y<y0-3||cross){pen=false;prev=x;continue}
+  p+=(pen?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);pen=true;prev=x}
+ s+=`<path d="${p}" fill="none" stroke="var(--main)" stroke-width="2.4" clip-path="url(#cp${g.id})"/>`;
+ if(g.dom){[d0,d1].forEach(x=>{s+=`<circle cx="${X(x)}" cy="${Y(g.f(x))}" r="3.5" fill="var(--main)"/>`});if(!xl.has(d0)&&d0!==0)s+=`<text x="${X(d0)}" y="${Y(0)+16}" font-size="13" text-anchor="middle" fill="${col}">${fmt(d0)}</text>`;if(!xl.has(d1)&&d1!==0)s+=`<text x="${X(d1)}" y="${Y(0)+16}" font-size="13" text-anchor="middle" fill="${col}">${fmt(d1)}</text>`}
+ return s+'</svg>';
+}
+function bbt(b){const u=++gid;
+ const n=b.x.length,C=2*n-1,cw=b.w||48,lw=62,W=lw+C*cw+10,h1=34,h2=34,h3=86,H=h1+h2+h3;
+ const cx=c=>lw+cw*c+cw/2,col='currentColor';
+ let s=`<svg xmlns="${NS}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="color:var(--ink)" font-size="15"><defs><marker id="ba${u}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${col}"/></marker></defs>`;
+ s+=`<rect x="1" y="1" width="${W-2}" height="${H-2}" fill="none" stroke="var(--line)"/><line x1="1" y1="${h1}" x2="${W-1}" y2="${h1}" stroke="var(--line)"/><line x1="1" y1="${h1+h2}" x2="${W-1}" y2="${h1+h2}" stroke="var(--line)"/><line x1="${lw}" y1="1" x2="${lw}" y2="${H-1}" stroke="var(--line)"/>`;
+ s+=`<text x="${lw/2}" y="23" text-anchor="middle" font-style="italic" fill="${col}">x</text><text x="${lw/2}" y="${h1+23}" text-anchor="middle" font-style="italic" fill="${col}">${b.dl||"y'"}</text><text x="${lw/2}" y="${h1+h2+48}" text-anchor="middle" font-style="italic" fill="${col}">${b.yl||'y'}</text>`;
+ b.x.forEach((v,i)=>{s+=`<text x="${cx(2*i)}" y="23" text-anchor="middle" fill="${col}">${v}</text>`});
+ b.d.forEach((v,c)=>{if(v==='||'){s+=`<line x1="${cx(c)-2}" y1="${h1}" x2="${cx(c)-2}" y2="${H}" stroke="${col}"/><line x1="${cx(c)+2}" y1="${h1}" x2="${cx(c)+2}" y2="${H}" stroke="${col}"/>`}else if(v)s+=`<text x="${cx(c)}" y="${h1+23}" text-anchor="middle" fill="${col}">${v}</text>`});
+ const pos=it=>[cx(it.c)+(it.s==='l'?-16:it.s==='r'?16:0),it.p==='t'?h1+h2+20:H-10];
+ b.y.forEach(it=>{const[x,y]=pos(it);s+=`<text x="${x}" y="${y}" text-anchor="middle" fill="${col}">${it.v}</text>`});
+ for(let i=0;i<b.y.length-1;i++){const A=b.y[i],B=b.y[i+1];if(A.c===B.c)continue;const[ax,ay]=pos(A),[bx,by]=pos(B);
+  const y1=ay+(A.p==='t'?6:-18),y2=by+(B.p==='t'?6:-18);const dx=bx-ax,dy=y2-y1,L=Math.hypot(dx,dy),k=16/L;
+  s+=`<line x1="${ax+dx*k}" y1="${y1+dy*k}" x2="${bx-dx*k}" y2="${y2-dy*k}" stroke="${col}" stroke-width="1.3" marker-end="url(#ba${u})"/>`}
+ return s+'</svg>';
+}
+function T(head,groups,counts){return `<table class="dt"><tr><th>${head[0]}</th>${groups.map(g=>`<td>${g}</td>`).join('')}</tr><tr><th>${head[1]}</th>${counts.map(c=>`<td>${c}</td>`).join('')}</tr></table>`}
+const I='+\\infty',mI='-\\infty';
+
+/* ================= NGÂN HÀNG ĐỀ =================
+ MC: {k,q,o:[đúng, sai, sai, sai],h,g?,b?,t?}  — đáp án đúng luôn ở vị trí 0, khi làm bài sẽ được xáo trộn.
+ TF: {k,q,it:[[mệnh đề,true/false],...],h}
+ SA: {k,q,ans,tol,h}
+*/
+const E=[];
+/* ---------- ĐỀ 1 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?',b:{x:['−∞','−2','1','+∞'],d:['','+','0','−','0','+',''],y:[{c:0,v:'−∞',p:'b'},{c:2,v:'3',p:'t'},{c:4,v:'−1',p:'b'},{c:6,v:'+∞',p:'t'}]},o:['$(-2;1)$','$(-\\infty;-2)$','$(1;+\\infty)$','$(-1;3)$'],h:'Trên $(-2;1)$ ta có $y\'\\lt 0$ nên hàm số nghịch biến. Chú ý $(-1;3)$ là khoảng giá trị của $y$, không phải của $x$.'},
+{k:'b1',q:'Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ. Điểm cực đại của hàm số đã cho là',g:{f:x=>x**3-3*x+2,x:[-2.6,2.6],y:[-1.5,5],pts:[[-1,4],[1,0]]},o:['$x=-1$','$x=1$','$x=4$','$x=0$'],h:'Đồ thị đi lên rồi đi xuống tại $x=-1$ nên hàm số đạt cực đại tại $x=-1$ (giá trị cực đại bằng 4).'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên đoạn $[-2;2]$ và có đồ thị như hình vẽ. Giá trị nhỏ nhất của hàm số trên đoạn $[-2;2]$ bằng',g:{f:x=>-(x**3)+3*x+1,x:[-2.6,2.6],y:[-2,4],dom:[-2,2],pts:[[-1,-1],[1,3]],lx:[-2,2]},o:['$-1$','$3$','$1$','$-2$'],h:'Điểm thấp nhất của đồ thị trên $[-2;2]$ có tung độ $-1$ (đạt tại $x=-1$ và $x=2$).'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên đoạn $[-1;4]$ và có bảng biến thiên như sau. Giá trị lớn nhất của hàm số trên đoạn $[-1;4]$ bằng',b:{x:['−1','1','4'],d:['','−','0','+',''],y:[{c:0,v:'2',p:'t'},{c:2,v:'−3',p:'b'},{c:4,v:'5',p:'t'}]},o:['$5$','$2$','$-3$','$4$'],h:'So sánh các giá trị ở hàng $y$: lớn nhất là 5, đạt tại $x=4$.'},
+{k:'b3',q:'Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{3x-1}{x+2}$ là đường thẳng có phương trình',o:['$y=3$','$x=-2$','$y=-2$','$x=3$'],h:'$\\lim\\limits_{x\\to\\pm\\infty}\\dfrac{3x-1}{x+2}=3$ nên tiệm cận ngang là $y=3$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=2x+1+\\dfrac{3}{x-2}$ là đường thẳng có phương trình',o:['$y=2x+1$','$y=2x-1$','$y=2x+3$','$x=2$'],h:'Vì $\\dfrac{3}{x-2}\\to0$ khi $x\\to\\pm\\infty$ nên tiệm cận xiên là $y=2x+1$.'},
+{k:'b4',q:'Đường cong trong hình vẽ sau là đồ thị của hàm số nào?',g:{f:x=>-(x**3)+3*x**2-2,x:[-1.6,3.6],y:[-3,3],pts:[[2,2]],ly:[-2]},o:['$y=-x^3+3x^2-2$','$y=x^3-3x^2-2$','$y=-x^3+3x^2+2$','$y=-x^2+3x-2$'],h:'Nhánh cuối đi xuống nên $a\\lt 0$; đồ thị cắt $Oy$ tại $(0;-2)$ và có cực đại tại $(2;2)$: chỉ $y=-x^3+3x^2-2$ thỏa mãn.'},
+{k:'b4',q:'Đường cong trong hình vẽ sau là đồ thị của hàm số nào?',g:{f:x=>(x+1)/(x-1),x:[-4,5],y:[-4,5],va:[1],ha:[1],pts:[[0,-1]],lx:[-1]},o:['$y=\\dfrac{x+1}{x-1}$','$y=\\dfrac{x-1}{x+1}$','$y=\\dfrac{2x+1}{x-1}$','$y=\\dfrac{x+1}{1-x}$'],h:'Đồ thị có TCĐ $x=1$, TCN $y=1$, cắt $Oy$ tại $(0;-1)$ và cắt $Ox$ tại $(-1;0)$, phù hợp với $y=\\dfrac{x+1}{x-1}$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Theo quy tắc hình hộp, $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}$ bằng',o:['$\\overrightarrow{AC\'}$','$\\overrightarrow{AC}$','$\\overrightarrow{BD\'}$','$\\overrightarrow{CA\'}$'],h:'Quy tắc hình hộp: $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}=\\overrightarrow{AC\'}$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$, gọi $M$ là trung điểm của $BC$. Khẳng định nào sau đây đúng?',o:['$\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}$','$\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{AM}$','$\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}$','$\\overrightarrow{AB}+\\overrightarrow{AC}=\\tfrac12\\overrightarrow{AM}$'],h:'$M$ là trung điểm $BC$ nên $\\overrightarrow{AB}+\\overrightarrow{AC}=2\\overrightarrow{AM}$ với mọi điểm $A$.'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$ cạnh $a$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{A\'C\'}$ bằng',o:['$a^2$','$a^2\\sqrt2$','$0$','$2a^2$'],h:'$\\overrightarrow{A\'C\'}=\\overrightarrow{AC}$, góc $(\\overrightarrow{AB},\\overrightarrow{AC})=45^\\circ$ nên tích bằng $a\\cdot a\\sqrt2\\cdot\\cos45^\\circ=a^2$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, cho $\\vec a=3\\vec i-2\\vec k$. Tọa độ của vectơ $\\vec a$ là',o:['$(3;0;-2)$','$(3;-2;0)$','$(3;-2)$','$(-2;0;3)$'],h:'$\\vec a=3\\vec i+0\\vec j-2\\vec k$ nên $\\vec a=(3;0;-2)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(2;-5;7)$ lên mặt phẳng $(Oxy)$ có tọa độ là',o:['$(2;-5;0)$','$(0;0;7)$','$(2;0;7)$','$(0;-5;7)$'],h:'Chiếu lên $(Oxy)$ thì giữ $x,y$ và cho $z=0$: $(2;-5;0)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $M(3;-1;2)$ qua mặt phẳng $(Oxz)$ có tọa độ là',o:['$(3;1;2)$','$(-3;-1;2)$','$(3;-1;-2)$','$(-3;1;-2)$'],h:'Đối xứng qua $(Oxz)$ chỉ đổi dấu tung độ: $(3;1;2)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(1;2;-3)$ và $B(4;0;1)$. Tọa độ của vectơ $\\overrightarrow{AB}$ là',o:['$(3;-2;4)$','$(5;2;-2)$','$(-3;2;-4)$','$(3;2;4)$'],h:'$\\overrightarrow{AB}=(4-1;0-2;1+3)=(3;-2;4)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(2;-1;3)$ và $\\vec b=(1;4;-2)$. Tọa độ của vectơ $\\vec a-2\\vec b$ là',o:['$(0;-9;7)$','$(1;-5;5)$','$(3;-6;8)$','$(0;7;-1)$'],h:'$2\\vec b=(2;8;-4)$ nên $\\vec a-2\\vec b=(0;-9;7)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $M(1;-2;3)$ và $N(3;0;2)$. Độ dài đoạn thẳng $MN$ bằng',o:['$3$','$9$','$\\sqrt5$','$5$'],h:'$\\overrightarrow{MN}=(2;2;-1)$, $MN=\\sqrt{4+4+1}=3$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec u=(1;-2;2)$ và $\\vec v=(2;1;-2)$. Tích vô hướng $\\vec u\\cdot\\vec v$ bằng',o:['$-4$','$4$','$0$','$-8$'],h:'$\\vec u\\cdot\\vec v=2-2-4=-4$.'},
+{k:'b9',q:'Thời gian (phút) đi từ nhà đến trường của 40 học sinh được cho trong bảng:'+T(['Thời gian (phút)','Số học sinh'],['[10;15)','[15;20)','[20;25)','[25;30)','[30;35)'],[5,8,12,9,6])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['25 phút','20 phút','30 phút','5 phút'],h:'$R=35-10=25$ (phút).'},
+{k:'b9',q:'Với mẫu số liệu ở câu trước (40 học sinh, các nhóm $[10;15),\\dots,[30;35)$ có tần số lần lượt 5; 8; 12; 9; 6), nhóm chứa tứ phân vị thứ nhất $Q_1$ là',o:['$[15;20)$','$[10;15)$','$[20;25)$','$[25;30)$'],h:'$\\tfrac n4=10$; tần số tích lũy: 5; 13; … nên $Q_1$ thuộc nhóm $[15;20)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=17{,}5$ và $Q_3=28{,}1$. Khoảng tứ phân vị của mẫu số liệu đó bằng',o:['10,6','45,6','22,8','5,3'],h:'$\\Delta_Q=Q_3-Q_1=28{,}1-17{,}5=10{,}6$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai $s^2=6{,}25$. Độ lệch chuẩn của mẫu số liệu đó bằng',o:['2,5','3,125','39,0625','6,25'],h:'$s=\\sqrt{6{,}25}=2{,}5$.'},
+{k:'b10',q:'Cân nặng (kg) của một nhóm học sinh được ghép thành các nhóm $[40;45),[45;50),[50;55),[55;60)$. Giá trị đại diện của nhóm $[45;50)$ là',o:['47,5','45','50','5'],h:'Giá trị đại diện là trung điểm: $\\tfrac{45+50}2=47{,}5$.'},
+{k:'b10',q:'Số giờ tự học trong một tuần của 20 học sinh được cho trong bảng:'+T(['Số giờ','Số học sinh'],['[0;4)','[4;8)','[8;12)','[12;16)'],[5,9,4,2])+'Số trung bình của mẫu số liệu ghép nhóm trên bằng',o:['6,6 giờ','6,0 giờ','7,2 giờ','5,8 giờ'],h:'$\\bar x=\\dfrac{5\\cdot2+9\\cdot6+4\\cdot10+2\\cdot14}{20}=\\dfrac{132}{20}=6{,}6$.'},
+{k:'b1',q:'Hàm số $y=x^3-6x^2+9x-2$ nghịch biến trên khoảng nào dưới đây?',o:['$(1;3)$','$(-\\infty;1)$','$(3;+\\infty)$','$(-2;2)$'],h:'$y\'=3x^2-12x+9=3(x-1)(x-3)\\lt 0\\iff 1\\lt x\\lt 3$.'},
+{k:'b2',q:'Giá trị nhỏ nhất của hàm số $y=x+\\dfrac4x$ trên đoạn $[1;4]$ bằng',o:['$4$','$5$','$2$','$\\tfrac{17}{4}$'],h:'$y\'=1-\\tfrac4{x^2}=0\\Rightarrow x=2$. $y(1)=5,\\ y(2)=4,\\ y(4)=5$ nên GTNN bằng 4.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x+1}{x^2-4}$ là',o:['$3$','$2$','$1$','$4$'],h:'TCĐ: $x=2,\\ x=-2$ (tử khác 0); TCN: $y=0$. Tổng 3 đường.'},
+{k:'b4',q:'Cho hàm số $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Mệnh đề nào dưới đây đúng?',g:{f:x=>x**3-3*x**2-x+2,x:[-1.6,3.6],y:[-5,3.5],ly:[2]},o:['$a>0,\\ b\\lt 0,\\ c\\lt 0,\\ d>0$','$a>0,\\ b>0,\\ c\\lt 0,\\ d>0$','$a>0,\\ b\\lt 0,\\ c>0,\\ d>0$','$a\\lt 0,\\ b\\lt 0,\\ c\\lt 0,\\ d>0$'],h:'Nhánh cuối đi lên: $a>0$. Cắt $Oy$ phía trên: $d>0$. Hai điểm cực trị trái dấu: $x_1x_2=\\tfrac c{3a}\\lt 0\\Rightarrow c\\lt 0$; tổng $x_1+x_2=-\\tfrac{2b}{3a}>0\\Rightarrow b\\lt 0$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2-2x+2}{x-1}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(1;0)$ làm tâm đối xứng.',true],
+['Hàm số đạt cực đại tại $x=2$.',false],
+['Khoảng cách giữa hai điểm cực trị của $(C)$ bằng $2\\sqrt5$.',true],
+['Tiệm cận xiên của $(C)$ tạo với hai trục tọa độ một tam giác có diện tích bằng 1.',false]],
+h:'$y=x-1+\\dfrac1{x-1}$, TCĐ $x=1$, TCX $y=x-1$ ⇒ tâm $I(1;0)$: a) Đúng. $y\'=1-\\dfrac1{(x-1)^2}=0\\iff x=0$ hoặc $x=2$; CĐ $(0;-2)$, CT $(2;2)$: b) Sai. Khoảng cách $\\sqrt{4+16}=2\\sqrt5$: c) Đúng. $y=x-1$ cắt trục tại $(1;0),(0;-1)$, diện tích $\\tfrac12$: d) Sai.'},
+{k:'b8',q:'Một nhà kho dạng hình hộp chữ nhật $ABCD.A\'B\'C\'D\'$ có $AB=8$ m, $AD=6$ m, $AA\'=3$ m. Chọn hệ trục $Oxyz$ với $O\\equiv A$, tia $Ox,Oy,Oz$ lần lượt trùng các tia $AB,AD,AA\'$ (đơn vị: mét).',it:[
+['Tọa độ điểm $C\'$ là $(8;6;3)$.',true],
+['Độ dài đường chéo $AC\'$ bằng 10 m.',false],
+['Gọi $M$ là trung điểm cạnh $B\'C\'$. Khi đó $\\overrightarrow{AM}\\cdot\\overrightarrow{AD}=18$.',true],
+['Điểm $N$ di động trên cạnh $CD$. Giá trị nhỏ nhất của $NA+NC\'$ bằng $\\sqrt{145}$ m.',true]],
+h:'a) $C\'(8;6;3)$ Đúng. b) $AC\'=\\sqrt{64+36+9}=\\sqrt{109}\\approx10{,}44$: Sai. c) $M(8;3;3)$, $\\overrightarrow{AM}\\cdot\\overrightarrow{AD}=(8;3;3)\\cdot(0;6;0)=18$: Đúng. d) $N(t;6;0)$: $NA+NC\'=\\sqrt{t^2+6^2}+\\sqrt{(8-t)^2+3^2}\\ge\\sqrt{8^2+(6+3)^2}=\\sqrt{145}$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một cửa hàng bán áo với giá 120 nghìn đồng/chiếc thì mỗi ngày bán được 40 chiếc. Cứ giảm giá 5 nghìn đồng thì bán thêm được 10 chiếc mỗi ngày. Giá nhập mỗi chiếc áo là 70 nghìn đồng. Cửa hàng nên bán với giá bao nhiêu nghìn đồng một chiếc để lợi nhuận mỗi ngày lớn nhất?',ans:105,tol:0,h:'Giá $p$ (nghìn đồng) thì số áo bán được $q=40+2(120-p)=280-2p$. Lợi nhuận $L=(p-70)(280-2p)$, $L\'=420-4p=0\\Rightarrow p=105$.'},
+{k:'b8',q:'Cho hình chóp $S.ABC$ có $SA=2,\\ SB=3,\\ SC=4$, $\\widehat{ASB}=60^\\circ,\\ \\widehat{BSC}=60^\\circ,\\ \\widehat{CSA}=90^\\circ$. Gọi $G$ là trọng tâm tam giác $ABC$. Tính độ dài $SG$ (làm tròn đến hàng phần trăm).',ans:2.29,tol:0.006,h:'$\\overrightarrow{SG}=\\tfrac13(\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC})$. $|\\cdot|^2=4+9+16+2(3+6+0)=47$ ⇒ $SG=\\tfrac{\\sqrt{47}}3\\approx2{,}29$.'}]});
+
+/* ---------- ĐỀ 2 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Hàm số đã cho đồng biến trên khoảng nào dưới đây?',b:{x:['−∞','0','2','+∞'],d:['','−','0','+','0','−',''],y:[{c:0,v:'+∞',p:'t'},{c:2,v:'−1',p:'b'},{c:4,v:'3',p:'t'},{c:6,v:'−∞',p:'b'}]},o:['$(0;2)$','$(-1;3)$','$(-\\infty;0)$','$(2;+\\infty)$'],h:'$y\'>0$ trên $(0;2)$ nên hàm số đồng biến trên $(0;2)$.'},
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho có bao nhiêu điểm cực trị?',g:{f:x=>x**4-2*x**2+1,x:[-2.2,2.2],y:[-0.8,3],pts:[[-1,0],[1,0]],ly:[1]},o:['$3$','$2$','$1$','$4$'],h:'Đồ thị đổi chiều tại $x=-1,\\ x=0,\\ x=1$ nên có 3 điểm cực trị.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-3;3]$ và có bảng biến thiên như sau. Giá trị lớn nhất của hàm số trên đoạn $[-3;3]$ bằng',b:{x:['−3','−1','2','3'],d:['','+','0','−','0','+',''],y:[{c:0,v:'−2',p:'b'},{c:2,v:'4',p:'t'},{c:4,v:'−5',p:'b'},{c:6,v:'1',p:'t'}]},o:['$4$','$1$','$-2$','$2$'],h:'Các giá trị: $-2;4;-5;1$. Lớn nhất là 4.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-1;3]$ và có đồ thị như hình. Giá trị nhỏ nhất của hàm số trên đoạn $[-1;3]$ bằng',g:{f:x=>x**3-3*x**2+2,x:[-1.6,3.6],y:[-3,3],dom:[-1,3],pts:[[2,-2],[3,2]],ly:[2]},o:['$-2$','$2$','$0$','$-1$'],h:'Điểm thấp nhất của đồ thị trên $[-1;3]$ có tung độ $-2$ (tại $x=-1$ và $x=2$).'},
+{k:'b3',q:'Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{2x-3}{x-4}$ là đường thẳng',o:['$x=4$','$x=-4$','$y=2$','$x=\\tfrac32$'],h:'Mẫu bằng 0 tại $x=4$ (tử khác 0) nên TCĐ là $x=4$.'},
+{k:'b3',q:'Cho hàm số $y=f(x)$ có $\\lim\\limits_{x\\to+\\infty}f(x)=3$ và $\\lim\\limits_{x\\to-\\infty}f(x)=3$. Khẳng định nào sau đây đúng?',o:['Đồ thị có tiệm cận ngang $y=3$','Đồ thị có tiệm cận đứng $x=3$','Đồ thị không có tiệm cận ngang','Đồ thị có hai tiệm cận ngang'],h:'Theo định nghĩa, giới hạn hữu hạn bằng 3 khi $x\\to\\pm\\infty$ cho tiệm cận ngang $y=3$ (một đường).'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(2*x-1)/(x+1),x:[-5,4],y:[-4,6],va:[-1],ha:[2],pts:[[0,-1]]},o:['$y=\\dfrac{2x-1}{x+1}$','$y=\\dfrac{2x+1}{x-1}$','$y=\\dfrac{x-1}{x+1}$','$y=\\dfrac{2x-1}{x-1}$'],h:'TCĐ $x=-1$, TCN $y=2$, cắt $Oy$ tại $(0;-1)$: khớp với $y=\\dfrac{2x-1}{x+1}$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>x**3-3*x+1,x:[-2.6,2.6],y:[-2,4],pts:[[-1,3],[1,-1]],ly:[1]},o:['$y=x^3-3x+1$','$y=-x^3+3x+1$','$y=x^3+3x+1$','$y=x^3-3x-1$'],h:'$a>0$, cắt $Oy$ tại $(0;1)$, có hai cực trị tại $x=\\pm1$: chỉ $y=x^3-3x+1$ thỏa mãn.'},
+{k:'b6',q:'Cho tứ diện $ABCD$. Vectơ $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CD}$ bằng',o:['$\\overrightarrow{AD}$','$\\overrightarrow{DA}$','$\\overrightarrow{AC}$','$\\overrightarrow{BD}$'],h:'Áp dụng quy tắc ba điểm liên tiếp: $\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CD}=\\overrightarrow{AD}$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Tổng $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB\'}$ bằng',o:['$\\overrightarrow{BD\'}$','$\\overrightarrow{BD}$','$\\overrightarrow{DB\'}$','$\\overrightarrow{BC\'}$'],h:'Quy tắc hình hộp tại đỉnh $B$: $\\overrightarrow{BA}+\\overrightarrow{BC}+\\overrightarrow{BB\'}=\\overrightarrow{BD\'}$.'},
+{k:'b6',q:'Cho hai vectơ $\\vec u,\\vec v$ trong không gian có $|\\vec u|=2,\\ |\\vec v|=3$ và góc giữa chúng bằng $60^\\circ$. Tích vô hướng $\\vec u\\cdot\\vec v$ bằng',o:['$3$','$6$','$3\\sqrt3$','$-3$'],h:'$\\vec u\\cdot\\vec v=2\\cdot3\\cdot\\cos60^\\circ=3$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, vectơ $\\vec u=(0;3;-1)$ được biểu diễn theo các vectơ đơn vị là',o:['$3\\vec j-\\vec k$','$3\\vec i-\\vec k$','$-\\vec i+3\\vec j$','$3\\vec j+\\vec k$'],h:'$\\vec u=0\\vec i+3\\vec j-1\\vec k$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(4;-1;2)$ lên trục $Oy$ có tọa độ là',o:['$(0;-1;0)$','$(4;0;2)$','$(0;1;0)$','$(4;-1;0)$'],h:'Chiếu lên trục $Oy$ chỉ giữ tung độ: $(0;-1;0)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $A(1;2;-4)$ qua mặt phẳng $(Oxy)$ có tọa độ là',o:['$(1;2;4)$','$(-1;-2;-4)$','$(-1;2;-4)$','$(1;-2;4)$'],h:'Đối xứng qua $(Oxy)$ đổi dấu cao độ: $(1;2;4)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(2;-1;3)$ và $B(4;3;-1)$. Tọa độ trung điểm $I$ của đoạn $AB$ là',o:['$(3;1;1)$','$(6;2;2)$','$(1;2;-2)$','$(2;4;-4)$'],h:'$I=\\left(\\tfrac{2+4}2;\\tfrac{-1+3}2;\\tfrac{3-1}2\\right)=(3;1;1)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(1;-2;3)$ và $\\vec b=(2;0;-1)$. Tọa độ vectơ $2\\vec a+\\vec b$ là',o:['$(4;-4;5)$','$(3;-2;2)$','$(4;-4;7)$','$(0;-4;7)$'],h:'$2\\vec a=(2;-4;6)$, cộng $\\vec b$ được $(4;-4;5)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, độ dài của vectơ $\\vec u=(1;2;-2)$ bằng',o:['$3$','$9$','$5$','$\\sqrt5$'],h:'$|\\vec u|=\\sqrt{1+4+4}=3$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(1;0;2),\\ B(2;1;3),\\ C(3;5;1)$. Tọa độ trọng tâm $G$ của tam giác là',o:['$(2;2;2)$','$(6;6;6)$','$(3;3;3)$','$(2;1;2)$'],h:'$G=\\left(\\tfrac{1+2+3}3;\\tfrac{0+1+5}3;\\tfrac{2+3+1}3\\right)=(2;2;2)$.'},
+{k:'b9',q:'Chiều cao (cm) của 40 học sinh lớp 12 được cho trong bảng:'+T(['Chiều cao (cm)','Số học sinh'],['[150;155)','[155;160)','[160;165)','[165;170)','[170;175)'],[4,9,12,10,5])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['25 cm','20 cm','5 cm','30 cm'],h:'$R=175-150=25$ (cm).'},
+{k:'b9',q:'Với mẫu số liệu chiều cao ở câu trước (tần số 4; 9; 12; 10; 5), nhóm chứa tứ phân vị thứ ba $Q_3$ là',o:['$[165;170)$','$[160;165)$','$[170;175)$','$[155;160)$'],h:'$\\tfrac{3n}4=30$; tần số tích lũy: 4; 13; 25; 35 nên $Q_3$ thuộc nhóm $[165;170)$.'},
+{k:'b9',q:'Gọi $Q_1,Q_2,Q_3$ lần lượt là tứ phân vị thứ nhất, thứ hai, thứ ba của một mẫu số liệu ghép nhóm. Khoảng tứ phân vị $\\Delta_Q$ được tính theo công thức',o:['$\\Delta_Q=Q_3-Q_1$','$\\Delta_Q=Q_3-Q_2$','$\\Delta_Q=Q_2-Q_1$','$\\Delta_Q=\\tfrac{Q_3-Q_1}{2}$'],h:'Theo định nghĩa: $\\Delta_Q=Q_3-Q_1$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có độ lệch chuẩn $s=1{,}2$. Phương sai của mẫu số liệu đó bằng',o:['1,44','2,4','1,095','0,6'],h:'$s^2=1{,}2^2=1{,}44$.'},
+{k:'b10',q:'Với mẫu số liệu chiều cao ở trên, giá trị đại diện của nhóm $[160;165)$ là',o:['162,5','160','165','5'],h:'$\\tfrac{160+165}2=162{,}5$.'},
+{k:'b10',q:'Với mẫu số liệu chiều cao của 40 học sinh ở trên, số trung bình bằng',o:['162,875 cm','162,5 cm','163,25 cm','160,5 cm'],h:'$\\bar x=\\dfrac{4\\cdot152{,}5+9\\cdot157{,}5+12\\cdot162{,}5+10\\cdot167{,}5+5\\cdot172{,}5}{40}=\\dfrac{6515}{40}=162{,}875$.'},
+{k:'b1',q:'Cho hàm số $y=\\dfrac{x-2}{x+1}$. Mệnh đề nào dưới đây đúng?',o:['Hàm số đồng biến trên khoảng $(-\\infty;-1)$','Hàm số nghịch biến trên khoảng $(-1;+\\infty)$','Hàm số đồng biến trên $\\mathbb R$','Hàm số nghịch biến trên khoảng $(-\\infty;-1)$'],h:'$y\'=\\dfrac{3}{(x+1)^2}>0$ với mọi $x\\ne-1$ nên hàm số đồng biến trên từng khoảng $(-\\infty;-1)$ và $(-1;+\\infty)$ (không phải trên $\\mathbb R$).'},
+{k:'b2',q:'Gọi $M,m$ lần lượt là giá trị lớn nhất, nhỏ nhất của hàm số $y=-x^3+3x^2+1$ trên đoạn $[-1;3]$. Giá trị $M-m$ bằng',o:['$4$','$6$','$5$','$3$'],h:'$y\'=-3x^2+6x=0\\Rightarrow x=0;2$. $y(-1)=5,\\ y(0)=1,\\ y(2)=5,\\ y(3)=1$ ⇒ $M=5,\\ m=1$, $M-m=4$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x^2-1}{x^2-3x+2}$ là',o:['$2$','$3$','$1$','$4$'],h:'$y=\\dfrac{(x-1)(x+1)}{(x-1)(x-2)}=\\dfrac{x+1}{x-2}$ (với $x\\ne1$). Chỉ có TCĐ $x=2$ (tại $x=1$ giới hạn hữu hạn) và TCN $y=1$: 2 đường.'},
+{k:'b4',q:'Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Trong các hệ số $a,b,c,d$ có bao nhiêu số dương?',g:{f:x=>-(x**3)+2*x**2+x-1,x:[-1.6,3],y:[-2.6,3],ly:[-1]},o:['$2$','$1$','$3$','$4$'],h:'Nhánh cuối đi xuống: $a\\lt 0$. Cắt $Oy$ phía dưới: $d\\lt 0$. Hai cực trị trái dấu: $\\tfrac c{3a}\\lt 0\\Rightarrow c>0$. Tổng hoành độ cực trị dương: $-\\tfrac{2b}{3a}>0\\Rightarrow b>0$. Có 2 số dương.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2+x+1}{x+1}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(-1;1)$ làm tâm đối xứng.',false],
+['Giá trị cực đại của hàm số bằng $-3$.',true],
+['Giá trị nhỏ nhất của hàm số trên khoảng $(-1;+\\infty)$ bằng 1.',true],
+['Đường thẳng $y=m$ cắt $(C)$ tại hai điểm phân biệt khi và chỉ khi $m\\lt -3$ hoặc $m>1$.',true]],
+h:'$y=x+\\dfrac1{x+1}$: TCĐ $x=-1$, TCX $y=x$ ⇒ tâm $I(-1;-1)$: a) Sai. $y\'=1-\\dfrac1{(x+1)^2}=0\\iff x=0;\\ x=-2$. CĐ $(-2;-3)$: b) Đúng. Trên $(-1;+\\infty)$ GTNN là $y(0)=1$: c) Đúng. Tập giá trị $(-\\infty;-3]\\cup[1;+\\infty)$, mỗi $m$ ngoài $[-3;1]$ cho 2 giao điểm: d) Đúng.'},
+{k:'b8',q:'Trong một buổi trình diễn, người ta gắn hệ trục $Oxyz$ (đơn vị: mét) với mặt sân là mặt phẳng $(Oxy)$, trục $Oz$ hướng thẳng lên. Hai flycam đang đứng yên tại $F_1(2;3;10)$ và $F_2(8;-5;10)$.',it:[
+['$\\overrightarrow{F_1F_2}=(6;-8;0)$.',true],
+['Khoảng cách giữa hai flycam bằng 10 m.',true],
+['Góc giữa vectơ $\\overrightarrow{F_1F_2}$ và trục $Ox$ (hướng vectơ $\\vec i$) bằng $60^\\circ$.',false],
+['Đặt một trạm phát sóng tại điểm $N$ trên mặt sân sao cho $NF_1+NF_2$ nhỏ nhất. Khi đó $N(5;-1;0)$.',true]],
+h:'a) $(8-2;-5-3;0)=(6;-8;0)$: Đúng. b) $\\sqrt{36+64}=10$: Đúng. c) $\\cos=\\tfrac{6}{10}=0{,}6\\Rightarrow$ góc $\\approx53{,}13^\\circ$: Sai. d) Hai flycam cùng độ cao, cùng phía mặt sân; lấy đối xứng $F_2$ qua $(Oxy)$ được $F_2\'(8;-5;-10)$, $N$ là giao của $F_1F_2\'$ với $(Oxy)$, tức trung điểm theo phương ngang: $N(5;-1;0)$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một bể chứa nước dạng hình hộp chữ nhật không nắp, đáy là hình vuông, có thể tích $4\\ \\text{m}^3$. Chi phí làm bể là 500 nghìn đồng cho mỗi mét vuông (đáy và thành bể). Chi phí nhỏ nhất để làm bể là bao nhiêu triệu đồng?',ans:6,tol:0,h:'Cạnh đáy $x$, cao $h=\\tfrac4{x^2}$. Diện tích $S=x^2+4xh=x^2+\\tfrac{16}x$, $S\'=2x-\\tfrac{16}{x^2}=0\\Rightarrow x=2$, $S_{\\min}=12\\ \\text{m}^2$. Chi phí $12\\cdot0{,}5=6$ triệu đồng.'},
+{k:'b8',q:'Cho tứ diện $OABC$ có $OA,OB,OC$ đôi một vuông góc, $OA=2,\\ OB=3,\\ OC=6$. Gọi $G$ là trọng tâm tam giác $ABC$. Tính độ dài $OG$ (làm tròn đến hàng phần trăm).',ans:2.33,tol:0.006,h:'$\\overrightarrow{OG}=\\tfrac13(\\overrightarrow{OA}+\\overrightarrow{OB}+\\overrightarrow{OC})$, các tích vô hướng bằng 0 nên $OG=\\tfrac13\\sqrt{4+9+36}=\\tfrac73\\approx2{,}33$.'}]});
+
+/* ---------- ĐỀ 3 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đạo hàm $f\'(x)=(x-1)(x+2)^2$ với mọi $x\\in\\mathbb R$. Hàm số đã cho đồng biến trên khoảng nào dưới đây?',o:['$(1;+\\infty)$','$(-2;1)$','$(-\\infty;1)$','$(-\\infty;-2)$'],h:'$(x+2)^2\\ge0$ nên dấu $f\'$ là dấu của $x-1$: $f\'>0\\iff x>1$.'},
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Giá trị cực đại của hàm số bằng',b:{x:['−∞','−1','1','+∞'],d:['','−','0','+','0','−',''],y:[{c:0,v:'+∞',p:'t'},{c:2,v:'−2',p:'b'},{c:4,v:'2',p:'t'},{c:6,v:'−∞',p:'b'}]},o:['$2$','$1$','$-1$','$-2$'],h:'Hàm số đạt cực đại tại $x=1$, giá trị cực đại $y_{CĐ}=2$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;2]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số trên $[-2;2]$ bằng',g:{f:x=>x**3-3*x,x:[-2.6,2.6],y:[-3,3],dom:[-2,2],pts:[[-1,2],[1,-2]]},o:['$2$','$-2$','$1$','$0$'],h:'Điểm cao nhất trên $[-2;2]$ có tung độ 2 (tại $x=-1$ và $x=2$).'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $\\mathbb R$ bằng',b:{x:['−∞','0','+∞'],d:['','−','0','+',''],y:[{c:0,v:'+∞',p:'t'},{c:2,v:'−4',p:'b'},{c:4,v:'+∞',p:'t'}]},o:['$-4$','$0$','Không tồn tại','$4$'],h:'$f(x)\\ge-4$ với mọi $x$ và dấu bằng xảy ra tại $x=0$.'},
+{k:'b3',q:'Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{1-2x}{x+3}$ là đường thẳng',o:['$y=-2$','$y=1$','$x=-3$','$y=2$'],h:'$\\lim\\limits_{x\\to\\pm\\infty}y=\\dfrac{-2}{1}=-2$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^2+3x-1}{x+1}$ là đường thẳng',o:['$y=x+2$','$y=x+3$','$y=x-2$','$x=-1$'],h:'$x^2+3x-1=(x+1)(x+2)-3$ nên $y=x+2-\\dfrac3{x+1}$, TCX $y=x+2$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(x-2)/(x-1),x:[-3,5],y:[-3,5],va:[1],ha:[1],pts:[[0,2]],lx:[2]},o:['$y=\\dfrac{x-2}{x-1}$','$y=\\dfrac{x+2}{x+1}$','$y=\\dfrac{x-2}{x+1}$','$y=\\dfrac{-x+2}{x-1}$'],h:'TCĐ $x=1$, TCN $y=1$, đi qua $(0;2)$ và $(2;0)$: khớp với $y=\\dfrac{x-2}{x-1}$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>-(x**3)+3*x+2,x:[-2.4,2.6],y:[-1.5,5],pts:[[1,4]],ly:[2],lx:[-1]},o:['$y=-x^3+3x+2$','$y=x^3-3x+2$','$y=-x^3+3x-2$','$y=-x^3-3x+2$'],h:'$a\\lt 0$, cắt $Oy$ tại $(0;2)$, cực đại $(1;4)$, cực tiểu $(-1;0)$: là $y=-x^3+3x+2$.'},
+{k:'b6',q:'Cho hình lăng trụ $ABC.A\'B\'C\'$. Vectơ nào sau đây bằng vectơ $\\overrightarrow{AA\'}$?',o:['$\\overrightarrow{CC\'}$','$\\overrightarrow{C\'C}$','$\\overrightarrow{BA\'}$','$\\overrightarrow{AB\'}$'],h:'Các cạnh bên của lăng trụ song song, cùng hướng và bằng nhau: $\\overrightarrow{AA\'}=\\overrightarrow{CC\'}$.'},
+{k:'b6',q:'Cho đoạn thẳng $AB$ có trung điểm $I$ và $O$ là điểm bất kì trong không gian. Khẳng định nào đúng?',o:['$\\overrightarrow{OA}+\\overrightarrow{OB}=2\\overrightarrow{OI}$','$\\overrightarrow{OA}+\\overrightarrow{OB}=\\overrightarrow{OI}$','$\\overrightarrow{OA}+\\overrightarrow{OB}=\\overrightarrow{AB}$','$\\overrightarrow{OA}-\\overrightarrow{OB}=2\\overrightarrow{OI}$'],h:'Tính chất trung điểm: $\\overrightarrow{OA}+\\overrightarrow{OB}=2\\overrightarrow{OI}$.'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$ cạnh $a$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{CC\'}$ bằng',o:['$0$','$a^2$','$a^2\\sqrt2$','$-a^2$'],h:'$CC\'\\perp AB$ nên tích vô hướng bằng 0.'},
+{k:'b7',q:'Trong không gian $Oxyz$, cho $\\overrightarrow{OA}=-\\vec i+5\\vec k$. Tọa độ điểm $A$ là',o:['$(-1;0;5)$','$(-1;5;0)$','$(-1;5)$','$(1;0;-5)$'],h:'$\\overrightarrow{OA}=(-1;0;5)$ nên $A(-1;0;5)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $M(3;2;-6)$ lên mặt phẳng $(Oyz)$ là',o:['$(0;2;-6)$','$(3;0;0)$','$(3;2;0)$','$(3;0;-6)$'],h:'Chiếu lên $(Oyz)$ thì hoành độ bằng 0: $(0;2;-6)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $M(2;5;-1)$ qua gốc tọa độ $O$ là',o:['$(-2;-5;1)$','$(2;-5;1)$','$(-2;5;-1)$','$(2;5;1)$'],h:'Đối xứng qua $O$ đổi dấu cả ba tọa độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(3;-1;2)$ và $B(1;1;0)$. Tọa độ vectơ $\\overrightarrow{BA}$ là',o:['$(2;-2;2)$','$(-2;2;-2)$','$(4;0;2)$','$(2;0;1)$'],h:'$\\overrightarrow{BA}=A-B=(2;-2;2)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec u=(2;-1;1)$ và $\\vec v=(1;3;-2)$. Tích vô hướng $\\vec u\\cdot\\vec v$ bằng',o:['$-3$','$3$','$1$','$-1$'],h:'$2-3-2=-3$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(1;m;2)$ và $\\vec b=(3;-1;1)$. Giá trị của $m$ để $\\vec a\\perp\\vec b$ là',o:['$m=5$','$m=-5$','$m=1$','$m=-1$'],h:'$\\vec a\\cdot\\vec b=3-m+2=0\\Rightarrow m=5$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(1;-1;0)$ và $B(3;1;1)$. Độ dài đoạn $AB$ bằng',o:['$3$','$9$','$\\sqrt5$','$5$'],h:'$\\overrightarrow{AB}=(2;2;1)$, $AB=3$.'},
+{k:'b9',q:'Thời gian chạy 100 m (giây) của 40 học sinh được cho trong bảng:'+T(['Thời gian (giây)','Số học sinh'],['[10;12)','[12;14)','[14;16)','[16;18)','[18;20)'],[3,10,14,9,4])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['10 giây','8 giây','2 giây','20 giây'],h:'$R=20-10=10$.'},
+{k:'b9',q:'Với mẫu số liệu thời gian chạy ở câu trước (tần số 3; 10; 14; 9; 4), nhóm chứa tứ phân vị thứ nhất $Q_1$ là',o:['$[12;14)$','$[10;12)$','$[14;16)$','$[16;18)$'],h:'$\\tfrac n4=10$; tích lũy 3; 13 nên $Q_1\\in[12;14)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=13{,}4$ và $Q_3=16{,}9$. Khoảng tứ phân vị bằng',o:['3,5','30,3','1,75','15,15'],h:'$\\Delta_Q=16{,}9-13{,}4=3{,}5$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai bằng 0,64. Độ lệch chuẩn bằng',o:['0,8','0,32','0,4096','0,08'],h:'$s=\\sqrt{0{,}64}=0{,}8$.'},
+{k:'b10',q:'Với mẫu số liệu thời gian chạy ở trên, giá trị đại diện của nhóm $[14;16)$ là',o:['15','14','16','2'],h:'$\\tfrac{14+16}2=15$.'},
+{k:'b10',q:'Với mẫu số liệu thời gian chạy của 40 học sinh ở trên, số trung bình bằng',o:['15,05 giây','15 giây','14,85 giây','15,25 giây'],h:'$\\bar x=\\dfrac{3\\cdot11+10\\cdot13+14\\cdot15+9\\cdot17+4\\cdot19}{40}=\\dfrac{602}{40}=15{,}05$.'},
+{k:'b1',q:'Hàm số $y=x^3-3x^2+5$ đạt cực tiểu tại',o:['$x=2$','$x=0$','$x=1$','$x=-2$'],h:'$y\'=3x^2-6x=0\\Rightarrow x=0;2$; $y\'$ đổi dấu từ âm sang dương tại $x=2$ nên cực tiểu tại $x=2$.'},
+{k:'b2',q:'Giá trị lớn nhất của hàm số $y=\\dfrac{x+1}{x-2}$ trên đoạn $[3;5]$ bằng',o:['$4$','$2$','$3$','$6$'],h:'$y\'=\\dfrac{-3}{(x-2)^2}\\lt 0$ nên hàm nghịch biến, GTLN là $y(3)=4$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{2x^2+1}{x^2-x}$ là',o:['$3$','$2$','$4$','$1$'],h:'TCĐ: $x=0,\\ x=1$ (tử khác 0); TCN: $y=2$. Tổng 3.'},
+{k:'b4',q:'Cho hàm số $y=\\dfrac{ax+b}{x+c}$ có đồ thị như hình vẽ. Giá trị $a+b+c$ bằng',g:{f:x=>(2*x+1)/(x-1),x:[-4,5],y:[-3,6],va:[1],ha:[2],pts:[[0,-1]]},o:['$2$','$4$','$0$','$1$'],h:'TCĐ $x=1\\Rightarrow c=-1$; TCN $y=2\\Rightarrow a=2$; qua $(0;-1)$: $\\tfrac bc=-1\\Rightarrow b=1$. Vậy $a+b+c=2$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2-3x+3}{x-2}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(2;1)$ làm tâm đối xứng.',true],
+['Hàm số đồng biến trên các khoảng $(-\\infty;1)$ và $(3;+\\infty)$.',true],
+['Đường thẳng đi qua hai điểm cực trị của $(C)$ có phương trình $y=2x-1$.',false],
+['Với mọi điểm $M$ thuộc $(C)$, tích khoảng cách từ $M$ đến hai đường tiệm cận của $(C)$ luôn bằng $\\dfrac{\\sqrt2}{2}$.',true]],
+h:'$y=x-1+\\dfrac1{x-2}$: TCĐ $x=2$, TCX $y=x-1$, tâm $I(2;1)$: a) Đúng. $y\'=1-\\dfrac1{(x-2)^2}$, $y\'>0\\iff x\\lt 1$ hoặc $x>3$: b) Đúng. Cực trị $(1;-1),(3;3)$, đường thẳng $y=2x-3$: c) Sai. $d_1=|x-2|$, $d_2=\\dfrac{|1/(x-2)|}{\\sqrt2}$, tích $=\\dfrac1{\\sqrt2}=\\dfrac{\\sqrt2}2$: d) Đúng.'},
+{k:'b8',q:'Bạn An thả diều trên sân trường. Gắn hệ trục $Oxyz$ (đơn vị: mét) với gốc $O$ là vị trí tay An cầm dây, mặt phẳng $(Oxy)$ nằm ngang, trục $Oz$ thẳng đứng. Diều đang ở vị trí $D(12;16;30)$, dây diều coi như căng thẳng.',it:[
+['Hình chiếu của diều lên mặt phẳng $(Oxy)$ là $H(12;16;0)$.',true],
+['Chiều dài dây diều $OD$ bằng 50 m.',false],
+['Góc giữa dây diều và mặt phẳng nằm ngang lớn hơn $60^\\circ$.',false],
+['Gió thổi làm diều dịch chuyển theo vectơ $\\vec v=(6;-8;0)$ đến vị trí $D\'$. Khi đó $OD\'\\lt OD$.',true]],
+h:'a) Đúng. b) $OD=\\sqrt{144+256+900}=\\sqrt{1300}=10\\sqrt{13}\\approx36{,}06$ m: Sai. c) $OH=20$, $\\tan\\alpha=\\tfrac{30}{20}=1{,}5\\Rightarrow\\alpha\\approx56{,}3^\\circ$: Sai. d) $D\'(18;8;30)$, $OD\'=\\sqrt{1288}\\approx35{,}89\\lt 36{,}06$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một vật chuyển động theo quy luật $s(t)=-t^3+9t^2$, trong đó $t$ (giây) là thời gian tính từ lúc bắt đầu chuyển động và $s$ (mét) là quãng đường đi được. Trong 8 giây đầu tiên, vận tốc lớn nhất của vật bằng bao nhiêu m/s?',ans:27,tol:0,h:'$v(t)=s\'(t)=-3t^2+18t$, $v\'(t)=-6t+18=0\\Rightarrow t=3$, $v(3)=27$; $v(0)=0$, $v(8)=-48$. Vận tốc lớn nhất 27 m/s.'},
+{k:'b8',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$ có $AB=2,\\ AD=3,\\ AA\'=4$, $\\widehat{BAD}=90^\\circ$, $\\widehat{BAA\'}=\\widehat{DAA\'}=60^\\circ$. Tính độ dài đường chéo $AC\'$.',ans:7,tol:0,h:'$\\overrightarrow{AC\'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}$. $AC\'^2=4+9+16+2(0+2\\cdot4\\cdot\\tfrac12+3\\cdot4\\cdot\\tfrac12)=29+20=49$ ⇒ $AC\'=7$.'}]});
+
+/* ---------- ĐỀ 4 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho đồng biến trên khoảng nào?',g:{f:x=>-(x**3)+3*x**2,x:[-1.4,3.6],y:[-1.5,5],pts:[[2,4]]},o:['$(0;2)$','$(0;4)$','$(-\\infty;0)$','$(2;+\\infty)$'],h:'Đồ thị đi lên trên $(0;2)$. Lưu ý $(0;4)$ là khoảng trên trục tung.'},
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Điểm cực tiểu của hàm số là',b:{w:44,x:['−∞','−1','1','3','+∞'],d:['','+','0','−','||','−','0','+',''],y:[{c:0,v:'−∞',p:'b'},{c:2,v:'−2',p:'t'},{c:4,v:'−∞',p:'b',s:'l'},{c:4,v:'+∞',p:'t',s:'r'},{c:6,v:'6',p:'b'},{c:8,v:'+∞',p:'t'}]},o:['$x=3$','$x=-1$','$x=6$','$x=1$'],h:'$y\'$ đổi dấu từ âm sang dương tại $x=3$. Tại $x=1$ hàm số không xác định.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;3]$ và có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $[-2;3]$ bằng',b:{x:['−2','0','2','3'],d:['','−','0','+','0','−',''],y:[{c:0,v:'3',p:'t'},{c:2,v:'−1',p:'b'},{c:4,v:'5',p:'t'},{c:6,v:'2',p:'b'}]},o:['$-1$','$2$','$3$','$-2$'],h:'Các giá trị $3;-1;5;2$, nhỏ nhất là $-1$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-1;3]$ và có đồ thị như hình. Giá trị lớn nhất của hàm số trên đoạn $[-1;3]$ bằng',g:{f:x=>x**2-2*x-1,x:[-1.6,3.6],y:[-2.6,3],dom:[-1,3],pts:[[1,-2],[3,2]],ly:[-1]},o:['$2$','$-2$','$3$','$-1$'],h:'Điểm cao nhất có tung độ 2 (tại $x=-1$ và $x=3$).'},
+{k:'b3',q:'Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{x+2}{3-x}$ là đường thẳng',o:['$x=3$','$x=-3$','$y=-1$','$x=-2$'],h:'Mẫu $3-x=0\\iff x=3$, tử khác 0 ⇒ TCĐ $x=3$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=-x+2+\\dfrac{1}{x+3}$ là đường thẳng',o:['$y=-x+2$','$y=x+2$','$y=-x-3$','$x=-3$'],h:'$\\dfrac1{x+3}\\to0$ nên TCX $y=-x+2$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>x**3+3*x**2-2,x:[-3.4,1.6],y:[-3,3],pts:[[-2,2]],ly:[-2]},o:['$y=x^3+3x^2-2$','$y=x^3-3x^2-2$','$y=-x^3-3x^2-2$','$y=x^3+3x^2+2$'],h:'$a>0$, cắt $Oy$ tại $(0;-2)$, cực đại $(-2;2)$: $y=x^3+3x^2-2$ (có $y\'=3x^2+6x$).'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(1-x)/(x+1),x:[-5,4],y:[-5,4],va:[-1],ha:[-1],pts:[[0,1]],lx:[1]},o:['$y=\\dfrac{1-x}{x+1}$','$y=\\dfrac{x-1}{x+1}$','$y=\\dfrac{2-x}{x+1}$','$y=\\dfrac{x+1}{x-1}$'],h:'TCĐ $x=-1$, TCN $y=-1$, đi qua $(0;1)$ và $(1;0)$: $y=\\dfrac{1-x}{x+1}$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$. Hiệu $\\overrightarrow{AB}-\\overrightarrow{AC}$ bằng',o:['$\\overrightarrow{CB}$','$\\overrightarrow{BC}$','$\\overrightarrow{AD}$','$\\overrightarrow{CA}$'],h:'Quy tắc hiệu: $\\overrightarrow{AB}-\\overrightarrow{AC}=\\overrightarrow{CB}$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$ có $G$ là trọng tâm. Khẳng định nào sau đây đúng?',o:['$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec0$','$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec0$','$\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\overrightarrow{AD}$','$\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}=3\\overrightarrow{AG}$'],h:'Tính chất trọng tâm tứ diện: tổng bốn vectơ từ $G$ đến các đỉnh bằng $\\vec0$ (và $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}=4\\overrightarrow{AG}$).'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$. Góc giữa hai vectơ $\\overrightarrow{AC}$ và $\\overrightarrow{A\'D\'}$ bằng',o:['$45^\\circ$','$90^\\circ$','$60^\\circ$','$135^\\circ$'],h:'$\\overrightarrow{A\'D\'}=\\overrightarrow{AD}$, góc $(\\overrightarrow{AC},\\overrightarrow{AD})=45^\\circ$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm nào sau đây thuộc trục $Oz$?',o:['$(0;0;-3)$','$(0;-3;0)$','$(-3;0;0)$','$(1;0;-3)$'],h:'Điểm thuộc $Oz$ có dạng $(0;0;c)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, vectơ $\\vec a=(3;-4;0)$ được viết dưới dạng',o:['$\\vec a=3\\vec i-4\\vec j$','$\\vec a=3\\vec i-4\\vec k$','$\\vec a=3\\vec j-4\\vec k$','$\\vec a=-4\\vec i+3\\vec j$'],h:'$\\vec a=3\\vec i-4\\vec j+0\\vec k$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $A(-2;3;5)$ lên mặt phẳng $(Oxz)$ là',o:['$(-2;0;5)$','$(0;3;0)$','$(-2;3;0)$','$(0;3;5)$'],h:'Chiếu lên $(Oxz)$: tung độ bằng 0.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(1;2;-1)$ và $\\vec b=(3;-1;2)$. Tọa độ $\\vec a+\\vec b$ là',o:['$(4;1;1)$','$(-2;3;-3)$','$(4;3;1)$','$(3;-2;-2)$'],h:'$(1+3;2-1;-1+2)=(4;1;1)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, vectơ nào sau đây cùng phương với $\\vec a=(2;-4;6)$?',o:['$(-1;2;-3)$','$(1;2;3)$','$(2;4;6)$','$(-2;-4;6)$'],h:'$(-1;2;-3)=-\\tfrac12\\vec a$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, góc giữa hai vectơ $\\vec u=(1;0;1)$ và $\\vec v=(0;1;1)$ bằng',o:['$60^\\circ$','$45^\\circ$','$30^\\circ$','$90^\\circ$'],h:'$\\cos=\\dfrac{1}{\\sqrt2\\cdot\\sqrt2}=\\tfrac12\\Rightarrow60^\\circ$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho hình bình hành $ABCD$ với $A(1;0;1),\\ B(2;1;2),\\ C(1;-1;1)$. Tọa độ điểm $D$ là',o:['$(0;-2;0)$','$(2;2;2)$','$(2;0;2)$','$(0;-1;0)$'],h:'$\\overrightarrow{AD}=\\overrightarrow{BC}=(-1;-2;-1)$ ⇒ $D(0;-2;0)$.'},
+{k:'b9',q:'Cân nặng (kg) của 40 học sinh được cho trong bảng:'+T(['Cân nặng (kg)','Số học sinh'],['[45;50)','[50;55)','[55;60)','[60;65)','[65;70)'],[4,11,13,8,4])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['25 kg','20 kg','5 kg','15 kg'],h:'$R=70-45=25$.'},
+{k:'b9',q:'Với mẫu số liệu cân nặng ở câu trước (tần số 4; 11; 13; 8; 4), nhóm chứa tứ phân vị thứ ba $Q_3$ là',o:['$[60;65)$','$[55;60)$','$[65;70)$','$[50;55)$'],h:'$\\tfrac{3n}4=30$; tích lũy 4; 15; 28; 36 nên $Q_3\\in[60;65)$.'},
+{k:'b9',q:'Khoảng biến thiên của một mẫu số liệu ghép nhóm được tính bằng',o:['Hiệu giữa đầu mút phải của nhóm cuối và đầu mút trái của nhóm đầu','Hiệu giữa $Q_3$ và $Q_1$','Hiệu giữa tần số lớn nhất và tần số nhỏ nhất','Độ dài của nhóm có tần số lớn nhất'],h:'Theo định nghĩa khoảng biến thiên của mẫu ghép nhóm.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai $s^2=5{,}29$. Độ lệch chuẩn bằng',o:['2,3','2,645','27,9841','5,29'],h:'$\\sqrt{5{,}29}=2{,}3$.'},
+{k:'b10',q:'Với mẫu cân nặng ở trên, giá trị đại diện của nhóm $[50;55)$ là',o:['52,5','50','55','5'],h:'$\\tfrac{50+55}2=52{,}5$.'},
+{k:'b10',q:'Với mẫu cân nặng của 40 học sinh ở trên, số trung bình bằng',o:['57,125 kg','57,5 kg','56,875 kg','55 kg'],h:'$\\bar x=\\dfrac{4\\cdot47{,}5+11\\cdot52{,}5+13\\cdot57{,}5+8\\cdot62{,}5+4\\cdot67{,}5}{40}=\\dfrac{2285}{40}=57{,}125$.'},
+{k:'b1',q:'Hàm số $y=x^4-8x^2+1$ đồng biến trên khoảng nào dưới đây?',o:['$(2;+\\infty)$','$(-\\infty;-2)$','$(0;2)$','$(-1;1)$'],h:'$y\'=4x^3-16x=4x(x^2-4)>0\\iff -2\\lt x\\lt 0$ hoặc $x>2$.'},
+{k:'b2',q:'Giá trị nhỏ nhất của hàm số $y=x^3-3x+2$ trên đoạn $[0;2]$ bằng',o:['$0$','$2$','$4$','$-1$'],h:'$y\'=3x^2-3=0\\Rightarrow x=1\\in[0;2]$; $y(0)=2,\\ y(1)=0,\\ y(2)=4$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x^2+x}{x^2-1}$ là',o:['$2$','$3$','$1$','$4$'],h:'$y=\\dfrac{x(x+1)}{(x-1)(x+1)}=\\dfrac{x}{x-1}$ ($x\\ne-1$): TCĐ $x=1$, TCN $y=1$. Tại $x=-1$ giới hạn hữu hạn nên không là tiệm cận.'},
+{k:'b4',q:'Cho hàm số $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Mệnh đề nào dưới đây đúng?',g:{f:x=>-(x**3)-2*x**2+x+1,x:[-3,1.6],y:[-2.6,3],ly:[1]},o:['$a\\lt 0,\\ b\\lt 0,\\ c>0,\\ d>0$','$a\\lt 0,\\ b>0,\\ c>0,\\ d>0$','$a\\lt 0,\\ b\\lt 0,\\ c\\lt 0,\\ d>0$','$a>0,\\ b\\lt 0,\\ c>0,\\ d>0$'],h:'Nhánh cuối đi xuống: $a\\lt 0$; cắt $Oy$ phía trên: $d>0$; hai cực trị trái dấu: $\\tfrac c{3a}\\lt 0\\Rightarrow c>0$; tổng hoành độ cực trị âm: $-\\tfrac{2b}{3a}\\lt 0\\Rightarrow b\\lt 0$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2+2x+2}{x+1}$ có đồ thị $(C)$.',it:[
+['Đường tiệm cận xiên của $(C)$ là $y=x+1$.',true],
+['Giá trị lớn nhất của hàm số trên đoạn $[0;3]$ bằng 4.',false],
+['Đồ thị $(C)$ cắt trục hoành tại hai điểm phân biệt.',false],
+['Trung điểm của đoạn thẳng nối hai điểm cực trị của $(C)$ là tâm đối xứng của $(C)$.',true]],
+h:'$y=x+1+\\dfrac1{x+1}$: a) Đúng. $y\'=1-\\dfrac1{(x+1)^2}\\ge0$ trên $[0;3]$ nên GTLN $=y(3)=4{,}25$: b) Sai. $x^2+2x+2>0$ với mọi $x$: c) Sai. Cực trị $(0;2),(-2;-2)$, trung điểm $(-1;0)$ trùng giao hai tiệm cận $I(-1;0)$: d) Đúng.'},
+{k:'b8',q:'Một phòng học dạng hình hộp chữ nhật $ABCD.A\'B\'C\'D\'$ có $AB=8$ m, $AD=6$ m, $AA\'=4$ m. Chọn hệ trục $Oxyz$ với $O\\equiv A$, các tia $Ox,Oy,Oz$ lần lượt trùng các tia $AB,AD,AA\'$. Một máy chiếu được treo tại tâm $I$ của trần nhà $A\'B\'C\'D\'$.',it:[
+['Tọa độ của máy chiếu là $I(4;3;4)$.',true],
+['Khoảng cách từ máy chiếu đến góc sàn $A$ bằng $\\sqrt{41}$ m.',true],
+['Góc $\\widehat{AIC}$ là góc nhọn.',false],
+['Người ta đi dây từ $I$ xuống một điểm $M$ trên sàn rồi kéo thẳng đến góc trần $C\'$. Tổng độ dài $MI+MC\'$ nhỏ nhất bằng $\\sqrt{89}$ m.',true]],
+h:'a) Đúng. b) $IA=\\sqrt{16+9+16}=\\sqrt{41}$: Đúng. c) $\\overrightarrow{IA}=(-4;-3;-4)$, $\\overrightarrow{IC}=(4;3;-4)$, tích vô hướng $=-16-9+16=-9\\lt 0$ ⇒ góc tù: Sai. d) Lấy đối xứng $C\'(8;6;4)$ qua sàn được $(8;6;-4)$; $\\min=\\sqrt{4^2+3^2+8^2}=\\sqrt{89}$: Đúng.'}],
+sa:[
+{k:'b5',q:'Bác Bình dùng 120 m lưới để rào một mảnh vườn hình chữ nhật sát bờ sông (cạnh sát bờ sông không cần rào). Diện tích lớn nhất của mảnh vườn rào được là bao nhiêu mét vuông?',ans:1800,tol:0,h:'Cạnh vuông góc bờ sông $x$, cạnh song song $120-2x$. $S=x(120-2x)$, $S\'=120-4x=0\\Rightarrow x=30$, $S=1800\\ \\text{m}^2$.'},
+{k:'b8',q:'Cho tứ diện đều $ABCD$ cạnh bằng 2. Gọi $G$ là trọng tâm tam giác $BCD$. Tính tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AG}$ (làm tròn đến hàng phần trăm).',ans:2.67,tol:0.006,h:'$\\overrightarrow{AG}=\\tfrac13(\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD})$; $\\overrightarrow{AB}^2=4$, $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=2\\cdot2\\cdot\\tfrac12=2$ ⇒ tích $=\\tfrac{4+2+2}3=\\tfrac83\\approx2{,}67$.'}]});
+
+/* ---------- ĐỀ 5 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có $f\'(x)>0$ với mọi $x\\in(a;b)$. Khẳng định nào sau đây đúng?',o:['Hàm số đồng biến trên $(a;b)$','Hàm số nghịch biến trên $(a;b)$','Hàm số có cực trị trên $(a;b)$','Hàm số không đổi trên $(a;b)$'],h:'Đạo hàm dương trên khoảng thì hàm số đồng biến trên khoảng đó.'},
+{k:'b1',q:'Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ. Hàm số đạt cực tiểu tại',g:{f:x=>x**3-3*x**2+4,x:[-1.6,3.6],y:[-1,5],pts:[[2,0]],ly:[4]},o:['$x=2$','$x=0$','$x=4$','$x=1$'],h:'Đồ thị đi xuống rồi đi lên tại $x=2$ ⇒ cực tiểu tại $x=2$ (giá trị cực tiểu 0).'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-1;5]$ và có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $[-1;5]$ bằng',b:{x:['−1','2','5'],d:['','+','0','−',''],y:[{c:0,v:'−3',p:'b'},{c:2,v:'6',p:'t'},{c:4,v:'1',p:'b'}]},o:['$-3$','$1$','$6$','$2$'],h:'So sánh $-3;6;1$: nhỏ nhất là $-3$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;2]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số trên $[-2;2]$ bằng',g:{f:x=>x**3-3*x+1,x:[-2.6,2.6],y:[-2,4],dom:[-2,2],pts:[[-1,3],[1,-1]]},o:['$3$','$-1$','$1$','$2$'],h:'Điểm cao nhất có tung độ 3 (tại $x=-1$ và $x=2$).'},
+{k:'b3',q:'Cho hàm số $y=f(x)$ có $\\lim\\limits_{x\\to2^+}f(x)=+\\infty$. Đường thẳng nào sau đây là tiệm cận đứng của đồ thị hàm số?',o:['$x=2$','$y=2$','$x=-2$','$y=0$'],h:'Định nghĩa TCĐ: chỉ cần một giới hạn một phía tại $x_0$ bằng vô cực.'},
+{k:'b3',q:'Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{4x+1}{2x-3}$ là đường thẳng',o:['$y=2$','$y=4$','$x=\\tfrac32$','$y=-\\tfrac13$'],h:'$\\lim y=\\tfrac42=2$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(x+2)/(x+1),x:[-5,4],y:[-3,5],va:[-1],ha:[1],pts:[[0,2]],lx:[-2],lxUp:[-2]},o:['$y=\\dfrac{x+2}{x+1}$','$y=\\dfrac{x-2}{x+1}$','$y=\\dfrac{x+2}{x-1}$','$y=\\dfrac{2x+1}{x+1}$'],h:'TCĐ $x=-1$, TCN $y=1$, đi qua $(0;2)$ và $(-2;0)$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>-(x**3)+3*x**2-4,x:[-1.6,3.6],y:[-5,1.5],pts:[[2,0]],ly:[-4],lxUp:[2]},o:['$y=-x^3+3x^2-4$','$y=x^3-3x^2-4$','$y=-x^3-3x^2-4$','$y=-x^3+3x^2+4$'],h:'$a\\lt 0$, cắt $Oy$ tại $(0;-4)$, cực đại $(2;0)$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Tổng $\\overrightarrow{AB}+\\overrightarrow{AD}$ bằng',o:['$\\overrightarrow{AC}$','$\\overrightarrow{AC\'}$','$\\overrightarrow{BD}$','$\\overrightarrow{CA}$'],h:'Quy tắc hình bình hành trong mặt đáy $ABCD$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Hiệu $\\overrightarrow{A\'C\'}-\\overrightarrow{A\'A}$ bằng',o:['$\\overrightarrow{AC\'}$','$\\overrightarrow{CA\'}$','$\\overrightarrow{A\'C}$','$\\overrightarrow{C\'A}$'],h:'$\\overrightarrow{A\'C\'}-\\overrightarrow{A\'A}=\\overrightarrow{AC\'}$ (quy tắc hiệu).'},
+{k:'b6',q:'Cho hai vectơ $\\vec a,\\vec b$ có $|\\vec a|=3,\\ |\\vec b|=4$ và $\\vec a\\cdot\\vec b=-6$. Góc giữa hai vectơ bằng',o:['$120^\\circ$','$60^\\circ$','$150^\\circ$','$30^\\circ$'],h:'$\\cos=\\dfrac{-6}{12}=-\\tfrac12\\Rightarrow120^\\circ$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, tọa độ của vectơ đơn vị $\\vec j$ là',o:['$(0;1;0)$','$(1;0;0)$','$(0;0;1)$','$(1;1;1)$'],h:'$\\vec j$ là vectơ đơn vị trên trục $Oy$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $M(1;-2;3)$ lên trục $Oz$ là',o:['$(0;0;3)$','$(1;-2;0)$','$(1;0;0)$','$(0;-2;3)$'],h:'Chiếu lên $Oz$ chỉ giữ cao độ.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $M(-3;1;4)$ qua trục $Ox$ là',o:['$(-3;-1;-4)$','$(3;1;4)$','$(-3;1;-4)$','$(3;-1;-4)$'],h:'Đối xứng qua trục $Ox$: giữ hoành độ, đổi dấu tung độ và cao độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(0;2;-1)$ và $B(3;-1;2)$. Tọa độ $\\overrightarrow{AB}$ là',o:['$(3;-3;3)$','$(3;1;1)$','$(-3;3;-3)$','$(3;-3;1)$'],h:'$(3-0;-1-2;2+1)=(3;-3;3)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(3;0;-2)$ và $\\vec b=(1;-1;4)$. Tọa độ $-2\\vec a+\\vec b$ là',o:['$(-5;-1;8)$','$(7;-1;0)$','$(-5;-1;0)$','$(-6;0;4)$'],h:'$-2\\vec a=(-6;0;4)$, cộng $\\vec b$: $(-5;-1;8)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, độ dài vectơ $\\vec v=(4;0;-3)$ bằng',o:['$5$','$7$','$1$','$25$'],h:'$\\sqrt{16+9}=5$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(1;2;3)$ và $B(-1;0;5)$. Tọa độ trung điểm của $AB$ là',o:['$(0;1;4)$','$(0;2;8)$','$(-1;-1;1)$','$(1;1;4)$'],h:'$\\left(\\tfrac{1-1}2;\\tfrac{2+0}2;\\tfrac{3+5}2\\right)=(0;1;4)$.'},
+{k:'b9',q:'Điểm kiểm tra môn Toán của 40 học sinh được cho trong bảng:'+T(['Điểm','Số học sinh'],['[0;2)','[2;4)','[4;6)','[6;8)','[8;10)'],[2,5,15,12,6])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['10','8','2','6'],h:'$R=10-0=10$.'},
+{k:'b9',q:'Với mẫu điểm kiểm tra ở câu trước (tần số 2; 5; 15; 12; 6), nhóm chứa trung vị $Q_2$ là',o:['$[4;6)$','$[6;8)$','$[2;4)$','$[8;10)$'],h:'$\\tfrac n2=20$; tích lũy 2; 7; 22 nên $Q_2\\in[4;6)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=4{,}5$ và $Q_3=7{,}7$. Khoảng tứ phân vị bằng',o:['3,2','12,2','1,6','6,1'],h:'$7{,}7-4{,}5=3{,}2$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng 3. Phương sai của mẫu số liệu đó bằng',o:['9','$\\sqrt3$','1,5','6'],h:'$s^2=3^2=9$.'},
+{k:'b10',q:'Với mẫu điểm kiểm tra ở trên, giá trị đại diện của nhóm $[6;8)$ là',o:['7','6','8','2'],h:'$\\tfrac{6+8}2=7$.'},
+{k:'b10',q:'Với mẫu điểm kiểm tra của 40 học sinh ở trên, số trung bình bằng',o:['5,75','5,5','6,25','6'],h:'$\\bar x=\\dfrac{2\\cdot1+5\\cdot3+15\\cdot5+12\\cdot7+6\\cdot9}{40}=\\dfrac{230}{40}=5{,}75$.'},
+{k:'b1',q:'Hàm số $y=\\dfrac{x+3}{x-1}$ nghịch biến trên khoảng nào dưới đây?',o:['$(1;+\\infty)$','$(-\\infty;+\\infty)$','$(0;2)$','$(-3;+\\infty)$'],h:'$y\'=\\dfrac{-4}{(x-1)^2}\\lt 0$ trên từng khoảng $(-\\infty;1)$ và $(1;+\\infty)$; các khoảng chứa $x=1$ đều không thỏa mãn.'},
+{k:'b2',q:'Gọi $M,m$ lần lượt là GTLN, GTNN của hàm số $y=2x^3-3x^2-12x+1$ trên đoạn $[-2;3]$. Giá trị $M+m$ bằng',o:['$-11$','$-16$','$5$','$-27$'],h:'$y\'=6(x-2)(x+1)$. $y(-2)=-3,\\ y(-1)=8,\\ y(2)=-19,\\ y(3)=-8$ ⇒ $M=8,\\ m=-19$, $M+m=-11$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x-1}{x^2+1}$ là',o:['$1$','$2$','$3$','$0$'],h:'$x^2+1>0$ nên không có TCĐ; $\\lim y=0$ nên có TCN $y=0$. Tổng 1.'},
+{k:'b4',q:'Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Trong các hệ số $a,b,c,d$ có bao nhiêu số dương?',g:{f:x=>x**3+3*x**2+x-1,x:[-3.2,1.2],y:[-3,3],ly:[-1]},o:['$3$','$2$','$1$','$4$'],h:'$a>0$; cắt $Oy$ phía dưới: $d\\lt 0$; hai cực trị cùng dấu (cùng nằm bên trái $Oy$): $\\tfrac c{3a}>0\\Rightarrow c>0$; tổng âm: $-\\tfrac{2b}{3a}\\lt 0\\Rightarrow b>0$. Có 3 số dương.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{-x^2+2x-2}{x-1}$ có đồ thị $(C)$.',it:[
+['Đường tiệm cận xiên của $(C)$ là $y=-x+1$.',true],
+['Hàm số đạt cực đại tại $x=0$.',false],
+['Giá trị lớn nhất của hàm số trên khoảng $(1;+\\infty)$ bằng $-2$.',true],
+['Có đúng hai điểm thuộc $(C)$ có hoành độ và tung độ đều là số nguyên.',true]],
+h:'$y=-(x-1)-\\dfrac1{x-1}$: TCX $y=-x+1$: a) Đúng. $y\'=-1+\\dfrac1{(x-1)^2}=0\\iff x=0;\\ x=2$; $y\'$ đổi dấu từ âm sang dương tại $x=0$ ⇒ cực tiểu: b) Sai. Trên $(1;+\\infty)$, cực đại tại $x=2$, $y(2)=-2$ là GTLN: c) Đúng. $y$ nguyên $\\iff x-1=\\pm1$ ⇒ $(0;2),(2;-2)$: d) Đúng.'},
+{k:'b8',q:'Một căn phòng dạng hình hộp chữ nhật $ABCD.A\'B\'C\'D\'$ có $AB=5$ m, $AD=4$ m, $AA\'=3$ m. Chọn hệ trục $Oxyz$ với $O\\equiv A$, các tia $Ox,Oy,Oz$ lần lượt trùng các tia $AB,AD,AA\'$. Một con nhện đậu tại tâm $N$ của bức tường $BCC\'B\'$.',it:[
+['Tọa độ đỉnh $C\'$ là $(5;3;4)$.',false],
+['Khoảng cách từ góc phòng $A$ đến con nhện lớn hơn 6 m.',false],
+['$\\overrightarrow{AN}\\cdot\\overrightarrow{AB}=25$.',true],
+['Một con kiến bò từ $A$ trên sàn nhà đến một điểm $P$ thuộc chân tường $BC$, rồi bò trên tường $BCC\'B\'$ đến $N$. Quãng đường ngắn nhất con kiến phải bò xấp xỉ 6,80 m.',true]],
+h:'a) $C\'(5;4;3)$: Sai. b) $N(5;2;1{,}5)$, $AN=\\sqrt{25+4+2{,}25}\\approx5{,}59$ m: Sai. c) $(5;2;1{,}5)\\cdot(5;0;0)=25$: Đúng. d) Trải tường $BCC\'B\'$ xuống mặt sàn, $N$ ứng với điểm $(6{,}5;2)$; quãng đường ngắn nhất $\\sqrt{6{,}5^2+2^2}=\\sqrt{46{,}25}\\approx6{,}80$ m: Đúng.'}],
+sa:[
+{k:'b5',q:'Từ một tấm bìa hình vuông cạnh 60 cm, người ta cắt ở bốn góc bốn hình vuông bằng nhau rồi gập lại thành một chiếc hộp không nắp. Thể tích lớn nhất của chiếc hộp là bao nhiêu lít?',ans:16,tol:0,h:'Cạnh hình vuông cắt $x$ ($0\\lt x\\lt 30$): $V=x(60-2x)^2$, $V\'=(60-2x)(60-6x)=0\\Rightarrow x=10$, $V=10\\cdot40^2=16000\\ \\text{cm}^3=16$ lít.'},
+{k:'b8',q:'Cho tứ diện đều $SABC$ cạnh bằng 3. Điểm $M$ thỏa mãn $\\overrightarrow{SM}=2\\overrightarrow{MC}$. Tính độ dài đoạn $AM$ (làm tròn đến hàng phần trăm).',ans:2.65,tol:0.006,h:'$\\overrightarrow{AM}=\\tfrac23\\overrightarrow{SC}-\\overrightarrow{SA}$. $AM^2=\\tfrac49\\cdot9+9-2\\cdot\\tfrac23\\cdot\\tfrac92=4+9-6=7$ ⇒ $AM=\\sqrt7\\approx2{,}65$.'}]});
+
+
+/* ---------- ĐỀ 6 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Hàm số đã cho đồng biến trên khoảng nào dưới đây?',b:{x:['−∞','−3','1','+∞'],d:['','+','0','−','0','+',''],y:[{c:0,v:'−∞',p:'b'},{c:2,v:'5',p:'t'},{c:4,v:'−3',p:'b'},{c:6,v:'+∞',p:'t'}]},o:['$(1;+\\infty)$','$(-3;1)$','$(-3;5)$','$(5;+\\infty)$'],h:'Trên $(1;+\\infty)$, $y\'>0$ nên hàm số đồng biến. Các khoảng $(-3;5)$, $(5;+\\infty)$ là khoảng giá trị của $y$.'},
+{k:'b1',q:'Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ. Giá trị cực tiểu của hàm số bằng',g:{f:x=>-(x**3)+3*x**2-1,x:[-1.4,3.4],y:[-2,4],pts:[[2,3]],ly:[-1]},o:['$-1$','$0$','$3$','$2$'],h:'Điểm cực tiểu của đồ thị là $(0;-1)$ nên giá trị cực tiểu bằng $-1$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-1;2]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số trên $[-1;2]$ bằng',g:{f:x=>x**3-3*x**2+1,x:[-1.6,2.6],y:[-3.6,2],dom:[-1,2],pts:[[2,-3]],ly:[1]},o:['$1$','$-3$','$2$','$0$'],h:'Điểm cao nhất của đồ thị trên $[-1;2]$ là $(0;1)$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;4]$ và có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $[-2;4]$ bằng',b:{x:['−2','1','4'],d:['','−','0','+',''],y:[{c:0,v:'6',p:'t'},{c:2,v:'−2',p:'b'},{c:4,v:'3',p:'t'}]},o:['$-2$','$3$','$6$','$1$'],h:'Giá trị nhỏ nhất là $-2$, đạt tại $x=1$.'},
+{k:'b3',q:'Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{x+5}{2x-4}$ là đường thẳng',o:['$x=2$','$x=-2$','$y=\\tfrac12$','$x=-5$'],h:'$2x-4=0\\iff x=2$ và tử khác 0 tại $x=2$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=3x-1+\\dfrac{2}{x+1}$ là đường thẳng',o:['$y=3x-1$','$y=3x+1$','$y=3x+2$','$x=-1$'],h:'$\\dfrac2{x+1}\\to0$ khi $x\\to\\pm\\infty$ nên TCX là $y=3x-1$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>-(x**3)-3*x**2+2,x:[-3.4,1.4],y:[-3,3.5],pts:[[-2,-2]],ly:[2]},o:['$y=-x^3-3x^2+2$','$y=x^3+3x^2+2$','$y=-x^3+3x^2+2$','$y=-x^3-3x^2-2$'],h:'$a\\lt 0$, cắt $Oy$ tại $(0;2)$, cực tiểu $(-2;-2)$: là $y=-x^3-3x^2+2$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(2*x+2)/(x-1),x:[-4,5],y:[-4,6],va:[1],ha:[2],pts:[[0,-2]],lx:[-1]},o:['$y=\\dfrac{2x+2}{x-1}$','$y=\\dfrac{2x-2}{x+1}$','$y=\\dfrac{x+1}{x-1}$','$y=\\dfrac{2x+1}{x-1}$'],h:'TCĐ $x=1$, TCN $y=2$, đi qua $(0;-2)$ và $(-1;0)$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Vectơ $\\overrightarrow{AB}+\\overrightarrow{B\'C\'}+\\overrightarrow{DD\'}$ bằng',o:['$\\overrightarrow{AC\'}$','$\\overrightarrow{AC}$','$\\overrightarrow{BD\'}$','$\\overrightarrow{AD\'}$'],h:'$\\overrightarrow{B\'C\'}=\\overrightarrow{BC}$, $\\overrightarrow{DD\'}=\\overrightarrow{CC\'}$ nên tổng $=\\overrightarrow{AB}+\\overrightarrow{BC}+\\overrightarrow{CC\'}=\\overrightarrow{AC\'}$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$, gọi $M,N$ lần lượt là trung điểm của $AB$ và $CD$. Khẳng định nào sau đây đúng?',o:['$\\overrightarrow{AD}+\\overrightarrow{BC}=2\\overrightarrow{MN}$','$\\overrightarrow{AD}+\\overrightarrow{BC}=\\overrightarrow{MN}$','$\\overrightarrow{AD}+\\overrightarrow{BC}=\\tfrac12\\overrightarrow{MN}$','$\\overrightarrow{AD}+\\overrightarrow{BC}=2\\overrightarrow{NM}$'],h:'$\\overrightarrow{MN}=\\overrightarrow{MA}+\\overrightarrow{AD}+\\overrightarrow{DN}=\\overrightarrow{MB}+\\overrightarrow{BC}+\\overrightarrow{CN}$; cộng lại được $2\\overrightarrow{MN}=\\overrightarrow{AD}+\\overrightarrow{BC}$.'},
+{k:'b6',q:'Cho tứ diện đều $ABCD$ cạnh $a$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$ bằng',o:['$\\dfrac{a^2}{2}$','$a^2$','$\\dfrac{a^2\\sqrt3}{2}$','$0$'],h:'Tam giác $ABC$ đều nên góc bằng $60^\\circ$: $a\\cdot a\\cdot\\cos60^\\circ=\\tfrac{a^2}2$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm $M(5;-2;0)$ thuộc',o:['mặt phẳng $(Oxy)$','mặt phẳng $(Oyz)$','mặt phẳng $(Oxz)$','trục $Ox$'],h:'Cao độ bằng 0 nên $M\\in(Oxy)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $A(-1;4;7)$ lên trục $Ox$ là',o:['$(-1;0;0)$','$(0;4;7)$','$(-1;4;0)$','$(1;0;0)$'],h:'Chiếu lên $Ox$ chỉ giữ hoành độ.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $M(2;-3;4)$ qua trục $Oy$ là',o:['$(-2;-3;-4)$','$(2;3;4)$','$(-2;3;-4)$','$(2;-3;-4)$'],h:'Đối xứng qua trục $Oy$: giữ tung độ, đổi dấu hoành độ và cao độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(-1;2;3)$ và $B(2;-2;3)$. Tọa độ $\\overrightarrow{AB}$ là',o:['$(3;-4;0)$','$(1;0;6)$','$(-3;4;0)$','$(3;4;0)$'],h:'$(2+1;-2-2;3-3)=(3;-4;0)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec u=(1;2;3)$ và $\\vec v=(-2;1;0)$. Tọa độ $3\\vec u-\\vec v$ là',o:['$(5;5;9)$','$(1;7;9)$','$(5;7;9)$','$(-1;5;3)$'],h:'$3\\vec u=(3;6;9)$, trừ $\\vec v$: $(5;5;9)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, độ dài vectơ $\\vec a=(6;-2;3)$ bằng',o:['$7$','$49$','$11$','$5$'],h:'$\\sqrt{36+4+9}=7$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(2;1;-1),\\ B(-1;3;2),\\ C(2;-1;5)$. Trọng tâm tam giác $ABC$ là',o:['$(1;1;2)$','$(3;3;6)$','$(1;1;3)$','$(2;1;2)$'],h:'$\\left(\\tfrac{3}3;\\tfrac33;\\tfrac63\\right)=(1;1;2)$.'},
+{k:'b9',q:'Thời gian ngủ mỗi đêm (giờ) của 40 học sinh được cho trong bảng:'+T(['Thời gian (giờ)','Số học sinh'],['[4;5)','[5;6)','[6;7)','[7;8)','[8;9)'],[3,8,15,10,4])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['5 giờ','4 giờ','1 giờ','9 giờ'],h:'$R=9-4=5$.'},
+{k:'b9',q:'Với mẫu thời gian ngủ ở câu trước (tần số 3; 8; 15; 10; 4), nhóm chứa tứ phân vị thứ nhất $Q_1$ là',o:['$[5;6)$','$[4;5)$','$[6;7)$','$[7;8)$'],h:'$\\tfrac n4=10$; tích lũy 3; 11 nên $Q_1\\in[5;6)$.'},
+{k:'b9',q:'Khoảng tứ phân vị $\\Delta_Q=Q_3-Q_1$ của mẫu số liệu ghép nhóm dùng để đo mức độ phân tán của',o:['khoảng một nửa số liệu nằm ở giữa mẫu (từ $Q_1$ đến $Q_3$)','toàn bộ mẫu số liệu','25% số liệu nhỏ nhất','các giá trị lớn nhất của mẫu'],h:'$\\Delta_Q$ là độ dài khoảng chứa khoảng 50% số liệu ở chính giữa mẫu, ít bị ảnh hưởng bởi giá trị bất thường.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai bằng 0,49. Độ lệch chuẩn bằng',o:['0,7','0,245','0,2401','0,07'],h:'$\\sqrt{0{,}49}=0{,}7$.'},
+{k:'b10',q:'Với mẫu thời gian ngủ ở trên, giá trị đại diện của nhóm $[6;7)$ là',o:['6,5','6','7','1'],h:'$\\tfrac{6+7}2=6{,}5$.'},
+{k:'b10',q:'Với mẫu thời gian ngủ của 40 học sinh ở trên, số trung bình bằng',o:['6,6 giờ','6,5 giờ','6,75 giờ','6,25 giờ'],h:'$\\bar x=\\dfrac{3\\cdot4{,}5+8\\cdot5{,}5+15\\cdot6{,}5+10\\cdot7{,}5+4\\cdot8{,}5}{40}=\\dfrac{264}{40}=6{,}6$.'},
+{k:'b1',q:'Hàm số $y=-x^3+3x^2+9x-2$ đồng biến trên khoảng nào dưới đây?',o:['$(-1;3)$','$(-\\infty;-1)$','$(3;+\\infty)$','$(-3;1)$'],h:'$y\'=-3x^2+6x+9=-3(x+1)(x-3)>0\\iff-1\\lt x\\lt 3$.'},
+{k:'b2',q:'Gọi $M,m$ lần lượt là GTLN, GTNN của hàm số $y=x^4-2x^2+3$ trên đoạn $[0;2]$. Giá trị $M+m$ bằng',o:['$13$','$14$','$11$','$5$'],h:'$y\'=4x^3-4x=0\\Rightarrow x=0;1$ (trên $[0;2]$). $y(0)=3,\\ y(1)=2,\\ y(2)=11$ ⇒ $M+m=13$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x-3}{x^2-9}$ là',o:['$2$','$3$','$1$','$4$'],h:'$y=\\dfrac1{x+3}$ ($x\\ne3$): TCĐ $x=-3$, TCN $y=0$. Tại $x=3$ giới hạn hữu hạn nên không có tiệm cận.'},
+{k:'b4',q:'Cho hàm số $y=\\dfrac{ax+b}{x+c}$ có đồ thị như hình vẽ. Giá trị $a+b+c$ bằng',g:{f:x=>(2-x)/(x+2),x:[-6,4],y:[-5,4],va:[-2],ha:[-1],pts:[[0,1]],lx:[2]},o:['$3$','$1$','$-1$','$5$'],h:'TCĐ $x=-2\\Rightarrow c=2$; TCN $y=-1\\Rightarrow a=-1$; qua $(0;1)$: $\\tfrac bc=1\\Rightarrow b=2$. $a+b+c=3$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2+x+2}{x-1}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(1;3)$ làm tâm đối xứng.',true],
+['Hàm số nghịch biến trên khoảng $(-1;3)$.',false],
+['Đường thẳng đi qua hai điểm cực trị của $(C)$ có phương trình $y=2x-1$.',false],
+['Với mọi điểm $M$ thuộc $(C)$, tích khoảng cách từ $M$ đến hai đường tiệm cận của $(C)$ luôn bằng $2\\sqrt2$.',true]],
+h:'$y=x+2+\\dfrac4{x-1}$: TCĐ $x=1$, TCX $y=x+2$, tâm $I(1;3)$: a) Đúng. $y\'=1-\\dfrac4{(x-1)^2}=0\\iff x=-1;\\ x=3$; hàm số không xác định tại $x=1\\in(-1;3)$ nên b) Sai (chỉ nghịch biến trên $(-1;1)$ và $(1;3)$). Cực trị $(-1;-1),(3;7)$, đường thẳng $y=2x+1$: c) Sai. $d_1=|x-1|$, $d_2=\\dfrac{4}{\\sqrt2|x-1|}$, tích $=2\\sqrt2$: d) Đúng.'},
+{k:'b8',q:'Một cột cờ thẳng đứng $OS$ cao 12 m được giữ bởi hai sợi dây néo $SA$ và $SB$. Gắn hệ trục $Oxyz$ (đơn vị: mét) với $O$ là chân cột, mặt đất là $(Oxy)$, $S(0;0;12)$, $A(5;0;0)$, $B(0;9;0)$.',it:[
+['$\\overrightarrow{SA}=(5;0;-12)$.',true],
+['Dây néo $SA$ dài 13 m.',true],
+['Góc $\\widehat{ASB}$ lớn hơn $45^\\circ$.',false],
+['Điểm $M$ di động trên đoạn $AB$. Độ dài $SM$ nhỏ nhất xấp xỉ 12,77 m.',true]],
+h:'a) Đúng. b) $\\sqrt{25+144}=13$: Đúng. c) $\\overrightarrow{SB}=(0;9;-12)$, $SB=15$, $\\cos\\widehat{ASB}=\\dfrac{144}{13\\cdot15}\\approx0{,}738\\Rightarrow\\approx42{,}4^\\circ$: Sai. d) $SM^2=OM^2+144$ nhỏ nhất khi $OM\\perp AB$: $OM=\\dfrac{5\\cdot9}{\\sqrt{106}}$, $SM\\approx12{,}77$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một xe tải chạy quãng đường 300 km với vận tốc không đổi $v$ (km/h). Chi phí nhiên liệu mỗi giờ là $\\dfrac{v^2}{10}$ nghìn đồng, các chi phí khác là 360 nghìn đồng mỗi giờ. Để tổng chi phí cho cả quãng đường nhỏ nhất, xe nên chạy với vận tốc bao nhiêu km/h?',ans:60,tol:0,h:'Thời gian $\\tfrac{300}v$ giờ. $C(v)=\\tfrac{300}v\\left(\\tfrac{v^2}{10}+360\\right)=30v+\\tfrac{108000}v$, $C\'=30-\\tfrac{108000}{v^2}=0\\Rightarrow v=60$.'},
+{k:'b8',q:'Cho hình chóp $S.ABC$ có $SA=SB=SC=2$, $\\widehat{ASB}=\\widehat{BSC}=90^\\circ$, $\\widehat{CSA}=60^\\circ$. Gọi $G$ là trọng tâm tam giác $ABC$. Tính độ dài $SG$ (làm tròn đến hàng phần trăm).',ans:1.33,tol:0.006,h:'$|\\overrightarrow{SA}+\\overrightarrow{SB}+\\overrightarrow{SC}|^2=12+2(0+0+2)=16$ ⇒ $SG=\\tfrac43\\approx1{,}33$.'}]});
+
+/* ---------- ĐỀ 7 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào?',g:{f:x=>x**3+3*x**2-1,x:[-3.4,1.4],y:[-2,4],pts:[[-2,3]],ly:[-1]},o:['$(-2;0)$','$(-1;3)$','$(0;+\\infty)$','$(-\\infty;-2)$'],h:'Đồ thị đi xuống trên $(-2;0)$.'},
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Điểm cực đại của hàm số là',b:{x:['−∞','0','2','+∞'],d:['','−','0','+','0','−',''],y:[{c:0,v:'+∞',p:'t'},{c:2,v:'1',p:'b'},{c:4,v:'5',p:'t'},{c:6,v:'−∞',p:'b'}]},o:['$x=2$','$x=5$','$x=0$','$x=1$'],h:'$y\'$ đổi dấu từ dương sang âm tại $x=2$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-3;2]$ và có bảng biến thiên như sau. Giá trị lớn nhất của hàm số trên $[-3;2]$ bằng',b:{x:['−3','−1','1','2'],d:['','−','0','+','0','−',''],y:[{c:0,v:'4',p:'t'},{c:2,v:'−2',p:'b'},{c:4,v:'6',p:'t'},{c:6,v:'3',p:'b'}]},o:['$6$','$4$','$3$','$-2$'],h:'Các giá trị $4;-2;6;3$, lớn nhất là 6.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;1]$ và có đồ thị như hình vẽ. Giá trị nhỏ nhất của hàm số trên $[-2;1]$ bằng',g:{f:x=>x**3+3*x**2-1,x:[-2.6,1.6],y:[-2,4],dom:[-2,1],pts:[[-2,3],[1,3]],ly:[-1]},o:['$-1$','$3$','$0$','$-2$'],h:'Điểm thấp nhất của đồ thị trên $[-2;1]$ là $(0;-1)$.'},
+{k:'b3',q:'Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{-x+3}{x-1}$ là đường thẳng',o:['$y=-1$','$y=3$','$x=1$','$y=1$'],h:'$\\lim y=\\tfrac{-1}{1}=-1$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{2x^2+x-1}{x-1}$ là đường thẳng',o:['$y=2x+3$','$y=2x+1$','$y=2x-1$','$y=x+3$'],h:'$2x^2+x-1=(x-1)(2x+3)+2$ nên $y=2x+3+\\dfrac2{x-1}$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(x-3)/(x+1),x:[-5,5],y:[-5,5],va:[-1],ha:[1],pts:[[0,-3]],lx:[3],lxUp:[3]},o:['$y=\\dfrac{x-3}{x+1}$','$y=\\dfrac{x+3}{x-1}$','$y=\\dfrac{x-3}{x-1}$','$y=\\dfrac{3-x}{x+1}$'],h:'TCĐ $x=-1$, TCN $y=1$, đi qua $(0;-3)$ và $(3;0)$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>x**3-3*x**2,x:[-1.4,3.6],y:[-5,1.5],pts:[[2,-4]],lx:[3],lxUp:[3]},o:['$y=x^3-3x^2$','$y=-x^3+3x^2$','$y=x^3+3x^2$','$y=x^3-3x$'],h:'$a>0$, qua gốc tọa độ, cực đại $(0;0)$, cực tiểu $(2;-4)$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Hiệu $\\overrightarrow{AC\'}-\\overrightarrow{AA\'}$ bằng',o:['$\\overrightarrow{AC}$','$\\overrightarrow{AC\'}$','$\\overrightarrow{CA}$','$\\overrightarrow{A\'C}$'],h:'$\\overrightarrow{AC\'}-\\overrightarrow{AA\'}=\\overrightarrow{A\'C\'}=\\overrightarrow{AC}$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$ và $G$ là trọng tâm tam giác $BCD$. Tổng $\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}$ bằng',o:['$\\vec0$','$\\overrightarrow{AG}$','$3\\overrightarrow{AG}$','$\\overrightarrow{GA}$'],h:'Tính chất trọng tâm tam giác.'},
+{k:'b6',q:'Cho hai vectơ $\\vec a,\\vec b$ có $|\\vec a|=2,\\ |\\vec b|=5$ và góc giữa chúng bằng $120^\\circ$. Tích vô hướng $\\vec a\\cdot\\vec b$ bằng',o:['$-5$','$5$','$10$','$-10$'],h:'$2\\cdot5\\cdot\\cos120^\\circ=-5$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, cho $\\vec u=-2\\vec i+\\vec j+4\\vec k$. Tọa độ của $\\vec u$ là',o:['$(-2;1;4)$','$(2;1;4)$','$(-2;4;1)$','$(-2;0;4)$'],h:'Đọc các hệ số theo $\\vec i,\\vec j,\\vec k$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $M(6;-1;3)$ lên mặt phẳng $(Oxz)$ là',o:['$(6;0;3)$','$(0;-1;0)$','$(6;-1;0)$','$(0;-1;3)$'],h:'Chiếu lên $(Oxz)$: tung độ bằng 0.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $A(4;-2;-5)$ qua mặt phẳng $(Oyz)$ là',o:['$(-4;-2;-5)$','$(4;2;5)$','$(-4;2;5)$','$(4;-2;5)$'],h:'Đối xứng qua $(Oyz)$ đổi dấu hoành độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(3;0;-1)$ và $B(1;2;3)$. Trung điểm của $AB$ là',o:['$(2;1;1)$','$(4;2;2)$','$(-1;1;2)$','$(1;1;2)$'],h:'$\\left(\\tfrac{4}2;\\tfrac22;\\tfrac22\\right)=(2;1;1)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(1;-3;2)$ và $\\vec b=(-2;1;1)$. Tích vô hướng $\\vec a\\cdot\\vec b$ bằng',o:['$-3$','$3$','$-1$','$0$'],h:'$-2-3+2=-3$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, góc giữa hai vectơ $\\vec u=(1;-1;0)$ và $\\vec v=(0;1;-1)$ bằng',o:['$120^\\circ$','$60^\\circ$','$45^\\circ$','$150^\\circ$'],h:'$\\cos=\\dfrac{-1}{\\sqrt2\\cdot\\sqrt2}=-\\tfrac12\\Rightarrow120^\\circ$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(2;0;1)$ và $B(4;2;-1)$. Độ dài $AB$ bằng',o:['$2\\sqrt3$','$12$','$2\\sqrt2$','$3\\sqrt2$'],h:'$\\overrightarrow{AB}=(2;2;-2)$, $AB=\\sqrt{12}=2\\sqrt3$.'},
+{k:'b9',q:'Quãng đường chạy bộ mỗi tuần (km) của 40 người được cho trong bảng:'+T(['Quãng đường (km)','Số người'],['[0;5)','[5;10)','[10;15)','[15;20)','[20;25)'],[6,14,12,5,3])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['25 km','20 km','5 km','15 km'],h:'$R=25-0=25$.'},
+{k:'b9',q:'Với mẫu quãng đường chạy ở câu trước (tần số 6; 14; 12; 5; 3), nhóm chứa tứ phân vị thứ ba $Q_3$ là',o:['$[10;15)$','$[5;10)$','$[15;20)$','$[20;25)$'],h:'$\\tfrac{3n}4=30$; tích lũy 6; 20; 32 nên $Q_3\\in[10;15)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=6{,}2$ và $Q_3=13{,}8$. Khoảng tứ phân vị bằng',o:['7,6','20','3,8','10'],h:'$13{,}8-6{,}2=7{,}6$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng 0,5. Phương sai bằng',o:['0,25','1','0,707','2,5'],h:'$0{,}5^2=0{,}25$.'},
+{k:'b10',q:'Với mẫu quãng đường chạy ở trên, giá trị đại diện của nhóm $[15;20)$ là',o:['17,5','15','20','5'],h:'$\\tfrac{15+20}2=17{,}5$.'},
+{k:'b10',q:'Với mẫu quãng đường chạy của 40 người ở trên, số trung bình bằng',o:['10,625 km','10,5 km','11,25 km','9,875 km'],h:'$\\bar x=\\dfrac{6\\cdot2{,}5+14\\cdot7{,}5+12\\cdot12{,}5+5\\cdot17{,}5+3\\cdot22{,}5}{40}=\\dfrac{425}{40}=10{,}625$.'},
+{k:'b1',q:'Số điểm cực trị của hàm số $y=x^4+2x^2-3$ là',o:['$1$','$3$','$2$','$0$'],h:'$y\'=4x^3+4x=4x(x^2+1)$ chỉ đổi dấu tại $x=0$.'},
+{k:'b2',q:'Gọi $M,m$ lần lượt là GTLN, GTNN của hàm số $y=\\dfrac{2x-1}{x+1}$ trên đoạn $[0;2]$. Giá trị $M-m$ bằng',o:['$2$','$0$','$1$','$3$'],h:'$y\'=\\dfrac3{(x+1)^2}>0$: $m=y(0)=-1$, $M=y(2)=1$, $M-m=2$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{3x^2-x}{x^2-4}$ là',o:['$3$','$2$','$4$','$1$'],h:'TCĐ $x=2,\\ x=-2$ (tử khác 0), TCN $y=3$.'},
+{k:'b4',q:'Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Trong các hệ số $a,b,c,d$ có bao nhiêu số dương?',g:{f:x=>-(x**3)-3*x**2-x+2,x:[-3.2,1.2],y:[-2,4],ly:[2]},o:['$1$','$2$','$3$','$0$'],h:'$a\\lt 0$; $d>0$; hai cực trị đều có hoành độ âm: tích $\\tfrac c{3a}>0\\Rightarrow c\\lt 0$, tổng $-\\tfrac{2b}{3a}\\lt 0\\Rightarrow b\\lt 0$. Chỉ có $d>0$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2-4x+5}{x-2}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ có tiệm cận đứng $x=2$.',true],
+['Hàm số đạt cực tiểu tại $x=3$ và giá trị cực tiểu bằng 2.',true],
+['Giá trị lớn nhất của hàm số trên đoạn $[3;5]$ bằng 3.',false],
+['Đường thẳng $y=m$ không cắt $(C)$ khi và chỉ khi $-2\\lt m\\lt 2$.',true]],
+h:'$y=x-2+\\dfrac1{x-2}$: a) Đúng. $y\'=1-\\dfrac1{(x-2)^2}=0\\iff x=1;3$; CT $(3;2)$, CĐ $(1;-2)$: b) Đúng. Trên $[3;5]$ hàm đồng biến, GTLN $=y(5)=\\tfrac{10}3$: c) Sai. Tập giá trị $(-\\infty;-2]\\cup[2;+\\infty)$: d) Đúng.'},
+{k:'b8',q:'Một drone giao hàng bay thẳng từ điểm $A(0;0;20)$ đến điểm $B(30;40;20)$ trong hệ trục $Oxyz$ (đơn vị: mét, mặt đất là $(Oxy)$).',it:[
+['$\\overrightarrow{AB}=(30;40;0)$.',true],
+['Quãng đường drone bay là 70 m.',false],
+['Khi bay được $\\tfrac25$ quãng đường, drone ở vị trí $(12;16;8)$.',false],
+['Một trạm quan sát đặt tại $P(0;40;0)$. Khoảng cách ngắn nhất từ trạm đến drone trong quá trình bay bằng $4\\sqrt{61}$ m.',true]],
+h:'a) Đúng. b) $AB=\\sqrt{900+1600}=50$: Sai. c) Vị trí $A+\\tfrac25\\overrightarrow{AB}=(12;16;20)$ (độ cao không đổi): Sai. d) Drone $M(30t;40t;20)$, $PM^2=900t^2+(40t-40)^2+400$ nhỏ nhất khi $t=0{,}64$, $PM^2=576+400=976$ ⇒ $PM=4\\sqrt{61}$: Đúng.'}],
+sa:[
+{k:'b5',q:'Người ta cần làm một thùng hình trụ có nắp với thể tích $16\\pi\\ \\text{dm}^3$. Diện tích toàn phần nhỏ nhất của thùng là bao nhiêu $\\text{dm}^2$ (làm tròn đến hàng phần trăm)?',ans:75.40,tol:0.006,h:'Bán kính $r$, chiều cao $h=\\tfrac{16}{r^2}$. $S=2\\pi r^2+2\\pi rh=2\\pi r^2+\\tfrac{32\\pi}r$, $S\'=4\\pi r-\\tfrac{32\\pi}{r^2}=0\\Rightarrow r=2$. $S_{\\min}=8\\pi+16\\pi=24\\pi\\approx75{,}40$.'},
+{k:'b8',q:'Cho hình chóp $S.ABC$ có $SA=SB=SC=3$, $\\widehat{ASB}=60^\\circ$, $\\widehat{BSC}=90^\\circ$, $\\widehat{CSA}=120^\\circ$. Gọi $M$ là trung điểm của $BC$. Tính độ dài $AM$ (làm tròn đến hàng phần trăm).',ans:3.67,tol:0.006,h:'$\\overrightarrow{AM}=\\tfrac12(\\overrightarrow{SB}+\\overrightarrow{SC})-\\overrightarrow{SA}$. $\\tfrac14|\\overrightarrow{SB}+\\overrightarrow{SC}|^2=\\tfrac{18}4=4{,}5$; $\\overrightarrow{SA}\\cdot(\\overrightarrow{SB}+\\overrightarrow{SC})=4{,}5-4{,}5=0$. $AM^2=4{,}5+9=13{,}5$ ⇒ $AM\\approx3{,}67$.'}]});
+
+/* ---------- ĐỀ 8 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?',b:{w:42,x:['−∞','−2','0','2','+∞'],d:['','−','0','+','0','−','0','+',''],y:[{c:0,v:'+∞',p:'t'},{c:2,v:'−3',p:'b'},{c:4,v:'1',p:'t'},{c:6,v:'−3',p:'b'},{c:8,v:'+∞',p:'t'}]},o:['$(0;2)$','$(-2;0)$','$(-3;1)$','$(2;+\\infty)$'],h:'$y\'\\lt 0$ trên $(0;2)$.'},
+{k:'b1',q:'Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ. Giá trị cực đại của hàm số bằng',g:{f:x=>-(x**3)+3*x-1,x:[-2.4,2.4],y:[-3.6,2],pts:[[-1,-3],[1,1]]},o:['$1$','$-3$','$-1$','$3$'],h:'Điểm cực đại của đồ thị là $(1;1)$ nên $y_{CĐ}=1$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[0;3]$ và có đồ thị như hình vẽ. Giá trị nhỏ nhất của hàm số trên $[0;3]$ bằng',g:{f:x=>x**3-3*x**2+3,x:[-0.8,3.6],y:[-1.8,4],dom:[0,3],pts:[[2,-1],[3,3]]},o:['$-1$','$3$','$0$','$2$'],h:'Điểm thấp nhất là $(2;-1)$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-4;0]$ và có bảng biến thiên như sau. Giá trị lớn nhất của hàm số trên $[-4;0]$ bằng',b:{x:['−4','−2','0'],d:['','+','0','−',''],y:[{c:0,v:'−1',p:'b'},{c:2,v:'7',p:'t'},{c:4,v:'2',p:'b'}]},o:['$7$','$2$','$-1$','$-2$'],h:'GTLN là 7, đạt tại $x=-2$.'},
+{k:'b3',q:'Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{3x+1}{x+5}$ là đường thẳng',o:['$x=-5$','$x=5$','$y=3$','$x=-\\tfrac13$'],h:'Mẫu bằng 0 tại $x=-5$, tử khác 0.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{x^2-2x+3}{x-1}$ là đường thẳng',o:['$y=x-1$','$y=x-2$','$y=x+1$','$x=1$'],h:'$x^2-2x+3=(x-1)^2+2$ nên $y=x-1+\\dfrac2{x-1}$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>x**3-6*x**2+9*x,x:[-0.8,4.4],y:[-1.5,5],pts:[[1,4]],lx:[3]},o:['$y=x^3-6x^2+9x$','$y=-x^3+6x^2-9x$','$y=x^3+6x^2+9x$','$y=x^3-6x^2+9x+1$'],h:'$a>0$, qua gốc $O$, cực đại $(1;4)$, cực tiểu $(3;0)$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(1-2*x)/(x-1),x:[-4,5],y:[-6,3],va:[1],ha:[-2],pts:[[0,-1]],lx:[0.5],lxUp:[0.5]},o:['$y=\\dfrac{-2x+1}{x-1}$','$y=\\dfrac{2x+1}{x-1}$','$y=\\dfrac{-2x+1}{x+1}$','$y=\\dfrac{-2x-1}{x-1}$'],h:'TCĐ $x=1$, TCN $y=-2$, qua $(0;-1)$ và $(\\tfrac12;0)$.'},
+{k:'b6',q:'Cho hình lăng trụ $ABC.A\'B\'C\'$. Tổng $\\overrightarrow{AB}+\\overrightarrow{BB\'}$ bằng',o:['$\\overrightarrow{AB\'}$','$\\overrightarrow{BA\'}$','$\\overrightarrow{AA\'}$','$\\overrightarrow{B\'A}$'],h:'Quy tắc ba điểm.'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$. Vectơ nào sau đây bằng vectơ $\\overrightarrow{AB}$?',o:['$\\overrightarrow{D\'C\'}$','$\\overrightarrow{C\'D\'}$','$\\overrightarrow{BA}$','$\\overrightarrow{A\'D\'}$'],h:'$ABC\'D\'$ là hình chữ nhật nên $\\overrightarrow{AB}=\\overrightarrow{D\'C\'}$.'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$ cạnh $a$. Tích vô hướng $\\overrightarrow{AA\'}\\cdot\\overrightarrow{AC\'}$ bằng',o:['$a^2$','$a^2\\sqrt3$','$0$','$a^2\\sqrt2$'],h:'$\\overrightarrow{AC\'}=\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}$ nên tích $=0+0+a^2=a^2$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm $A(0;-3;0)$ thuộc',o:['trục $Oy$','trục $Ox$','trục $Oz$','mặt phẳng $(Oxz)$'],h:'Hoành độ và cao độ bằng 0.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $B(2;7;-4)$ lên mặt phẳng $(Oyz)$ là',o:['$(0;7;-4)$','$(2;0;0)$','$(2;7;0)$','$(2;0;-4)$'],h:'Chiếu lên $(Oyz)$: hoành độ bằng 0.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $C(-1;3;6)$ qua trục $Oz$ là',o:['$(1;-3;6)$','$(-1;3;-6)$','$(1;3;-6)$','$(1;-3;-6)$'],h:'Qua trục $Oz$: giữ cao độ, đổi dấu hai tọa độ còn lại.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(5;-2;1)$ và $B(3;1;-1)$. Tọa độ $\\overrightarrow{AB}$ là',o:['$(-2;3;-2)$','$(2;-3;2)$','$(8;-1;0)$','$(-2;-1;-2)$'],h:'$(3-5;1+2;-1-1)=(-2;3;-2)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(2;1;-3)$ và $\\vec b=(0;-2;1)$. Tọa độ $\\vec a+3\\vec b$ là',o:['$(2;-5;0)$','$(2;-1;-2)$','$(6;1;-8)$','$(2;7;-6)$'],h:'$3\\vec b=(0;-6;3)$; cộng $\\vec a$: $(2;-5;0)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(m;2;1)$ và $\\vec b=(1;-1;3)$. Giá trị $m$ để $\\vec a\\perp\\vec b$ là',o:['$-1$','$1$','$5$','$-5$'],h:'$m-2+3=0\\Rightarrow m=-1$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, độ dài vectơ $\\vec a=(1;-4;8)$ bằng',o:['$9$','$81$','$13$','$5$'],h:'$\\sqrt{1+16+64}=9$.'},
+{k:'b9',q:'Điểm khảo sát năng lực của 40 học sinh được cho trong bảng:'+T(['Điểm','Số học sinh'],['[50;60)','[60;70)','[70;80)','[80;90)','[90;100)'],[3,7,16,10,4])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['50','40','10','100'],h:'$R=100-50=50$.'},
+{k:'b9',q:'Với mẫu điểm khảo sát ở câu trước (tần số 3; 7; 16; 10; 4), nhóm chứa tứ phân vị thứ ba $Q_3$ là',o:['$[80;90)$','$[70;80)$','$[90;100)$','$[60;70)$'],h:'$\\tfrac{3n}4=30$; tích lũy 3; 10; 26; 36 nên $Q_3\\in[80;90)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=66{,}9$ và $Q_3=84{,}5$. Khoảng tứ phân vị bằng',o:['17,6','151,4','8,8','75,7'],h:'$84{,}5-66{,}9=17{,}6$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai bằng 1,21. Độ lệch chuẩn bằng',o:['1,1','0,605','1,4641','11'],h:'$\\sqrt{1{,}21}=1{,}1$.'},
+{k:'b10',q:'Với mẫu điểm khảo sát ở trên, giá trị đại diện của nhóm $[70;80)$ là',o:['75','70','80','10'],h:'$\\tfrac{70+80}2=75$.'},
+{k:'b10',q:'Với mẫu điểm khảo sát của 40 học sinh ở trên, số trung bình bằng',o:['76,25','75','77,5','76'],h:'$\\bar x=\\dfrac{3\\cdot55+7\\cdot65+16\\cdot75+10\\cdot85+4\\cdot95}{40}=\\dfrac{3050}{40}=76{,}25$.'},
+{k:'b1',q:'Hàm số $y=x^3-3x^2-9x+1$ đạt cực đại tại',o:['$x=-1$','$x=3$','$x=1$','$x=-3$'],h:'$y\'=3(x+1)(x-3)$ đổi dấu từ dương sang âm tại $x=-1$.'},
+{k:'b2',q:'Giá trị lớn nhất của hàm số $y=x+\\sqrt{4-x^2}$ bằng',o:['$2\\sqrt2$','$2$','$4$','$\\sqrt2$'],h:'TXĐ $[-2;2]$. $y\'=1-\\dfrac{x}{\\sqrt{4-x^2}}=0\\iff x=\\sqrt2$. $y(-2)=-2,\\ y(2)=2,\\ y(\\sqrt2)=2\\sqrt2$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x^2+1}{x-2}$ là',o:['$1$','$2$','$0$','$3$'],h:'Có TCĐ $x=2$; $\\lim\\limits_{x\\to\\pm\\infty}y=\\pm\\infty$ nên không có TCN (đồ thị có tiệm cận xiên $y=x+2$, không tính).'},
+{k:'b4',q:'Cho hàm số $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Mệnh đề nào dưới đây đúng?',g:{f:x=>x**3+x**2-2*x-1,x:[-2.4,1.8],y:[-2.5,3],ly:[-1]},o:['$a>0,\\ b>0,\\ c\\lt 0,\\ d\\lt 0$','$a>0,\\ b\\lt 0,\\ c\\lt 0,\\ d\\lt 0$','$a>0,\\ b>0,\\ c>0,\\ d\\lt 0$','$a\\lt 0,\\ b>0,\\ c\\lt 0,\\ d\\lt 0$'],h:'$a>0$; cắt $Oy$ phía dưới: $d\\lt 0$; hai cực trị trái dấu: $c\\lt 0$; tổng hoành độ cực trị âm: $-\\tfrac{2b}{3a}\\lt 0\\Rightarrow b>0$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2+3x+3}{x+2}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(-2;-1)$ làm tâm đối xứng.',true],
+['Hàm số nghịch biến trên khoảng $(-2;-1)$.',true],
+['Đường thẳng đi qua hai điểm cực trị của $(C)$ có hệ số góc bằng 1.',false],
+['Khoảng cách từ tâm đối xứng của $(C)$ đến mỗi điểm cực trị bằng $\\sqrt2$.',false]],
+h:'$y=x+1+\\dfrac1{x+2}$: TCĐ $x=-2$, TCX $y=x+1$ ⇒ $I(-2;-1)$: a) Đúng. $y\'=1-\\dfrac1{(x+2)^2}\\lt 0\\iff -3\\lt x\\lt -1,\\ x\\ne-2$: b) Đúng. Cực trị $(-1;1)$ và $(-3;-3)$, hệ số góc $\\tfrac{4}{2}=2$: c) Sai. Khoảng cách từ $I$ đến $(-1;1)$ là $\\sqrt{1+4}=\\sqrt5$: d) Sai.'},
+{k:'b8',q:'Một phòng khách dạng hình hộp chữ nhật $ABCD.A\'B\'C\'D\'$ có $AB=6$ m, $AD=5$ m, $AA\'=3$ m. Chọn hệ trục $Oxyz$ với $O\\equiv A$, các tia $Ox,Oy,Oz$ lần lượt trùng các tia $AB,AD,AA\'$. Một chiếc đèn gắn tại trung điểm $E$ của cạnh $C\'D\'$.',it:[
+['Tọa độ đỉnh $B\'$ là $(6;0;3)$.',true],
+['Tọa độ của đèn là $E(3;5;3)$.',true],
+['Góc giữa hai vectơ $\\overrightarrow{AE}$ và $\\overrightarrow{AB}$ nhỏ hơn $60^\\circ$.',false],
+['Gọi $F$ là tâm của sàn nhà $ABCD$. Khoảng cách từ $F$ đến đèn xấp xỉ 3,91 m.',true]],
+h:'a) Đúng. b) $C\'(6;5;3),\\ D\'(0;5;3)$ ⇒ $E(3;5;3)$: Đúng. c) $\\cos=\\dfrac{18}{6\\sqrt{43}}=\\dfrac3{\\sqrt{43}}\\approx0{,}457\\Rightarrow\\approx62{,}8^\\circ$: Sai. d) $F(3;2{,}5;0)$, $FE=\\sqrt{6{,}25+9}=\\sqrt{15{,}25}\\approx3{,}91$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một rạp chiếu phim bán vé giá 50 nghìn đồng thì mỗi suất bán được 600 vé. Khảo sát cho thấy cứ tăng giá vé thêm 5 nghìn đồng thì số vé bán ra giảm 40 vé. Để doanh thu mỗi suất chiếu lớn nhất, giá vé phải là bao nhiêu nghìn đồng?',ans:62.5,tol:0.001,h:'Giá $p$ thì số vé $600-8(p-50)=1000-8p$. Doanh thu $R=p(1000-8p)$, $R\'=1000-16p=0\\Rightarrow p=62{,}5$.'},
+{k:'b8',q:'Cho tứ diện $ABCD$ có $AB=AC=AD=4$, $\\widehat{BAC}=\\widehat{CAD}=60^\\circ$, $\\widehat{DAB}=90^\\circ$. Gọi $G$ là trọng tâm tam giác $BCD$. Tính độ dài $AG$ (làm tròn đến hàng phần trăm).',ans:2.98,tol:0.006,h:'$|\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}|^2=48+2(8+8+0)=80$ ⇒ $AG=\\tfrac{\\sqrt{80}}3\\approx2{,}98$.'}]});
+
+/* ---------- ĐỀ 9 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào?',g:{f:x=>x**3-3*x-1,x:[-2.4,2.4],y:[-3.6,2],pts:[[-1,1],[1,-3]],ly:[-1]},o:['$(-1;1)$','$(-3;1)$','$(1;+\\infty)$','$(-\\infty;-1)$'],h:'Đồ thị đi xuống trên $(-1;1)$.'},
+{k:'b1',q:'Cho hàm số $y=f(x)$ có bảng biến thiên như sau. Giá trị cực tiểu của hàm số bằng',b:{x:['−∞','−1','2','+∞'],d:['','+','0','−','0','+',''],y:[{c:0,v:'−∞',p:'b'},{c:2,v:'4',p:'t'},{c:4,v:'−5',p:'b'},{c:6,v:'+∞',p:'t'}]},o:['$-5$','$2$','$4$','$-1$'],h:'Cực tiểu tại $x=2$, giá trị cực tiểu $-5$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-3;1]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số trên $[-3;1]$ bằng',g:{f:x=>x**3+3*x**2-2,x:[-3.6,1.6],y:[-3,3],dom:[-3,1],pts:[[-2,2],[1,2]],ly:[-2]},o:['$2$','$-2$','$1$','$0$'],h:'Điểm cao nhất có tung độ 2 (tại $x=-2$ và $x=1$).'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[1;5]$ và có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $[1;5]$ bằng',b:{x:['1','3','5'],d:['','−','0','+',''],y:[{c:0,v:'4',p:'t'},{c:2,v:'0',p:'b'},{c:4,v:'2',p:'t'}]},o:['$0$','$2$','$4$','$3$'],h:'GTNN bằng 0, đạt tại $x=3$.'},
+{k:'b3',q:'Tiệm cận ngang của đồ thị hàm số $y=\\dfrac{2-6x}{3x+1}$ là đường thẳng',o:['$y=-2$','$y=2$','$x=-\\tfrac13$','$y=-6$'],h:'$\\lim y=\\tfrac{-6}{3}=-2$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{-x^2+x+1}{x}$ là đường thẳng',o:['$y=-x+1$','$y=-x$','$y=x+1$','$x=0$'],h:'$y=-x+1+\\dfrac1x$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>-(x**3)+3*x,x:[-2.4,2.4],y:[-3,3],pts:[[-1,-2],[1,2]]},o:['$y=-x^3+3x$','$y=x^3-3x$','$y=-x^3+3x+1$','$y=-x^3-3x$'],h:'$a\\lt 0$, qua $O$, cực tiểu $(-1;-2)$, cực đại $(1;2)$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(x+3)/(x-2),x:[-5,6],y:[-4,6],va:[2],ha:[1],pts:[[0,-1.5]],lx:[-3],lxUp:[-3]},o:['$y=\\dfrac{x+3}{x-2}$','$y=\\dfrac{x-3}{x+2}$','$y=\\dfrac{x+3}{x+2}$','$y=\\dfrac{2x+3}{x-2}$'],h:'TCĐ $x=2$, TCN $y=1$, qua $(0;-1{,}5)$ và $(-3;0)$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Tổng $\\overrightarrow{C\'B\'}+\\overrightarrow{C\'D\'}+\\overrightarrow{C\'C}$ bằng',o:['$\\overrightarrow{C\'A}$','$\\overrightarrow{AC\'}$','$\\overrightarrow{C\'A\'}$','$\\overrightarrow{CA\'}$'],h:'Quy tắc hình hộp tại đỉnh $C\'$: đường chéo xuất phát từ $C\'$ là $C\'A$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$. Điểm $G$ thỏa mãn $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec0$ là',o:['trọng tâm của tứ diện $ABCD$','trọng tâm tam giác $BCD$','trung điểm của $AB$','tâm mặt cầu ngoại tiếp tứ diện'],h:'Đây là định nghĩa trọng tâm tứ diện.'},
+{k:'b6',q:'Cho hình lập phương $ABCD.A\'B\'C\'D\'$. Góc giữa hai vectơ $\\overrightarrow{A\'B}$ và $\\overrightarrow{AD\'}$ bằng',o:['$120^\\circ$','$60^\\circ$','$90^\\circ$','$45^\\circ$'],h:'$\\overrightarrow{A\'B}=\\overrightarrow{AB}-\\overrightarrow{AA\'}$, $\\overrightarrow{AD\'}=\\overrightarrow{AD}+\\overrightarrow{AA\'}$; tích vô hướng $=-a^2$, mỗi vectơ dài $a\\sqrt2$ ⇒ $\\cos=-\\tfrac12$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, cho điểm $M(0;0;-2)$. Khẳng định nào đúng?',o:['$\\overrightarrow{OM}=-2\\vec k$','$\\overrightarrow{OM}=-2\\vec j$','$\\overrightarrow{OM}=-2\\vec i$','$\\overrightarrow{OM}=2\\vec k$'],h:'$\\overrightarrow{OM}=(0;0;-2)=-2\\vec k$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của $N(-4;5;1)$ lên trục $Oy$ là',o:['$(0;5;0)$','$(-4;0;1)$','$(0;-5;0)$','$(-4;5;0)$'],h:'Chỉ giữ tung độ.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $P(1;-2;-3)$ qua mặt phẳng $(Oxy)$ là',o:['$(1;-2;3)$','$(-1;2;-3)$','$(-1;-2;-3)$','$(1;2;3)$'],h:'Đổi dấu cao độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(1;1;1)$ và $B(3;-1;2)$. Tọa độ $\\overrightarrow{AB}$ là',o:['$(2;-2;1)$','$(4;0;3)$','$(-2;2;-1)$','$(2;0;1)$'],h:'$(3-1;-1-1;2-1)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(4;-2;0)$ và $\\vec b=(1;1;-1)$. Tọa độ $\\tfrac12\\vec a+\\vec b$ là',o:['$(3;0;-1)$','$(5;-1;-1)$','$(3;-2;1)$','$(2;0;-1)$'],h:'$\\tfrac12\\vec a=(2;-1;0)$; cộng $\\vec b$: $(3;0;-1)$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec u=(2;-1;2)$ và $\\vec v=(1;2;-2)$. Côsin của góc giữa $\\vec u$ và $\\vec v$ bằng',o:['$-\\tfrac49$','$\\tfrac49$','$-\\tfrac43$','$\\tfrac19$'],h:'$\\vec u\\cdot\\vec v=2-2-4=-4$, $|\\vec u|=|\\vec v|=3$ ⇒ $\\cos=-\\tfrac49$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(1;2;0)$ và $B(3;1;-2)$. Điểm $M$ thỏa mãn $\\overrightarrow{OM}=2\\overrightarrow{OA}-\\overrightarrow{OB}$ có tọa độ là',o:['$(-1;3;2)$','$(5;0;-4)$','$(-1;3;-2)$','$(1;3;2)$'],h:'$2\\overrightarrow{OA}=(2;4;0)$, trừ $(3;1;-2)$: $(-1;3;2)$.'},
+{k:'b9',q:'Thời gian dùng mạng xã hội mỗi ngày (phút) của 40 học sinh được cho trong bảng:'+T(['Thời gian (phút)','Số học sinh'],['[0;30)','[30;60)','[60;90)','[90;120)','[120;150)'],[5,12,13,7,3])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['150 phút','120 phút','30 phút','90 phút'],h:'$R=150-0=150$.'},
+{k:'b9',q:'Với mẫu thời gian dùng mạng xã hội ở câu trước (tần số 5; 12; 13; 7; 3), nhóm chứa tứ phân vị thứ nhất $Q_1$ là',o:['$[30;60)$','$[0;30)$','$[60;90)$','$[90;120)$'],h:'$\\tfrac n4=10$; tích lũy 5; 17 nên $Q_1\\in[30;60)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=38{,}75$ và $Q_3=92{,}1$. Khoảng tứ phân vị bằng',o:['53,35','130,85','26,675','65,425'],h:'$92{,}1-38{,}75=53{,}35$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai bằng 2,56. Độ lệch chuẩn bằng',o:['1,6','1,28','6,5536','16'],h:'$\\sqrt{2{,}56}=1{,}6$.'},
+{k:'b10',q:'Với mẫu thời gian dùng mạng xã hội ở trên, giá trị đại diện của nhóm $[90;120)$ là',o:['105','90','120','30'],h:'$\\tfrac{90+120}2=105$.'},
+{k:'b10',q:'Với mẫu thời gian dùng mạng xã hội của 40 học sinh ở trên, số trung bình bằng',o:['68,25 phút','67,5 phút','70 phút','66,75 phút'],h:'$\\bar x=\\dfrac{5\\cdot15+12\\cdot45+13\\cdot75+7\\cdot105+3\\cdot135}{40}=\\dfrac{2730}{40}=68{,}25$.'},
+{k:'b1',q:'Hàm số $y=2x^3-3x^2-12x+5$ nghịch biến trên khoảng nào dưới đây?',o:['$(-1;2)$','$(-\\infty;-1)$','$(2;+\\infty)$','$(-2;1)$'],h:'$y\'=6(x+1)(x-2)\\lt 0\\iff-1\\lt x\\lt 2$.'},
+{k:'b2',q:'Gọi $M,m$ lần lượt là GTLN, GTNN của hàm số $y=x^3-3x+4$ trên đoạn $[0;2]$. Giá trị $M\\cdot m$ bằng',o:['$12$','$8$','$24$','$4$'],h:'$y(0)=4,\\ y(1)=2,\\ y(2)=6$ ⇒ $M=6,\\ m=2$, $M\\cdot m=12$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x+1}{x^2+2x-3}$ là',o:['$3$','$2$','$1$','$4$'],h:'$x^2+2x-3=(x-1)(x+3)$, tử khác 0 tại hai nghiệm: 2 TCĐ; TCN $y=0$.'},
+{k:'b4',q:'Cho hàm số $y=\\dfrac{ax+b}{x+c}$ có đồ thị như hình vẽ. Giá trị $a+b+c$ bằng',g:{f:x=>(x-1)/(x+2),x:[-6,4],y:[-4,5],va:[-2],ha:[1],pts:[[0,-0.5]],lx:[1],lxUp:[1]},o:['$2$','$0$','$4$','$-2$'],h:'TCĐ $x=-2\\Rightarrow c=2$; TCN $y=1\\Rightarrow a=1$; qua $(1;0)\\Rightarrow b=-1$. $a+b+c=2$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{-x^2+3x-3}{x-2}$ có đồ thị $(C)$.',it:[
+['Đồ thị $(C)$ nhận điểm $I(2;-1)$ làm tâm đối xứng.',true],
+['Giá trị cực đại của hàm số bằng 1.',false],
+['Hàm số đồng biến trên khoảng $(1;2)$.',true],
+['Đường thẳng $y=m$ cắt $(C)$ tại hai điểm phân biệt khi và chỉ khi $m\\lt -3$ hoặc $m>1$.',true]],
+h:'$y=-x+1-\\dfrac1{x-2}$: TCĐ $x=2$, TCX $y=-x+1$ ⇒ $I(2;-1)$: a) Đúng. $y\'=-1+\\dfrac1{(x-2)^2}$, $y\'>0\\iff1\\lt x\\lt 3,\\ x\\ne2$. CT $(1;1)$, CĐ $(3;-3)$: b) Sai, c) Đúng. Tập giá trị $(-\\infty;-3]\\cup[1;+\\infty)$: d) Đúng.'},
+{k:'b8',q:'Hai cột ăng-ten dựng thẳng đứng trên mặt đất phẳng. Gắn hệ trục $Oxyz$ (đơn vị: mét) với mặt đất là $(Oxy)$: cột thứ nhất có chân $A(0;0;0)$, đỉnh $A\'(0;0;8)$; cột thứ hai có chân $B(12;5;0)$, đỉnh $B\'(12;5;3)$. Một sợi dây căng thẳng nối hai đỉnh $A\'$ và $B\'$.',it:[
+['Khoảng cách giữa hai chân cột bằng 13 m.',true],
+['Sợi dây $A\'B\'$ dài hơn 14 m.',false],
+['Trung điểm của sợi dây cách mặt đất 5 m.',false],
+['Người ta nối từ $A\'$ xuống một điểm $M$ trên mặt đất rồi lên $B\'$. Tổng $MA\'+MB\'$ nhỏ nhất xấp xỉ 17,03 m.',true]],
+h:'a) $\\sqrt{144+25}=13$: Đúng. b) $\\overrightarrow{A\'B\'}=(12;5;-5)$, độ dài $\\sqrt{194}\\approx13{,}93$: Sai. c) Trung điểm có cao độ $\\tfrac{8+3}2=5{,}5$: Sai. d) Lấy đối xứng $B\'$ qua mặt đất: $(12;5;-3)$, $\\min=\\sqrt{144+25+121}=\\sqrt{290}\\approx17{,}03$: Đúng.'}],
+sa:[
+{k:'b5',q:'Một con cá bơi ngược dòng để vượt quãng đường 300 km. Vận tốc dòng nước là 6 km/h. Nếu vận tốc bơi của cá khi nước đứng yên là $v$ (km/h, $v>6$) thì năng lượng tiêu hao trong $t$ giờ là $E=cv^3t$ ($c$ là hằng số dương). Năng lượng tiêu hao ít nhất khi $v$ bằng bao nhiêu km/h?',ans:9,tol:0,h:'$t=\\dfrac{300}{v-6}$, $E(v)=\\dfrac{300cv^3}{v-6}$, $E\'(v)=300c\\dfrac{v^2(2v-18)}{(v-6)^2}=0\\Rightarrow v=9$.'},
+{k:'b8',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$ có tất cả các cạnh bằng 2, $\\widehat{BAD}=60^\\circ$, $\\widehat{BAA\'}=\\widehat{DAA\'}=90^\\circ$. Tính độ dài $BD\'$ (làm tròn đến hàng phần trăm).',ans:2.83,tol:0.006,h:'$\\overrightarrow{BD\'}=-\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}$. $BD\'^2=12+2(-2-0+0)=8$ ⇒ $BD\'=2\\sqrt2\\approx2{,}83$.'}]});
+
+/* ---------- ĐỀ 10 ---------- */
+E.push({mc:[
+{k:'b1',q:'Cho hàm số $y=f(x)$ có đạo hàm $f\'(x)=(x+1)(x-2)$ với mọi $x\\in\\mathbb R$. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?',o:['$(-1;2)$','$(2;+\\infty)$','$(-\\infty;-1)$','$(-2;1)$'],h:'$f\'\\lt 0\\iff-1\\lt x\\lt 2$.'},
+{k:'b1',q:'Cho hàm số bậc ba $y=f(x)$ có đồ thị như hình vẽ. Điểm cực tiểu của đồ thị hàm số là',g:{f:x=>-(x**3)-3*x**2+4,x:[-3.4,1.4],y:[-1.5,5],pts:[[-2,0]],ly:[4]},o:['$(-2;0)$','$(0;4)$','$(0;-2)$','$(4;0)$'],h:'Đồ thị đi xuống rồi đi lên tại điểm $(-2;0)$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-2;2]$ và có bảng biến thiên như sau. Giá trị nhỏ nhất của hàm số trên $[-2;2]$ bằng',b:{x:['−2','0','2'],d:['','+','0','−',''],y:[{c:0,v:'−4',p:'b'},{c:2,v:'3',p:'t'},{c:4,v:'−1',p:'b'}]},o:['$-4$','$-1$','$3$','$0$'],h:'So sánh $-4$ và $-1$: GTNN $=-4$.'},
+{k:'b2',q:'Cho hàm số $y=f(x)$ liên tục trên $[-1;2]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số trên $[-1;2]$ bằng',g:{f:x=>-(x**2)+2*x+3,x:[-1.6,2.6],y:[-0.8,4.6],dom:[-1,2],pts:[[1,4],[2,3]]},o:['$4$','$3$','$0$','$1$'],h:'Đỉnh $(1;4)$ là điểm cao nhất.'},
+{k:'b3',q:'Tiệm cận đứng của đồ thị hàm số $y=\\dfrac{2x+1}{x+3}$ là đường thẳng',o:['$x=-3$','$x=3$','$y=2$','$x=-\\tfrac12$'],h:'Mẫu bằng 0 tại $x=-3$.'},
+{k:'b3',q:'Tiệm cận xiên của đồ thị hàm số $y=\\dfrac{3x^2-2x+1}{x}$ là đường thẳng',o:['$y=3x-2$','$y=3x+1$','$y=3x$','$x=0$'],h:'$y=3x-2+\\dfrac1x$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>(2*x+4)/(x+1),x:[-5,4],y:[-4,7],va:[-1],ha:[2],pts:[[0,4]],lx:[-2],lxUp:[-2]},o:['$y=\\dfrac{2x+4}{x+1}$','$y=\\dfrac{2x-4}{x+1}$','$y=\\dfrac{x+2}{x+1}$','$y=\\dfrac{2x+4}{x-1}$'],h:'TCĐ $x=-1$, TCN $y=2$, qua $(0;4)$ và $(-2;0)$.'},
+{k:'b4',q:'Đường cong trong hình vẽ là đồ thị của hàm số nào?',g:{f:x=>x**3-3*x+3,x:[-2.4,2.4],y:[-1,6.5],pts:[[-1,5],[1,1]],ly:[3]},o:['$y=x^3-3x+3$','$y=-x^3+3x+3$','$y=x^3+3x+3$','$y=x^3-3x-3$'],h:'$a>0$, cắt $Oy$ tại $(0;3)$, cực đại $(-1;5)$, cực tiểu $(1;1)$.'},
+{k:'b6',q:'Cho tứ diện $ABCD$. Hiệu $\\overrightarrow{DA}-\\overrightarrow{DB}$ bằng',o:['$\\overrightarrow{BA}$','$\\overrightarrow{AB}$','$\\overrightarrow{DC}$','$\\overrightarrow{AD}$'],h:'Quy tắc hiệu: $\\overrightarrow{DA}-\\overrightarrow{DB}=\\overrightarrow{BA}$.'},
+{k:'b6',q:'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Vectơ $\\overrightarrow{AC\'}$ bằng',o:['$\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}$','$\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AA\'}$','$\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AC}$','$\\overrightarrow{AB}+\\overrightarrow{AA\'}$'],h:'Quy tắc hình hộp.'},
+{k:'b6',q:'Cho hai vectơ $\\vec a,\\vec b$ có $|\\vec a|=4,\\ |\\vec b|=3$ và góc giữa chúng bằng $150^\\circ$. Tích vô hướng $\\vec a\\cdot\\vec b$ bằng',o:['$-6\\sqrt3$','$6\\sqrt3$','$-6$','$6$'],h:'$4\\cdot3\\cdot\\cos150^\\circ=12\\cdot\\left(-\\tfrac{\\sqrt3}2\\right)=-6\\sqrt3$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(a;b;c)$ lên trục $Ox$ là',o:['$(a;0;0)$','$(0;b;c)$','$(a;b;0)$','$(0;0;c)$'],h:'Chiếu lên $Ox$ chỉ giữ hoành độ.'},
+{k:'b7',q:'Trong không gian $Oxyz$, cho $\\overrightarrow{OA}=3\\vec j-2\\vec k$. Tọa độ điểm $A$ là',o:['$(0;3;-2)$','$(3;-2;0)$','$(3;0;-2)$','$(0;-2;3)$'],h:'$\\overrightarrow{OA}=(0;3;-2)$.'},
+{k:'b7',q:'Trong không gian $Oxyz$, điểm đối xứng với $B(-2;-4;3)$ qua mặt phẳng $(Oxz)$ là',o:['$(-2;4;3)$','$(2;-4;-3)$','$(2;4;3)$','$(-2;-4;-3)$'],h:'Đổi dấu tung độ.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $A(2;-1;0)$ và $B(-1;3;0)$. Độ dài $AB$ bằng',o:['$5$','$25$','$\\sqrt7$','$7$'],h:'$\\overrightarrow{AB}=(-3;4;0)$, $AB=5$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(3;-2;1)$ và $\\vec b=(-1;0;4)$. Tích vô hướng $\\vec a\\cdot\\vec b$ bằng',o:['$1$','$-1$','$7$','$-7$'],h:'$-3+0+4=1$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho $\\vec a=(1;-2;3)$ và $\\vec b=(2;m;6)$. Giá trị $m$ để $\\vec a$ và $\\vec b$ cùng phương là',o:['$-4$','$4$','$-2$','$2$'],h:'$\\vec b=2\\vec a\\Rightarrow m=-4$.'},
+{k:'b8',q:'Trong không gian $Oxyz$, cho hình bình hành $ABCD$ với $A(1;2;-1),\\ B(2;-1;3),\\ C(-3;5;1)$. Tọa độ điểm $D$ là',o:['$(-4;8;-3)$','$(6;-4;1)$','$(-2;2;5)$','$(-2;8;-3)$'],h:'$\\overrightarrow{AD}=\\overrightarrow{BC}=(-5;6;-2)$ ⇒ $D(-4;8;-3)$.'},
+{k:'b9',q:'Doanh thu bán hàng mỗi ngày (triệu đồng) của một cửa hàng trong 20 ngày được cho trong bảng:'+T(['Doanh thu (triệu đồng)','Số ngày'],['[5;7)','[7;9)','[9;11)','[11;13)','[13;15)'],[2,7,7,3,1])+'Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng',o:['10 triệu đồng','8 triệu đồng','2 triệu đồng','15 triệu đồng'],h:'$R=15-5=10$.'},
+{k:'b9',q:'Với mẫu doanh thu ở câu trước (tần số 2; 7; 7; 3; 1), nhóm chứa trung vị $Q_2$ là',o:['$[9;11)$','$[7;9)$','$[11;13)$','$[5;7)$'],h:'$\\tfrac n2=10$; tích lũy 2; 9; 16 nên $Q_2\\in[9;11)$.'},
+{k:'b9',q:'Một mẫu số liệu ghép nhóm có $Q_1=7{,}6$ và $Q_3=10{,}7$. Khoảng tứ phân vị bằng',o:['3,1','18,3','1,55','9,15'],h:'$10{,}7-7{,}6=3{,}1$.'},
+{k:'b10',q:'Một mẫu số liệu ghép nhóm có phương sai bằng 3,24. Độ lệch chuẩn bằng',o:['1,8','1,62','10,4976','18'],h:'$\\sqrt{3{,}24}=1{,}8$.'},
+{k:'b10',q:'Với mẫu doanh thu ở trên, giá trị đại diện của nhóm $[11;13)$ là',o:['12','11','13','2'],h:'$\\tfrac{11+13}2=12$.'},
+{k:'b10',q:'Với mẫu doanh thu trong 20 ngày ở trên, số trung bình bằng',o:['9,4 triệu đồng','9 triệu đồng','10 triệu đồng','9,8 triệu đồng'],h:'$\\bar x=\\dfrac{2\\cdot6+7\\cdot8+7\\cdot10+3\\cdot12+1\\cdot14}{20}=\\dfrac{188}{20}=9{,}4$.'},
+{k:'b1',q:'Số điểm cực trị của hàm số $y=x^4-4x^2+1$ là',o:['$3$','$1$','$2$','$0$'],h:'$y\'=4x^3-8x=4x(x^2-2)$ có 3 nghiệm đơn $0;\\pm\\sqrt2$.'},
+{k:'b2',q:'Giá trị nhỏ nhất của hàm số $y=x^2+\\dfrac{16}{x}$ trên đoạn $[1;4]$ bằng',o:['$12$','$17$','$20$','$8$'],h:'$y\'=2x-\\dfrac{16}{x^2}=0\\Rightarrow x=2$. $y(1)=17,\\ y(2)=12,\\ y(4)=20$.'},
+{k:'b3',q:'Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y=\\dfrac{x^2-3x+2}{x-1}$ là',o:['$0$','$1$','$2$','$3$'],h:'$y=x-2$ với $x\\ne1$: đồ thị là đường thẳng bỏ đi một điểm, không có tiệm cận đứng và tiệm cận ngang.'},
+{k:'b4',q:'Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ có đồ thị như hình vẽ. Trong các hệ số $a,b,c,d$ có bao nhiêu số dương?',g:{f:x=>-(x**3)+x**2+2*x+1,x:[-1.6,2.6],y:[-1.5,4],ly:[1]},o:['$3$','$2$','$1$','$4$'],h:'$a\\lt 0$; $d>0$; hai cực trị trái dấu: $\\tfrac c{3a}\\lt 0\\Rightarrow c>0$; tổng hoành độ cực trị dương: $-\\tfrac{2b}{3a}>0\\Rightarrow b>0$. Có 3 số dương $b,c,d$.'}
+],
+tf:[
+{k:'b4',q:'Cho hàm số $y=f(x)=\\dfrac{x^2-x+4}{x-1}$ có đồ thị $(C)$.',it:[
+['Tiệm cận xiên của $(C)$ là đường thẳng $y=x$.',true],
+['Khoảng cách giữa hai điểm cực trị của $(C)$ bằng $4\\sqrt5$.',true],
+['Giá trị nhỏ nhất của hàm số trên đoạn $[2;4]$ bằng 6.',false],
+['Trên $(C)$ có đúng 6 điểm có hoành độ và tung độ đều là số nguyên.',true]],
+h:'$y=x+\\dfrac4{x-1}$: a) Đúng. $y\'=1-\\dfrac4{(x-1)^2}=0\\iff x=-1;3$; cực trị $(-1;-3),(3;5)$, khoảng cách $\\sqrt{16+64}=4\\sqrt5$: b) Đúng. Trên $[2;4]$: $y(2)=6,\\ y(3)=5,\\ y(4)=\\tfrac{16}3$ ⇒ GTNN $=5$: c) Sai. $x-1\\in\\{\\pm1;\\pm2;\\pm4\\}$: 6 điểm: d) Đúng.'},
+{k:'b8',q:'Một hội trường dạng hình hộp chữ nhật $ABCD.A\'B\'C\'D\'$ có $AB=10$ m, $AD=8$ m, $AA\'=6$ m. Chọn hệ trục $Oxyz$ với $O\\equiv A$, các tia $Ox,Oy,Oz$ lần lượt trùng các tia $AB,AD,AA\'$. Một camera gắn tại góc trần $C\'$.',it:[
+['Tọa độ camera là $C\'(10;8;6)$.',true],
+['Khoảng cách từ camera đến góc sàn $A$ bằng $10\\sqrt2$ m.',true],
+['Góc $\\widehat{AC\'B}$ là góc tù.',false],
+['Một sợi cáp đi từ $A$ trên sàn đến một điểm $M$ thuộc chân tường $BC$, rồi đi trên tường $BCC\'B\'$ đến camera. Độ dài sợi cáp ngắn nhất bằng $8\\sqrt5$ m.',true]],
+h:'a) Đúng. b) $\\sqrt{100+64+36}=\\sqrt{200}=10\\sqrt2$: Đúng. c) $\\overrightarrow{C\'A}=(-10;-8;-6)$, $\\overrightarrow{C\'B}=(0;-8;-6)$, tích vô hướng $=100>0$ ⇒ góc nhọn: Sai. d) Trải tường $BCC\'B\'$ xuống mặt sàn, $C\'$ ứng với điểm $(16;8)$; độ dài ngắn nhất $\\sqrt{16^2+8^2}=8\\sqrt5$ (đoạn thẳng cắt $BC$ tại $y=5\\in[0;8]$): Đúng.'}],
+sa:[
+{k:'b5',q:'Bác Nam muốn rào một mảnh vườn hình chữ nhật có diện tích $200\\ \\text{m}^2$, một cạnh tựa vào bức tường có sẵn nên không cần rào. Hỏi bác cần ít nhất bao nhiêu mét hàng rào?',ans:40,tol:0,h:'Cạnh song song tường $x$, cạnh vuông góc $\\tfrac{200}x$. Hàng rào $L=x+\\tfrac{400}x$, $L\'=1-\\tfrac{400}{x^2}=0\\Rightarrow x=20$, $L_{\\min}=40$ m.'},
+{k:'b8',q:'Cho tứ diện $ABCD$ có $AB=AC=AD=3$, $\\widehat{BAC}=90^\\circ$, $\\widehat{CAD}=60^\\circ$, $\\widehat{DAB}=120^\\circ$. Gọi $M$ là trung điểm của $CD$. Tính độ dài $BM$.',ans:4.5,tol:0.001,h:'$\\overrightarrow{BM}=\\tfrac12(\\overrightarrow{AC}+\\overrightarrow{AD})-\\overrightarrow{AB}$. $\\tfrac14|\\overrightarrow{AC}+\\overrightarrow{AD}|^2=\\tfrac{27}4$; $\\overrightarrow{AB}\\cdot(\\overrightarrow{AC}+\\overrightarrow{AD})=0-4{,}5$. $BM^2=6{,}75+9+4{,}5=20{,}25$ ⇒ $BM=4{,}5$.'}]});
+
+
+/* ================= LÝ THUYẾT ÔN TẬP ================= */
+const TH=[
+{ch:'Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số',items:[
+{k:'b1',t:'Bài 1. Tính đơn điệu và cực trị của hàm số',c:`
+<h4>1. Tính đơn điệu</h4>
+<p>Cho hàm số $y=f(x)$ có đạo hàm trên khoảng $K$:</p>
+<ul><li>$f'(x)>0$ với mọi $x\\in K$ (dấu "=" chỉ tại hữu hạn điểm) ⇒ hàm số <b>đồng biến</b> trên $K$.</li>
+<li>$f'(x)\\lt 0$ với mọi $x\\in K$ (dấu "=" chỉ tại hữu hạn điểm) ⇒ hàm số <b>nghịch biến</b> trên $K$.</li></ul>
+<p><b>Các bước xét tính đơn điệu:</b> (1) Tìm tập xác định. (2) Tính $y'$, tìm các điểm $y'=0$ hoặc không xác định. (3) Lập bảng xét dấu $y'$ (bảng biến thiên). (4) Kết luận.</p>
+<h4>2. Cực trị</h4>
+<ul><li>Nếu $f'(x)$ đổi dấu từ <b>dương sang âm</b> khi qua $x_0$ thì $x_0$ là <b>điểm cực đại</b>, $f(x_0)$ là giá trị cực đại.</li>
+<li>Nếu $f'(x)$ đổi dấu từ <b>âm sang dương</b> khi qua $x_0$ thì $x_0$ là <b>điểm cực tiểu</b>, $f(x_0)$ là giá trị cực tiểu.</li>
+<li>Điểm $M(x_0;f(x_0))$ gọi là điểm cực trị <b>của đồ thị</b>.</li></ul>
+<p class="tip"><b>Chú ý:</b> Phân biệt <i>điểm cực trị của hàm số</i> ($x_0$), <i>giá trị cực trị</i> ($y_0$) và <i>điểm cực trị của đồ thị</i> ($(x_0;y_0)$). Khoảng đồng biến/nghịch biến là khoảng của $x$, không phải của $y$. Nghiệm kép của $y'$ không làm $y'$ đổi dấu nên không là cực trị.</p>`},
+{k:'b2',t:'Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số',c:`
+<ul><li>$M=\\max\\limits_D f(x)$ nếu $f(x)\\le M$ với mọi $x\\in D$ và tồn tại $x_0\\in D$ để $f(x_0)=M$. Tương tự với $\\min$.</li></ul>
+<h4>Quy trình tìm GTLN, GTNN trên đoạn $[a;b]$ (hàm liên tục)</h4>
+<ol><li>Tính $f'(x)$, tìm các điểm $x_1,\\dots,x_n\\in(a;b)$ mà $f'(x)=0$ hoặc không xác định.</li>
+<li>Tính $f(a),\\ f(x_1),\\dots,f(x_n),\\ f(b)$.</li>
+<li>Số lớn nhất là $\\max$, số nhỏ nhất là $\\min$.</li></ol>
+<p>Trên một khoảng (không phải đoạn): lập bảng biến thiên rồi đọc kết quả; có thể không tồn tại GTLN hoặc GTNN.</p>
+<p class="tip"><b>Mẹo:</b> Hàm đơn điệu trên $[a;b]$ thì GTLN, GTNN đạt tại hai đầu mút. Đọc kỹ yêu cầu: $M+m$, $M-m$, $M\\cdot m$. Chỉ xét các nghiệm của $f'$ <b>nằm trong</b> đoạn.</p>`},
+{k:'b3',t:'Bài 3. Đường tiệm cận của đồ thị hàm số',c:`
+<ul><li><b>Tiệm cận ngang</b> $y=y_0$: $\\lim\\limits_{x\\to+\\infty}f(x)=y_0$ hoặc $\\lim\\limits_{x\\to-\\infty}f(x)=y_0$.</li>
+<li><b>Tiệm cận đứng</b> $x=x_0$: ít nhất một trong các giới hạn $\\lim\\limits_{x\\to x_0^+}f(x)$, $\\lim\\limits_{x\\to x_0^-}f(x)$ bằng $\\pm\\infty$.</li>
+<li><b>Tiệm cận xiên</b> $y=ax+b\\ (a\\ne0)$: $\\lim\\limits_{x\\to\\pm\\infty}[f(x)-(ax+b)]=0$; tính $a=\\lim\\dfrac{f(x)}x$, $b=\\lim[f(x)-ax]$.</li></ul>
+<h4>Các dạng thường gặp</h4>
+<table class="dt"><tr><th>Hàm số</th><th>Tiệm cận đứng</th><th>Tiệm cận ngang / xiên</th></tr>
+<tr><td>$y=\\dfrac{ax+b}{cx+d}$</td><td>$x=-\\dfrac dc$</td><td>TCN $y=\\dfrac ac$</td></tr>
+<tr><td>$y=\\dfrac{ax^2+bx+c}{px+q}=mx+n+\\dfrac{k}{px+q}$</td><td>$x=-\\dfrac qp$</td><td>TCX $y=mx+n$</td></tr></table>
+<p class="tip"><b>Bẫy hay gặp:</b> Phải rút gọn nhân tử chung trước. Ví dụ $y=\\dfrac{x^2-1}{x^2-3x+2}=\\dfrac{x+1}{x-2}$ (với $x\\ne1$) chỉ có TCĐ $x=2$. Nếu bậc tử lớn hơn bậc mẫu thì không có tiệm cận ngang. Mẫu vô nghiệm (như $x^2+1$) thì không có tiệm cận đứng.</p>`},
+{k:'b4',t:'Bài 4. Khảo sát sự biến thiên và vẽ đồ thị hàm số',c:`
+<p><b>Sơ đồ khảo sát:</b> Tập xác định → Chiều biến thiên ($y'$, cực trị, giới hạn, tiệm cận) → Bảng biến thiên → Đồ thị (giao với các trục, điểm đặc biệt).</p>
+<h4>Hàm bậc ba $y=ax^3+bx^2+cx+d\\ (a\\ne0)$</h4>
+<ul><li>$a>0$: nhánh cuối bên phải đi lên; $a\\lt 0$: nhánh cuối đi xuống.</li>
+<li>Giao với $Oy$ tại $(0;d)$ ⇒ dấu của $d$.</li>
+<li>Hai điểm cực trị $x_1,x_2$ là nghiệm của $3ax^2+2bx+c=0$: $x_1+x_2=-\\dfrac{2b}{3a}$, $x_1x_2=\\dfrac{c}{3a}$ ⇒ suy ra dấu của $b,c$.</li>
+<li>Đồ thị có tâm đối xứng là điểm có hoành độ là nghiệm của $y''=0$.</li></ul>
+<h4>Hàm $y=\\dfrac{ax+b}{cx+d}\\ (c\\ne0,\\ ad-bc\\ne0)$</h4>
+<ul><li>$y'=\\dfrac{ad-bc}{(cx+d)^2}$ luôn cùng dấu ⇒ hàm số đơn điệu trên từng khoảng xác định, không có cực trị.</li>
+<li>Tâm đối xứng là giao điểm hai tiệm cận $I\\left(-\\dfrac dc;\\dfrac ac\\right)$.</li>
+<li>Nhận dạng đồ thị: đọc TCĐ, TCN, giao điểm với $Ox$ $\\left(-\\dfrac ba;0\\right)$ và với $Oy$ $\\left(0;\\dfrac bd\\right)$.</li></ul>
+<h4>Hàm $y=\\dfrac{ax^2+bx+c}{px+q}$ (tử không chia hết cho mẫu)</h4>
+<ul><li>Chia đa thức: $y=mx+n+\\dfrac{k}{px+q}$.</li>
+<li>Tâm đối xứng là giao của TCĐ và TCX; trung điểm hai điểm cực trị (nếu có) chính là tâm đối xứng.</li>
+<li>Đường thẳng qua hai điểm cực trị: $y=\\dfrac{(ax^2+bx+c)'}{(px+q)'}=\\dfrac{2ax+b}{p}$.</li>
+<li>Với $M$ thuộc đồ thị $y=mx+n+\\dfrac{k}{x-x_0}$: tích khoảng cách từ $M$ đến hai tiệm cận luôn bằng $\\dfrac{|k|}{\\sqrt{m^2+1}}$.</li></ul>`},
+{k:'b5',t:'Bài 5. Ứng dụng đạo hàm giải quyết vấn đề thực tiễn',c:`
+<h4>Các bước giải</h4>
+<ol><li>Chọn ẩn $x$ (đại lượng thay đổi), đặt điều kiện cho $x$.</li>
+<li>Biểu diễn đại lượng cần tối ưu thành hàm số $f(x)$.</li>
+<li>Tìm GTLN/GTNN của $f(x)$ trên miền điều kiện bằng đạo hàm.</li>
+<li>Trả lời đúng câu hỏi, đúng đơn vị, làm tròn theo yêu cầu.</li></ol>
+<h4>Các mô hình hay gặp</h4>
+<ul><li><b>Lợi nhuận</b> = Doanh thu − Chi phí; doanh thu = giá × số lượng; thuế tính theo % doanh thu.</li>
+<li><b>Giá – số lượng:</b> "giảm/tăng giá $a$ thì bán thêm/bớt $b$ sản phẩm" ⇒ số lượng là hàm bậc nhất của giá.</li>
+<li><b>Hình học:</b> hộp không nắp cắt từ tấm bìa $V=x(a-2x)^2$; bể/thùng có thể tích cố định cần diện tích nhỏ nhất; hàng rào sát tường.</li>
+<li><b>Chuyển động:</b> $v(t)=s'(t)$, $a(t)=v'(t)$.</li></ul>
+<p class="tip"><b>Mẹo:</b> Luôn kiểm tra nghiệm của $f'$ có thuộc miền điều kiện không, và so sánh với giá trị tại đầu mút (nếu là đoạn).</p>`}
+]},
+{ch:'Chương II. Vectơ và hệ trục tọa độ trong không gian',items:[
+{k:'b6',t:'Bài 6. Vectơ trong không gian',c:`
+<h4>Các quy tắc</h4>
+<ul><li><b>Ba điểm:</b> $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$; <b>hiệu:</b> $\\overrightarrow{OB}-\\overrightarrow{OA}=\\overrightarrow{AB}$.</li>
+<li><b>Hình bình hành</b> $ABCD$: $\\overrightarrow{AB}+\\overrightarrow{AD}=\\overrightarrow{AC}$.</li>
+<li><b>Hình hộp</b> $ABCD.A'B'C'D'$: $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$.</li>
+<li><b>Trung điểm</b> $I$ của $AB$: $\\overrightarrow{IA}+\\overrightarrow{IB}=\\vec0$, $\\overrightarrow{MA}+\\overrightarrow{MB}=2\\overrightarrow{MI}$ với mọi $M$.</li>
+<li><b>Trọng tâm</b> $G$ tam giác $ABC$: $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}=\\vec0$, $\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}=3\\overrightarrow{MG}$.</li>
+<li><b>Trọng tâm tứ diện</b> $ABCD$: $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec0$.</li>
+<li>Với $G$ là trọng tâm tam giác $BCD$: $\\overrightarrow{AB}+\\overrightarrow{AC}+\\overrightarrow{AD}=3\\overrightarrow{AG}$.</li></ul>
+<h4>Tích vô hướng</h4>
+<ul><li>$\\vec a\\cdot\\vec b=|\\vec a|\\,|\\vec b|\\cos(\\vec a,\\vec b)$; $\\vec a\\perp\\vec b\\iff\\vec a\\cdot\\vec b=0$; $\\vec a^2=|\\vec a|^2$.</li>
+<li>Góc giữa hai vectơ: nối chúng về cùng gốc rồi đo, góc thuộc $[0^\\circ;180^\\circ]$.</li></ul>
+<p class="tip"><b>Kĩ thuật tính độ dài bằng vectơ (câu vận dụng cao):</b> Chọn 3 vectơ gốc chung (ví dụ $\\overrightarrow{SA},\\overrightarrow{SB},\\overrightarrow{SC}$) đã biết độ dài và góc. Biểu diễn vectơ cần tìm qua chúng rồi bình phương: $|x\\vec a+y\\vec b+z\\vec c|^2=x^2a^2+y^2b^2+z^2c^2+2xy\\,\\vec a\\cdot\\vec b+2yz\\,\\vec b\\cdot\\vec c+2zx\\,\\vec c\\cdot\\vec a$.</p>`},
+{k:'b7',t:'Bài 7. Hệ trục tọa độ trong không gian',c:`
+<ul><li>Hệ $Oxyz$ có các vectơ đơn vị $\\vec i=(1;0;0),\\ \\vec j=(0;1;0),\\ \\vec k=(0;0;1)$.</li>
+<li>$\\vec a=(x;y;z)\\iff\\vec a=x\\vec i+y\\vec j+z\\vec k$; $M(x;y;z)\\iff\\overrightarrow{OM}=x\\vec i+y\\vec j+z\\vec k$.</li></ul>
+<h4>Hình chiếu và đối xứng của $M(x;y;z)$</h4>
+<table class="dt"><tr><th></th><th>Hình chiếu</th><th>Đối xứng</th></tr>
+<tr><td>Trục $Ox$</td><td>$(x;0;0)$</td><td>$(x;-y;-z)$</td></tr>
+<tr><td>Trục $Oy$</td><td>$(0;y;0)$</td><td>$(-x;y;-z)$</td></tr>
+<tr><td>Trục $Oz$</td><td>$(0;0;z)$</td><td>$(-x;-y;z)$</td></tr>
+<tr><td>Mặt $(Oxy)$</td><td>$(x;y;0)$</td><td>$(x;y;-z)$</td></tr>
+<tr><td>Mặt $(Oyz)$</td><td>$(0;y;z)$</td><td>$(-x;y;z)$</td></tr>
+<tr><td>Mặt $(Oxz)$</td><td>$(x;0;z)$</td><td>$(x;-y;z)$</td></tr>
+<tr><td>Gốc $O$</td><td>—</td><td>$(-x;-y;-z)$</td></tr></table>
+<p class="tip"><b>Cách nhớ:</b> Chiếu lên trục ⇒ giữ đúng 1 tọa độ của trục đó. Chiếu lên mặt ⇒ tọa độ "thiếu" trong tên mặt bằng 0. Đối xứng qua trục ⇒ giữ tọa độ của trục, đổi dấu 2 tọa độ kia. Đối xứng qua mặt ⇒ chỉ đổi dấu tọa độ "thiếu". Điểm thuộc $(Oxy)$ có $z=0$; thuộc trục $Oy$ có $x=z=0$.</p>`},
+{k:'b8',t:'Bài 8. Biểu thức tọa độ của các phép toán vectơ',c:`
+<p>Cho $\\vec a=(a_1;a_2;a_3)$, $\\vec b=(b_1;b_2;b_3)$, $A(x_A;y_A;z_A)$, $B(x_B;y_B;z_B)$.</p>
+<ul><li>$\\vec a\\pm\\vec b=(a_1\\pm b_1;a_2\\pm b_2;a_3\\pm b_3)$; $k\\vec a=(ka_1;ka_2;ka_3)$.</li>
+<li>$\\vec a\\cdot\\vec b=a_1b_1+a_2b_2+a_3b_3$; $|\\vec a|=\\sqrt{a_1^2+a_2^2+a_3^2}$.</li>
+<li>$\\cos(\\vec a,\\vec b)=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|\\,|\\vec b|}$; $\\vec a\\perp\\vec b\\iff a_1b_1+a_2b_2+a_3b_3=0$.</li>
+<li>$\\vec a,\\vec b$ cùng phương $\\iff\\vec b=k\\vec a$ (các tọa độ tỉ lệ).</li>
+<li>$\\overrightarrow{AB}=(x_B-x_A;y_B-y_A;z_B-z_A)$, $AB=\\sqrt{(x_B-x_A)^2+(y_B-y_A)^2+(z_B-z_A)^2}$.</li>
+<li>Trung điểm $I\\left(\\dfrac{x_A+x_B}2;\\dfrac{y_A+y_B}2;\\dfrac{z_A+z_B}2\\right)$; trọng tâm tam giác $G\\left(\\dfrac{x_A+x_B+x_C}3;\\dots\\right)$.</li>
+<li>Hình bình hành $ABCD$: $\\overrightarrow{AD}=\\overrightarrow{BC}$ ⇒ $D=A+C-B$.</li></ul>
+<h4>Bài toán thực tiễn (căn phòng, cột, drone…)</h4>
+<ul><li>Gắn hệ trục tại một góc: $A(0;0;0)$, $B(a;0;0)$, $D(0;b;0)$, $A'(0;0;c)$, $C'(a;b;c)$; tâm trần $\\left(\\tfrac a2;\\tfrac b2;c\\right)$.</li>
+<li>Góc $\\widehat{AIB}$ nhọn/tù: xét dấu $\\overrightarrow{IA}\\cdot\\overrightarrow{IB}$.</li>
+<li>Đường đi ngắn nhất qua một mặt: <b>lấy đối xứng</b> một điểm qua mặt đó; đường đi trên hai mặt kề nhau: <b>trải phẳng</b> hai mặt rồi nối thẳng.</li></ul>`}
+]},
+{ch:'Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm',items:[
+{k:'b9',t:'Bài 9. Khoảng biến thiên và khoảng tứ phân vị',c:`
+<p>Mẫu ghép nhóm $[a_1;a_2),[a_2;a_3),\\dots,[a_k;a_{k+1})$ với tần số $n_1,\\dots,n_k$, cỡ mẫu $n$.</p>
+<ul><li><b>Khoảng biến thiên:</b> $R=a_{k+1}-a_1$ (đầu mút phải nhóm cuối − đầu mút trái nhóm đầu).</li>
+<li><b>Tứ phân vị</b> nằm trong nhóm $[a_m;a_{m+1})$ đầu tiên có tần số tích lũy $\\ge\\dfrac{n}{4}$ (với $Q_1$), $\\ge\\dfrac n2$ (với $Q_2$), $\\ge\\dfrac{3n}4$ (với $Q_3$).</li>
+<li>Công thức: $Q_1=a_m+\\dfrac{\\frac n4-C}{n_m}(a_{m+1}-a_m)$, với $C$ là tần số tích lũy của các nhóm đứng trước nhóm $m$ (tương tự cho $Q_3$ thay $\\tfrac n4$ bởi $\\tfrac{3n}4$).</li>
+<li><b>Khoảng tứ phân vị:</b> $\\Delta_Q=Q_3-Q_1$, đo độ phân tán của khoảng 50% số liệu ở giữa mẫu.</li></ul>
+<p class="tip"><b>Mẹo:</b> Lập ngay dòng tần số tích lũy dưới bảng. Khoảng biến thiên dễ bị ảnh hưởng bởi giá trị bất thường, còn khoảng tứ phân vị thì ít bị ảnh hưởng hơn.</p>`},
+{k:'b10',t:'Bài 10. Phương sai và độ lệch chuẩn',c:`
+<ul><li><b>Giá trị đại diện</b> của nhóm $[a_i;a_{i+1})$: $x_i=\\dfrac{a_i+a_{i+1}}2$.</li>
+<li><b>Số trung bình:</b> $\\bar x=\\dfrac{n_1x_1+n_2x_2+\\dots+n_kx_k}{n}$.</li>
+<li><b>Phương sai:</b> $s^2=\\dfrac{n_1(x_1-\\bar x)^2+\\dots+n_k(x_k-\\bar x)^2}{n}=\\dfrac{n_1x_1^2+\\dots+n_kx_k^2}{n}-\\bar x^2$.</li>
+<li><b>Độ lệch chuẩn:</b> $s=\\sqrt{s^2}$ (cùng đơn vị với số liệu).</li></ul>
+<p class="tip"><b>Mẹo bấm máy:</b> Dùng chế độ thống kê (STAT, 1-VAR, bật cột tần số), nhập giá trị đại diện và tần số rồi đọc $\\bar x$ và $\\sigma_x$ (độ lệch chuẩn). Phương sai $=\\sigma_x^2$. Kiểm tra tổng tần số bằng cỡ mẫu $n$.</p>`}
+]}
+];
+
+/* ================= TRẠNG THÁI & GIAO DIỆN ================= */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='ontap_toan12_ck1_phutho';
+let S={view:'home',student:null,ex:-1,perm:[],ans:{},endAt:0,startAt:0,result:null};
+let tick=null;
+const LS={get(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return[]}},add(r){try{const a=LS.get();a.unshift(r);localStorage.setItem(KEY,JSON.stringify(a.slice(0,30)))}catch(e){}}};
+function math(el){try{renderMathInElement(el,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})}catch(e){}}
+function shuffle(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function figure(q){if(q.g)return `<div class="fig">${graph({...q.g,id:++gid})}</div>`;if(q.b)return `<div class="fig">${bbt(q.b)}</div>`;return ''}
+function show(v){S.view=v;$('home').classList.toggle('hide',v!=='home');$('examView').classList.toggle('hide',v!=='exam');$('resView').classList.toggle('hide',v!=='res');$('thView').classList.toggle('hide',v!=='theory');$('hdr').classList.toggle('hide',v==='exam');window.scrollTo(0,0)}
+
+function renderHome(){
+ const h=LS.get();
+ $('exList').innerHTML=E.map((e,i)=>{const best=h.filter(r=>r.ex===i).reduce((m,r)=>Math.max(m,r.score),-1);return `<button class="ex" data-ex="${i}"><b>Đề số ${i+1}</b><small>32 câu · 60 phút</small>${best>=0?`<span class="best">Điểm cao nhất: ${fmt(best.toFixed(2))}</span>`:''}</button>`}).join('');
+ $('hist').innerHTML=h.length?`<h3 style="font-size:16px;margin:0 0 6px">Lịch sử làm bài trên máy này</h3><table><tr><th>Học sinh</th><th>Đề</th><th>Điểm</th><th>Ngày</th></tr>${h.slice(0,8).map(r=>`<tr><td>${esc(r.name)} – ${esc(r.cls)}</td><td>${r.ex+1}</td><td><b>${fmt(r.score.toFixed(2))}</b></td><td>${esc(r.date)}</td></tr>`).join('')}</table>`:'';
+ if(S.student){$('fName').value=S.student.name;$('fSchool').value=S.student.school;$('fClass').value=S.student.cls}
+}
+
+function startExam(i){
+ const name=$('fName').value.trim(),school=$('fSchool').value.trim(),cls=$('fClass').value.trim();
+ if(!name||!school||!cls){$('fErr').textContent='Em cần nhập đủ Họ và tên, Trường và Lớp trước khi làm bài.';(!name?$('fName'):!school?$('fSchool'):$('fClass')).focus();return}
+ $('fErr').textContent='';
+ S.student={name,school,cls};S.ex=i;S.ans={};S.perm=E[i].mc.map(()=>shuffle(4));S.startAt=Date.now();S.endAt=Date.now()+60*60*1000;S.result=null;
+ renderExam();show('exam');startTimer();
+}
+function renderExam(){
+ const e=E[S.ex],st=S.student;
+ $('who').innerHTML=`<b>${esc(st.name)}</b> · Lớp ${esc(st.cls)} · ${esc(st.school)}<br>Đề số ${S.ex+1} – Toán 12 cuối kỳ I`;
+ let h='<div class="part">PHẦN I. Trắc nghiệm nhiều phương án lựa chọn (7,0 điểm)</div>';
+ h+=e.mc.map((q,i)=>{const p=S.perm[i];return `<div class="q" id="q-mc${i}"><div class="qt"><b>Câu ${i+1}.</b> ${q.q}</div>${figure(q)}<div class="opts">${p.map((oi,j)=>`<label class="opt"><input type="radio" name="mc${i}" value="${oi}" ${S.ans['mc'+i]===oi?'checked':''}><span class="L">${'ABCD'[j]}.</span><span>${q.o[oi]}</span></label>`).join('')}</div></div>`}).join('');
+ h+='<div class="part">PHẦN II. Trắc nghiệm Đúng – Sai (2,0 điểm)</div>';
+ h+=e.tf.map((q,i)=>`<div class="q" id="q-tf${i}"><div class="qt"><b>Câu ${i+1}.</b> ${q.q}</div><table class="tf">${q.it.map((it,j)=>{const k='tf'+i+'_'+j,v=S.ans[k];return `<tr><td>${'abcd'[j]}) ${it[0]}</td><td class="c"><label><input type="radio" name="${k}" value="1" ${v===true?'checked':''}>Đ</label></td><td class="c"><label><input type="radio" name="${k}" value="0" ${v===false?'checked':''}>S</label></td></tr>`}).join('')}</table></div>`).join('');
+ h+='<div class="part">PHẦN III. Trắc nghiệm trả lời ngắn (1,0 điểm)</div>';
+ h+=e.sa.map((q,i)=>`<div class="q" id="q-sa${i}"><div class="qt"><b>Câu ${i+1}.</b> ${q.q}</div><div class="sa"><label for="sa${i}">Đáp số:</label><input id="sa${i}" data-sa="${i}" inputmode="decimal" autocomplete="off" placeholder="VD: 2,35" value="${esc(S.ans['sa'+i]??'')}"></div></div>`).join('');
+ h+='<div style="text-align:center;margin-top:20px"><button class="btn red" id="submitBtn2">Nộp bài</button></div>';
+ $('qs').innerHTML=h;math($('qs'));renderNav();
+}
+function answered(k){const v=S.ans[k];return v!==undefined&&v!==''}
+function renderNav(){
+ const e=E[S.ex];let n=0,tot=0;
+ let h='<h4>Phần I</h4>'+e.mc.map((q,i)=>{tot++;const d=answered('mc'+i);if(d)n++;return `<button class="${d?'done':''}" data-go="q-mc${i}">${i+1}</button>`}).join('');
+ h+='<h4>Phần II</h4>'+e.tf.map((q,i)=>{const c=q.it.filter((_,j)=>answered('tf'+i+'_'+j)).length;tot+=4;n+=c;return `<button class="w ${c===4?'done':''}" data-go="q-tf${i}">${i+1} (${c}/4)</button>`}).join('');
+ h+='<h4>Phần III</h4>'+e.sa.map((q,i)=>{tot++;const d=answered('sa'+i);if(d)n++;return `<button class="${d?'done':''}" data-go="q-sa${i}">${i+1}</button>`}).join('');
+ $('nav').innerHTML=h;$('prog').textContent=`Đã làm ${n}/${tot} lệnh hỏi`;
+}
+function startTimer(){clearInterval(tick);const f=()=>{const ms=S.endAt-Date.now();if(ms<=0){clearInterval(tick);$('timer').textContent='00:00';submit(true);return}const s=Math.ceil(ms/1000);$('timer').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');$('timer').classList.toggle('low',s<=300)};f();tick=setInterval(f,1000)}
+
+function parseNum(s){s=String(s).trim().replace(/\s/g,'').replace(',','.');if(!/^-?\d*\.?\d+$/.test(s))return NaN;return parseFloat(s)}
+function grade(){
+ const e=E[S.ex],tp={};const add=(k,g,m)=>{tp[k]=tp[k]||[0,0];tp[k][0]+=g;tp[k][1]+=m};
+ let p1=0,p2=0,p3=0,c1=0;
+ e.mc.forEach((q,i)=>{const ok=S.ans['mc'+i]===0;if(ok){p1+=.25;c1++}add(q.k,ok?.25:0,.25)});
+ e.tf.forEach((q,i)=>{q.it.forEach((it,j)=>{const ok=S.ans['tf'+i+'_'+j]===it[1];if(ok)p2+=.25;add(q.k,ok?.25:0,.25)})});
+ e.sa.forEach((q,i)=>{const v=parseNum(S.ans['sa'+i]??'');const ok=isFinite(v)&&Math.abs(v-q.ans)<=q.tol+1e-9;if(ok)p3+=.5;add(q.k,ok?.5:0,.5)});
+ const score=Math.round((p1+p2+p3)*100)/100;
+ return{score,p1,p2,p3,c1,tp,used:Math.min(60*60*1000,Date.now()-S.startAt)};
+}
+function submit(auto){
+ if(S.view!=='exam')return;clearInterval(tick);closeModal();
+ const r=grade();r.auto=!!auto;S.result=r;
+ const d=new Date();LS.add({name:S.student.name,cls:S.student.cls,school:S.student.school,ex:S.ex,score:r.score,date:d.toLocaleDateString('vi-VN')+' '+d.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})});
+ renderResult();show('res');
+}
+function rank(s){return s>=9?['Xuất sắc','Em nắm rất vững kiến thức học kỳ I. Hãy giữ phong độ và luyện thêm các câu vận dụng cao để chắc điểm 10.']:s>=8?['Giỏi','Kết quả rất tốt! Em chỉ còn mất điểm ở một vài chỗ, xem kỹ lời giải các câu sai để không lặp lại.']:s>=6.5?['Khá','Nền tảng khá chắc. Em cần ôn kỹ lại các chủ đề còn yếu bên dưới và luyện tốc độ làm Phần I để dành thời gian cho Phần II, III.']:s>=5?['Trung bình','Em đã nắm được một phần kiến thức cơ bản. Hãy ưu tiên ôn chắc các câu nhận biết ở Phần I (chiếm 6 điểm) trước khi luyện câu khó.']:['Cần cố gắng nhiều hơn','Em cần ôn lại lý thuyết và công thức cơ bản của từng bài, làm lại đề này sau khi ôn và đặt mục tiêu chắc chắn từ 5 điểm trở lên.']}
+function renderResult(){
+ const r=S.result,e=E[S.ex],st=S.student,[rk,rmsg]=rank(r.score);
+ const mm=Math.floor(r.used/60000),ss=Math.floor(r.used/1000)%60;
+ const keys=Object.keys(TOP).filter(k=>r.tp[k]);
+ const pct=k=>r.tp[k][0]/r.tp[k][1];
+ const weak=keys.filter(k=>pct(k)<0.75).sort((a,b)=>pct(a)-pct(b));
+ const strong=keys.filter(k=>pct(k)>=0.99);
+ const notes=[];
+ if(r.auto)notes.push('Bài được nộp tự động khi hết giờ. Em cần phân bổ thời gian hợp lý hơn: khoảng 30–35 phút cho Phần I, 15 phút cho Phần II, 10 phút cho Phần III.');
+ else if(mm<25)notes.push(`Em hoàn thành bài trong ${mm} phút – khá nhanh. Hãy dùng thời gian còn lại để soát lại các câu tính toán.`);
+ if(r.c1<20)notes.push(`Phần I em đúng ${r.c1}/28 câu. Đây là phần nhận biết – thông hiểu chiếm 7 điểm, cần đạt tối thiểu 24/28 câu.`);else notes.push(`Phần I em đúng ${r.c1}/28 câu – tốt.`);
+ if(r.p2<1.5)notes.push('Phần Đúng – Sai: đọc kỹ từng ý, kiểm tra bằng tính toán cụ thể (tọa độ, đạo hàm) thay vì đoán; một ý sai chỉ mất 0,25 điểm nên hãy làm hết các ý.');
+ if(r.p3<1)notes.push('Phần trả lời ngắn: luyện lập hàm số từ bài toán thực tế và dùng tích vô hướng để tính độ dài; nhớ làm tròn đúng yêu cầu và ghi dấu phẩy thập phân.');
+ const unans=Object.keys(S.ans).length;
+ let h=`<div class="score"><div class="big"><div>Kết quả – Đề số ${S.ex+1}</div><div class="n">${fmt(r.score.toFixed(2))}<small> / 10</small></div><div class="rank">${rk}</div><div class="meta">${esc(st.name)} · Lớp ${esc(st.cls)} · ${esc(st.school)}<br>Thời gian làm bài: ${mm} phút ${ss} giây</div></div>
+ <div class="card"><div class="parts"><div><b>${fmt(r.p1.toFixed(2))}</b><span>Phần I / 7,0</span></div><div><b>${fmt(r.p2.toFixed(2))}</b><span>Phần II / 2,0</span></div><div><b>${fmt(r.p3.toFixed(1))}</b><span>Phần III / 1,0</span></div></div>
+ <h3 style="font-size:17px;margin:0 0 6px">Mức độ nắm vững theo bài học</h3>${keys.map(k=>{const p=pct(k),c=p>=.75?'var(--ok)':p>=.5?'var(--warn)':'var(--acc)';return `<div class="tp"><span>${TOP[k][0]}</span><span class="tr"><i style="width:${Math.max(3,p*100)}%;background:${c}"></i></span><b>${Math.round(p*100)}%</b></div>`}).join('')}</div></div>`;
+ h+=`<div class="card cmt"><h3>Nhận xét của thầy</h3><p>${rmsg}</p><ul>${notes.map(n=>`<li>${n}</li>`).join('')}${strong.length?`<li>Em làm đúng hoàn toàn: <b>${strong.map(k=>TOP[k][0]).join(', ')}</b>.</li>`:''}</ul></div>`;
+ h+=`<div class="card cmt"><h3>Gợi ý ôn tập</h3>${weak.length?`<ul>${weak.map(k=>`<li><b>${TOP[k][0]}</b> (đạt ${Math.round(pct(k)*100)}%): ${TOP[k][1]} <a href="#th-${k}" data-thlink="${k}">Xem lý thuyết →</a></li>`).join('')}</ul>`:'<p>Em không có chủ đề nào dưới 75%. Hãy thử các đề còn lại để luyện tốc độ và độ chính xác.</p>'}<p class="note">Sau khi ôn, em hãy làm một đề khác trong 5 đề để kiểm tra lại tiến bộ.</p></div>`;
+ h+=`<div class="acts"><button class="btn" id="again">Làm lại đề này</button><button class="btn ghost" id="other">Chọn đề khác</button><button class="btn ghost" id="thAll">Xem lý thuyết</button><button class="btn ghost" id="copy">Sao chép kết quả</button><button class="btn ghost" id="prt">In kết quả</button><span class="note" id="copyMsg" style="align-self:center"></span></div>`;
+ h+='<h2 style="font-size:24px;margin:10px 0 14px">Xem lại bài làm & lời giải</h2><div class="rv">';
+ h+='<div class="part">PHẦN I</div>'+e.mc.map((q,i)=>{const a=S.ans['mc'+i],ok=a===0,p=S.perm[i];return `<div class="q ${ok?'okq':'bad'}"><div class="qt"><b>Câu ${i+1}.</b> <span class="tag ${ok?'g':'r'}">${ok?'Đúng':a===undefined?'Chưa làm':'Sai'}</span> ${q.q}</div>${figure(q)}<div class="opts">${p.map((oi,j)=>`<div class="opt ${oi===0?'right':oi===a?'wrong':''}"><span class="L">${'ABCD'[j]}.</span><span>${q.o[oi]}</span></div>`).join('')}</div><div class="sol"><b>Lời giải:</b> ${q.h}</div></div>`}).join('');
+ h+='<div class="part">PHẦN II</div>'+e.tf.map((q,i)=>{let c=0;const rows=q.it.map((it,j)=>{const a=S.ans['tf'+i+'_'+j],ok=a===it[1];if(ok)c++;return `<tr><td>${'abcd'[j]}) ${it[0]}</td><td class="c">${a===undefined?'—':a?'Đ':'S'}</td><td class="c"><b style="color:${ok?'var(--ok)':'var(--acc)'}">${it[1]?'Đúng':'Sai'}</b></td></tr>`}).join('');return `<div class="q ${c===4?'okq':c===0?'bad':'part'}"><div class="qt"><b>Câu ${i+1}.</b> <span class="tag ${c===4?'g':c===0?'r':'y'}">${c}/4 ý đúng</span> ${q.q}</div><table class="tf"><tr><td></td><td class="c note">Em chọn</td><td class="c note">Đáp án</td></tr>${rows}</table><div class="sol"><b>Lời giải:</b> ${q.h}</div></div>`}).join('');
+ h+='<div class="part">PHẦN III</div>'+e.sa.map((q,i)=>{const raw=S.ans['sa'+i]??'',v=parseNum(raw),ok=isFinite(v)&&Math.abs(v-q.ans)<=q.tol+1e-9;return `<div class="q ${ok?'okq':'bad'}"><div class="qt"><b>Câu ${i+1}.</b> <span class="tag ${ok?'g':'r'}">${ok?'Đúng':raw===''?'Chưa làm':'Sai'}</span> ${q.q}</div><p>Em trả lời: <b>${raw===''?'—':esc(raw)}</b> · Đáp án: <b style="color:var(--ok)">${fmt(q.ans)}</b></p><div class="sol"><b>Lời giải:</b> ${q.h}</div></div>`}).join('');
+ h+='</div><p class="credit">Biên soạn: Thầy Nguyễn Hữu Trung – THPT Trần Phú – ĐT 0964 848 989</p>';
+ $('resView').innerHTML=h;math($('resView'));
+}
+function openModal(){const e=E[S.ex];let miss=0;e.mc.forEach((q,i)=>{if(!answered('mc'+i))miss++});e.tf.forEach((q,i)=>q.it.forEach((_,j)=>{if(!answered('tf'+i+'_'+j))miss++}));e.sa.forEach((q,i)=>{if(!answered('sa'+i))miss++});
+ $('mT').textContent='Nộp bài?';$('mB').textContent=miss?`Em còn ${miss} lệnh hỏi chưa trả lời. Sau khi nộp sẽ không sửa được bài.`:'Em đã trả lời hết các câu. Nộp bài để xem điểm và nhận xét.';$('modal').classList.remove('hide');$('mNo').focus()}
+function closeModal(){$('modal').classList.add('hide')}
+
+function renderTheory(){
+ let h='<div class="acts" style="margin-top:0"><button class="btn ghost" data-home="1">← Về trang chọn đề</button></div><h1 style="font-size:clamp(28px,5vw,42px)">Lý thuyết ôn tập cuối kỳ I – Toán 12</h1><p class="note">Biên soạn: Thầy Nguyễn Hữu Trung – THPT Trần Phú – 0964 848 989</p>';
+ h+='<nav class="toc">'+TH.flatMap(c=>c.items).map(it=>`<a href="#th-${it.k}" data-th="${it.k}">${it.t.split('.')[0]}: ${TOP[it.k][0]}</a>`).join('')+'</nav>';
+ h+=TH.map(c=>`<h2 class="chap">${c.ch}</h2>`+c.items.map(it=>`<section class="card" id="th-${it.k}"><h3>${it.t}</h3>${it.c}</section>`).join('')).join('');
+ h+='<div class="acts"><button class="btn" data-home="1">Bắt đầu làm đề</button></div>';
+ $('thView').innerHTML=h;math($('thView'));
+}
+function openTheory(k){show('theory');if(k){const el=$('th-'+k);if(el)el.scrollIntoView()}}
+$('openTh').addEventListener('click',()=>openTheory());
+$('thView').addEventListener('click',ev=>{const a=ev.target.closest('[data-th]');if(a){ev.preventDefault();$('th-'+a.dataset.th).scrollIntoView({behavior:'smooth'})}else if(ev.target.closest('[data-home]')){renderHome();show('home')}});
+/* ---- sự kiện ---- */
+$('exList').addEventListener('click',ev=>{const b=ev.target.closest('[data-ex]');if(b)startExam(+b.dataset.ex)});
+$('info').addEventListener('submit',ev=>ev.preventDefault());
+$('qs').addEventListener('change',ev=>{const t=ev.target;if(t.type==='radio'){if(t.name.startsWith('mc'))S.ans[t.name]=+t.value;else S.ans[t.name]=t.value==='1';renderNav()}});
+$('qs').addEventListener('input',ev=>{const t=ev.target;if(t.dataset.sa!==undefined){S.ans['sa'+t.dataset.sa]=t.value;renderNav()}});
+$('qs').addEventListener('click',ev=>{if(ev.target.id==='submitBtn2')openModal()});
+$('nav').addEventListener('click',ev=>{const b=ev.target.closest('[data-go]');if(b)$(b.dataset.go).scrollIntoView({behavior:'smooth',block:'start'})});
+$('submitBtn').addEventListener('click',openModal);
+$('mNo').addEventListener('click',closeModal);
+$('mYes').addEventListener('click',()=>submit(false));
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')closeModal()});
+$('resView').addEventListener('click',async ev=>{const id=ev.target.id;const tl=ev.target.closest('[data-thlink]');if(tl){ev.preventDefault();openTheory(tl.dataset.thlink);return}
+ if(id==='thAll'){openTheory();return}
+ if(id==='prt'){try{window.print()}catch(e){}return}
+ if(id==='again'){renderHome();startExam(S.ex)}
+ else if(id==='other'){renderHome();show('home')}
+ else if(id==='copy'){const r=S.result,st=S.student;const txt=`KẾT QUẢ ÔN TẬP CUỐI KỲ I – TOÁN 12 (Đề số ${S.ex+1})\nHọc sinh: ${st.name} – Lớp ${st.cls} – ${st.school}\nĐiểm: ${fmt(r.score.toFixed(2))}/10 (Phần I: ${fmt(r.p1.toFixed(2))}; Phần II: ${fmt(r.p2.toFixed(2))}; Phần III: ${fmt(r.p3.toFixed(1))})\nGV: Thầy Nguyễn Hữu Trung – THPT Trần Phú – 0964848989`;
+  try{await navigator.clipboard.writeText(txt);$('copyMsg').textContent='Đã sao chép – em có thể dán gửi thầy.'}catch(e){$('copyMsg').textContent='Trình duyệt không cho sao chép tự động.'}}
+});
+
+/* ---- giữ trạng thái khi trang được cập nhật ---- */
+window.claude?.hot?.snapshot?.(()=>S);
+function boot(d){
+ if(d&&d.view){S=Object.assign(S,d)}
+ renderHome();renderTheory();
+ if(S.view==='theory'){show('theory');return}
+ if(S.view==='exam'&&S.ex>=0&&S.endAt>Date.now()){renderExam();show('exam');startTimer()}
+ else if(S.view==='res'&&S.result){renderResult();show('res')}
+ else show('home');
+}
+const go=()=>window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+if(window.renderMathInElement)go();else window.addEventListener('load',go);
+}
+</script>
+</body>
+</html>
